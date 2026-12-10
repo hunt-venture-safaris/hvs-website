@@ -22,7 +22,7 @@ US or northern Europe, 55–70, SCI member, has hunted Central Asia (Tajikistan,
 | Must answer before enquiring | Is a permit actually available for 2027–28, and how does the government auction work? Which area and community? Success odds and trophy size (TBC). Total cost: package + what is excluded (trophy export, gratuities, insurance, rescue). Firearm import into Pakistan. Trophy export and CITES/import into his home country. Flights to Gilgit and what happens if they are cancelled (4x4 fallback is included). Altitude 2,500–4,700 m and fitness. Safety and security in Gilgit-Baltistan. Dates: hunting period 15 Oct–30 Apr, recommended mid Nov–mid Feb. |
 | Anxieties | Paying a deposit to an outfitter he cannot verify; permit falling through after booking; trophy stuck in export; weather-cancelled flights eating hunting days; being physically out of his depth. |
 | Devices and channels | Researches on a desktop or iPad in the evening; replies on phone. Email first; uses WhatsApp with outfitters he trusts. Will phone once serious. |
-| Trust signals | Licence No. 2087, since 1989, government auction explained plainly, named community areas, references he can contact (TBC), real photos of past hunts with dates, SCI/fair presence, a reply within a stated time. |
+| Trust signals | Licence No. 2087, since 1996, government auction explained plainly, named community areas, references he can contact (TBC), real photos of past hunts with dates, SCI/fair presence, a reply within a stated time. |
 
 ### P2. Javier, the Spanish hunter met at Cinegética
 
@@ -128,7 +128,7 @@ Optional but valuable: previous mountain hunts, fitness self-rating, preferred l
 ├── /plan-your-hunt/                Enquiry (EnquiryForm)
 ├── /thank-you/                     (new) confirmation, noindex
 ├── /conservation/                  Community areas, auction, sustainability
-├── /about/                         Since 1989, licence 2087, team, references
+├── /about/                         Since 1996, licence 2087, team, references
 ├── /agents/                        (new) B2B: trade info, agent packet
 ├── /contact/                       ContactCard, map, office
 ├── /cinegetica/                    (new) trade-fair landing, noindex campaign page
@@ -171,7 +171,7 @@ Five items + language + one primary action:
 
 | Column | Content |
 |---|---|
-| Company | Hunt Venture Safaris (Pvt) Limited · Govt. Licence No. 2087 · Since 1989 · Office address (Hotel Riveria, River View Road, Chinar Bagh, Gilgit, Gilgit-Baltistan, Pakistan – 15100) |
+| Company | Hunt Venture Safaris (Pvt) Limited · Govt. Licence No. 2087 · Since 1996 · Office address (Hotel Riveria, River View Road, Chinar Bagh, Gilgit, Gilgit-Baltistan, Pakistan – 15100) |
 | Hunts | Five hunt links |
 | Planning | Guide links |
 | Company links | About · Conservation · Agents · Contact · Privacy |
@@ -196,7 +196,7 @@ Flow notation: **[Entry]** → steps → **◇ decision** → **outcome**. Merma
 
 Persona: P1. Entry: Google search "Astore markhor hunt Pakistan" lands on `/hunts/astore-markhor/`.
 
-1. **Land** on hunt detail hero: species name, area, season 2027–28, TrustBar (Licence 2087 · Since 1989 · Government-auctioned permits).
+1. **Land** on hunt detail hero: species name, area, season 2027–28, TrustBar (Licence 2087 · Since 1996 · Government-auctioned permits).
 2. Scan **AtAGlance** (species, area, hunting period, recommended period, altitude, duration).
 3. ◇ **Is this the right species and season?**
    - No → "Other hunts" row of HuntCards → open another hunt (restart at 2) or go to `/hunts/` (flow b).
@@ -442,7 +442,7 @@ flowchart TD
 
 Persona: P1, P3. Entry: any page; trigger is doubt ("is this outfitter real?").
 
-1. Notice **TrustBar** (Licence No. 2087 · Since 1989 · Gilgit office · Permits via government auction) on Home and hunt pages.
+1. Notice **TrustBar** (Licence No. 2087 · Since 1996 · Gilgit office · Permits via government auction) on Home and hunt pages.
 2. Tap a TrustBar item → `/about/#licence`: legal name, licence number, scan of licence (**TBC**), office address with map, years operating, team (**TBC** bios).
 3. ◇ **Wants independent proof?**
    - References → `/about/#references`: testimonials with name, country, year, species (with consent, **TBC**); "Ask us for references you can contact" → form with `topic=references`.
@@ -539,9 +539,9 @@ Compact = phone (≤ 430 px). Regular = tablet landscape / desktop (≥ 1024 px)
 ```
 [NavBar: Logo | Hunts Planning Conservation About Contact | EN|ES | (Enquire)]
 [Hero: landscape photo-10 | eyebrow "Trophy hunting in Pakistan · Season 2027–28"
-       H1 "Mountain hunts in Gilgit-Baltistan since 1989" (copy TBC by brand)
+       H1 "Mountain hunts in Gilgit-Baltistan since 1996" (copy TBC by brand)
        (Enquire) [Browse hunts]]
-[TrustBar: Govt. Licence No. 2087 · Since 1989 · Karakoram, Himalaya, Hindu Kush · Government-auctioned permits]
+[TrustBar: Govt. Licence No. 2087 · Since 1996 · Karakoram, Himalaya, Hindu Kush · Government-auctioned permits]
 [Section "Our hunts": 5 HuntCards in grid (3 + 2), each: photo, name, area, recommended period, altitude, duration, "View hunt"]
 [Section "Why Hunt Venture Safaris": 2 paragraphs from brochure + link About]
 [Section "Before you book": 4 tiles → permits, firearm, trophy export, travel to Gilgit]

@@ -98,7 +98,7 @@ def page_home(L):
     plan_links = "".join(f'<li><a class="guide-link" href="{u}"><span>{E(t)}</span>{icon("arrow")}</a></li>' for t, u in P["planning_links"])
     body = f'''
 <section class="hero" aria-labelledby="hero-h">
-  {picture("hero-karakoram", P["hero_alt"], "100vw", eager=True, cls="hero-media")}
+  {picture("hero-ibex-snow", P["hero_alt"], "100vw", eager=True, cls="hero-media")}
   <div class="hero-scrim"></div>
   <div class="wrap hero-inner">
     <span class="hvs-eyebrow">{E(P["eyebrow"])}</span>
@@ -321,16 +321,16 @@ def md(text):
 
 
 def pages_en_only():
-    prose_page("/about/", "About Hunt Venture Safaris: Gilgit Since 1989",
-               "Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1989, guiding hunts across the Karakoram, Himalaya and Hindu Kush.",
-               "About Hunt Venture Safaris", "A Gilgit outfitter, licensed by the government and guiding hunters from around the world since 1989.",
+    prose_page("/about/", "About Hunt Venture Safaris: Gilgit Since 1996",
+               "Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1996, guiding hunts across the Karakoram, Himalaya and Hindu Kush.",
+               "About Hunt Venture Safaris", "A Gilgit outfitter, licensed by the government and guiding hunters from around the world since 1996.",
                md(ABOUT_MD).replace("<p>[[TEAM]]</p>", team_html()), "About", current="about", ld_type="AboutPage", image=("markhor-heritage", "An Astore markhor hunt from the early years of Hunt Venture Safaris"))
     prose_page("/conservation/", "Conservation and Community Hunting Areas | HVS",
                "How regulated trophy hunting works in community-controlled areas of Gilgit-Baltistan, and how hunts contribute to wildlife and local communities.",
                "Conservation and community hunting areas", "Trophy hunting in Gilgit-Baltistan is regulated, limited and run with the communities who live alongside the wildlife.",
                md(CONSERVATION_MD), "Conservation", current="conservation", ld_type="Article", image=("ibex-group", "Hunters and local guides beneath the peaks of Hunza"))
     prose_page("/agents/", "For Booking Agents and Hunting Consultants | HVS",
-               "Work with Hunt Venture Safaris, a licensed outfitter in Gilgit since 1989: hunt sheets for 2027–28, quick replies and full in-country logistics.",
+               "Work with Hunt Venture Safaris, a licensed outfitter in Gilgit since 1996: hunt sheets for 2027–28, quick replies and full in-country logistics.",
                "For booking agents and hunting consultants", "Sell hunts in Pakistan with an outfitter that handles permits, paperwork and the mountain.",
                md(AGENTS_MD), "Booking agents")
     prose_page("/tours-and-expeditions/", "Tours, Treks, Jeep Safaris & Expeditions, Gilgit | HVS",
@@ -405,9 +405,9 @@ def team_html():
 
 
 ABOUT_MD = """
-## A legacy since 1989
+## A legacy since 1996
 
-Hunt Venture Safaris (Pvt) Limited was founded in Gilgit in 1989 and is one of the first trophy hunting companies in Gilgit-Baltistan. Since then we have welcomed hunters from around the world to the mountains of northern Pakistan, and to the hills of the south.
+Hunt Venture Safaris (Pvt) Limited was founded in Gilgit in 1996 and is one of the first trophy hunting companies in Gilgit-Baltistan. Since then we have welcomed hunters from around the world to the mountains of northern Pakistan, and to the hills of the south.
 
 Our work is built on respect for the mountains and the animals that live in them, on sustainable hunting, and on a long relationship with the communities who manage the hunting areas.
 
@@ -466,7 +466,7 @@ Every hunt contributes to the conservation of these species and to the developme
 AGENTS_MD = """
 ## Why agents work with us
 
-- **Licensed since 1989:** Hunt Venture Safaris (Pvt) Limited, Govt. Licence No. 2087, based in Gilgit.
+- **Licensed since 1996:** Hunt Venture Safaris (Pvt) Limited, Govt. Licence No. 2087, based in Gilgit.
 - **Everything in-country handled:** trophy permits, provincial licences, firearm import and export documents, visa assistance, transfers, flights to Gilgit, 4x4 transport, camps, guides and trophy preparation.
 - **Quick replies:** we usually reply within 10–15 minutes.
 - **Clear terms:** a 40% advance confirms a hunt; the balance is due before the hunt starts.

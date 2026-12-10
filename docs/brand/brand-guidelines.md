@@ -20,11 +20,11 @@ Files in this folder:
 
 ### What HVS is
 
-Hunt Venture Safaris (Pvt) Limited is a government-licensed trophy hunting outfitter (Govt. Licence No. 2087) based in Gilgit, Gilgit-Baltistan, operating since 1989. It organises mountain hunts for Astore Markhor, Himalayan Ibex and Blue Sheep in Gilgit-Baltistan, and for Blanford Urial, Sindh Ibex and Punjab Urial in southern Pakistan, alongside tours, treks, jeep safaris and mountaineering expeditions across the Karakoram, Himalaya and Hindu Kush.
+Hunt Venture Safaris (Pvt) Limited is a government-licensed trophy hunting outfitter (Govt. Licence No. 2087) based in Gilgit, Gilgit-Baltistan, operating since 1996. It organises mountain hunts for Astore Markhor, Himalayan Ibex and Blue Sheep in Gilgit-Baltistan, and for Blanford Urial, Sindh Ibex and Punjab Urial in southern Pakistan, alongside tours, treks, jeep safaris and mountaineering expeditions across the Karakoram, Himalaya and Hindu Kush.
 
 ### Positioning statement
 
-> For experienced international hunters and the agents who book them, Hunt Venture Safaris is the Gilgit-based, government-licensed outfitter that has run legal mountain hunts in Pakistan since 1989 — handling the permit, the paperwork and the mountain, in community-controlled areas where every hunt pays back into conservation and local people.
+> For experienced international hunters and the agents who book them, Hunt Venture Safaris is the Gilgit-based, government-licensed outfitter that has run legal mountain hunts in Pakistan since 1996 — handling the permit, the paperwork and the mountain, in community-controlled areas where every hunt pays back into conservation and local people.
 
 ### Brand promise
 
@@ -35,7 +35,7 @@ Hunt Venture Safaris (Pvt) Limited is a government-licensed trophy hunting outfi
 | Pillar | What it means | Evidence from the brochures |
 |---|---|---|
 | **Licensed and lawful** | Every hunt sits inside Pakistan's permit system, and we say so plainly. | "Government Licence No. 2087"; inclusions list "Trophy hunting permit", "Provincial shooting licence fee", "Firearm import/export documentation", "Government liaison for permits and documents"; permits "allocated to Pakistani outfitters through an open government auction". |
-| **Rooted since 1989** | A Gilgit company, not an agent reselling someone else's hunt. Decades of local relationships. | "A Legacy Since 1989"; "One of the pioneering and most trusted trophy hunting companies in Gilgit-Baltistan"; office in Chinar Bagh, Gilgit; vintage film photographs from early hunts. |
+| **Rooted since 1996** | A Gilgit company, not an agent reselling someone else's hunt. Decades of local relationships. | "A Legacy Since 1996"; "One of the pioneering and most trusted trophy hunting companies in Gilgit-Baltistan"; office in Chinar Bagh, Gilgit; vintage film photographs from early hunts. |
 | **Community and conservation** | The hunt happens on community land and funds both the species and the people who protect it. | "Travel to the community-controlled hunting area" (every itinerary); "Every hunt also contributes to the conservation of these species and the development of local communities"; team of "local guides and conservationists". |
 | **The whole expedition, handled** | Full-board, Islamabad-to-Islamabad logistics with honest terms. | "Islamabad to Islamabad"; "Full board"; "4x4 transport, incl. if flights are cancelled"; "Trophy skinning, salting and packing"; clear "Not included" list; "Minor increases are absorbed by Hunt Venture Safaris". |
 
@@ -173,7 +173,7 @@ Avoid Playfair Display (over-used in templated sites). If the client wants conti
 **Typographic habits to keep from the brochures:**
 
 - **Eyebrow labels**: small, uppercase, letter-spaced, brass ("WHO WE ARE", "AT A GLANCE", "PROPOSED HUNTING PLAN").
-- **Headings in title case, plain weight**: "A Legacy Since 1989", "20-Day Itinerary".
+- **Headings in title case, plain weight**: "A Legacy Since 1996", "20-Day Itinerary".
 - **Middle dot separators** in metadata lines: "20 days · 15 hunting days".
 - **En dash with spaces for ranges in running text**: "2,500 – 4,700 m"; tight en dash in compact data: "2027–28".
 
@@ -190,7 +190,7 @@ Avoid Playfair Display (over-used in templated sites). If the client wants conti
 ### Tone principles
 
 1. **Factual first.** Lead with the number, the place, the permit. Let the mountain do the impressing.
-2. **Quietly confident.** We have been doing this since 1989; we do not need superlatives.
+2. **Quietly confident.** We have been doing this since 1996; we do not need superlatives.
 3. **Respectful of the animal.** Name it properly, describe it accurately, never mock or gloat.
 4. **Plain about money and law.** Say what is included, what is not, and what could change.
 5. **Warm, not chatty.** A host's courtesy, not a marketer's enthusiasm.
@@ -199,9 +199,9 @@ Avoid Playfair Display (over-used in templated sites). If the client wants conti
 
 | Brochure says | Problem | Write instead |
 |---|---|---|
-| "offering a unique opportunity to experience the rich and diverse wildlife of Pakistan" | Generic; says nothing a competitor could not. | "We have guided hunters in Gilgit-Baltistan since 1989, in the community-controlled areas of Astore, Hunza, Nagar and Skardu." |
+| "offering a unique opportunity to experience the rich and diverse wildlife of Pakistan" | Generic; says nothing a competitor could not. | "We have guided hunters in Gilgit-Baltistan since 1996, in the community-controlled areas of Astore, Hunza, Nagar and Skardu." |
 | "creating unforgettable hunting adventures in some of the world's most extraordinary landscapes" | Two superlatives, no fact. | "Our hunts run between 2,500 and 4,700 metres in the Karakoram, Himalaya and Hindu Kush." |
-| "One of the pioneering and most trusted trophy hunting companies" | Unprovable "most trusted". | "Licensed by the Government of Pakistan (No. 2087) and hunting in Gilgit-Baltistan since 1989." Keep "pioneering" only if the client can support it (see open questions). |
+| "One of the pioneering and most trusted trophy hunting companies" | Unprovable "most trusted". | "Licensed by the Government of Pakistan (No. 2087) and hunting in Gilgit-Baltistan since 1996." Keep "pioneering" only if the client can support it (see open questions). |
 | "the blue sheep offers an exhilarating hunt in breathtaking landscapes" | Adjectives in place of information. | "Blue Sheep are hunted in the Shimshal Valley at 3,200–4,500 m, reached by a two-day trek." |
 | "Known for its majestic spiral horns, the Astore markhor is a highly sought-after trophy" | Acceptable, but "highly sought-after" is filler. | "The Astore Markhor carries the flared, spiralling horns that make it Pakistan's national animal and one of the most demanding mountain hunts in Asia." (Confirm "national animal" wording with client — factually the markhor is Pakistan's national animal.) |
 | "Every hunt also contributes to the conservation of these species and the development of local communities" | True in spirit but unspecific. | "Hunts take place in community-controlled areas. Under Pakistan's trophy hunting programme, a share of each permit fee goes to the local community." **Only publish the share or amounts once the client confirms them.** |
@@ -304,11 +304,11 @@ Photo numbers refer to `/home/claude/hvs-research/photos/`.
 | | **19** — Sindh Ibex on a desert ridge (703 × 777) | Low resolution; card only. Confirm whether this is a harvested animal posed, and crop accordingly. |
 | | **18** — Wild sheep on a rock among greenery (804 × 759) | Species and context TBC (client to confirm — it may be a different species or location). |
 | | **20** — Markhor horns on white | Usable **only cropped above the skull base**; the uncropped image shows raw tissue. |
-| **Archive / heritage** | **00** — Two men with markhor, 1990s film | "Since 1989" heritage. Use with a caption and year in a heritage strip, not as a modern hero. |
+| **Archive / heritage** | **00** — Two men with markhor, 1990s film | "Since 1996" heritage. Use with a caption and year in a heritage strip, not as a modern hero. |
 | | **08** — Two hunters with ibex in snow, film | Heritage. |
 | | **13** — Three men with ibex in a snowy valley, film-era | Heritage; shows local team. |
 | **Do not use** | **02** — Urial with a visible wound and blood | Blood visible. |
-| | **11** — Night flash shot, 1990s, markhor with heavy blood | Blood visible, flash-lit, animal's tongue out. **It is currently on Profile brochure page 3 ("A Legacy Since 1989") — replace it at the next reprint**, with 00 or 08. |
+| | **11** — Night flash shot, 1990s, markhor with heavy blood | Blood visible, flash-lit, animal's tongue out. **It is currently on Profile brochure page 3 ("A Legacy Since 1996") — replace it at the next reprint**, with 00 or 08. |
 | | **06, 07, 14, 17** | Duplicates of 04 and 05. Do not use alongside their twins; keep as fallbacks only. |
 
 Captions for heritage photographs: year (or decade), species, area, and names only with permission. Format: "Astore Markhor, Gilgit, 1990s".
@@ -351,12 +351,12 @@ Brief a photographer, or a guide with a good camera, for every hunt. Shoot RAW o
 
 | Application | Specification |
 |---|---|
-| **Website** | Dark field as default ground with photography leading; light (bone/white) sections for long reading if needed. Compact mark in the navigation on mobile; full lockup on a bone plate, or reversed lockup once the vector exists, on desktop. Crimson only on the primary action ("Enquire" / "Request 2027–28 pricing"). Licence number and "Since 1989" visible in the header or hero and in the footer. WhatsApp as a visible contact option. Every hunt page carries the at-a-glance block, itinerary timeline and inclusions list in the brochure's order. |
+| **Website** | Dark field as default ground with photography leading; light (bone/white) sections for long reading if needed. Compact mark in the navigation on mobile; full lockup on a bone plate, or reversed lockup once the vector exists, on desktop. Crimson only on the primary action ("Enquire" / "Request 2027–28 pricing"). Licence number and "Since 1996" visible in the header or hero and in the footer. WhatsApp as a visible contact option. Every hunt page carries the at-a-glance block, itinerary timeline and inclusions list in the brochure's order. |
 | **Brochure / PDF** | Keep the existing structure: cover photograph with logo on bone plate top-left; dark field interior; brass eyebrows and rules; footer line "HUNT VENTURE SAFARIS (PVT) LIMITED · Govt. Licence No. 2087 · www.huntventuresafaris.com". Fixes for next reprint: replace photo 11; unify licence format; "Himalaya" and "Gilgit-Baltistan" spellings; capitalise species names consistently; add scientific names in italics; metres first on Dureji. Export as tagged, accessible PDF under 10 MB for email. |
 | **Social** (Instagram, Facebook) | Avatar: compact mark centred on a bone circle. Posts: landscape and live-animal photography first, harvest photos at most one in three, never with blood; caption in plain voice with species, area and season. Templates: photograph full bleed, small brass eyebrow ("SEASON 2027–28"), short headline, compact mark small in a corner on a bone tab. Note platforms' rules on hunting content; keep posts factual. |
-| **Trade-fair stand (Cinegética)** | Banner hierarchy, top to bottom: (1) logo on bone plate, top, at eye level or above; (2) one headline: "Trophy hunting in Pakistan" with the Spanish line beneath — "Caza en Pakistán" (native review needed); (3) hero landscape (photo 10) or a large live/harvest image; (4) species line: Astore Markhor · Himalayan Ibex · Blue Sheep · Blanford Urial · Sindh Ibex (Spanish names on the Spanish version); (5) trust line: "Govt. Licence No. 2087 · Gilgit-Baltistan · Since 1989"; (6) altitude line device across the base; (7) WhatsApp number and a QR code to the Spanish landing page, at hand height. Minimum: readable from 3 m — headline cap height at least 60 mm. Back wall in field colour; crimson only on the QR call to action. Bring the Spanish one-page hunt sheet as a handout. |
-| **Email signature** | Plain text plus one small image. Name, role; Hunt Venture Safaris (Pvt) Limited; Govt. Licence No. 2087 · Since 1989; phone(s) with WhatsApp marked; email; website. Logo: full lockup at 200 px wide, hosted image, with alt text "Hunt Venture Safaris". No quotes, no banners, no multiple images. Move to a domain email address (e.g. @huntventuresafaris.com) when possible — a Gmail address weakens trust with agents. |
-| **WhatsApp Business** | Likely the primary channel. Profile photo: compact mark on bone. Business name "Hunt Venture Safaris". Description: "Government-licensed trophy hunting outfitter, Gilgit, Pakistan. Licence No. 2087. Since 1989." Add address, email, website, hours (Pakistan Standard Time). Catalogue: one item per hunt with photo, season dates and "price on request". Greeting and away messages in English and Spanish. Quick replies for: season dates, inclusions PDF, firearm documentation. |
+| **Trade-fair stand (Cinegética)** | Banner hierarchy, top to bottom: (1) logo on bone plate, top, at eye level or above; (2) one headline: "Trophy hunting in Pakistan" with the Spanish line beneath — "Caza en Pakistán" (native review needed); (3) hero landscape (photo 10) or a large live/harvest image; (4) species line: Astore Markhor · Himalayan Ibex · Blue Sheep · Blanford Urial · Sindh Ibex (Spanish names on the Spanish version); (5) trust line: "Govt. Licence No. 2087 · Gilgit-Baltistan · Since 1996"; (6) altitude line device across the base; (7) WhatsApp number and a QR code to the Spanish landing page, at hand height. Minimum: readable from 3 m — headline cap height at least 60 mm. Back wall in field colour; crimson only on the QR call to action. Bring the Spanish one-page hunt sheet as a handout. |
+| **Email signature** | Plain text plus one small image. Name, role; Hunt Venture Safaris (Pvt) Limited; Govt. Licence No. 2087 · Since 1996; phone(s) with WhatsApp marked; email; website. Logo: full lockup at 200 px wide, hosted image, with alt text "Hunt Venture Safaris". No quotes, no banners, no multiple images. Move to a domain email address (e.g. @huntventuresafaris.com) when possible — a Gmail address weakens trust with agents. |
+| **WhatsApp Business** | Likely the primary channel. Profile photo: compact mark on bone. Business name "Hunt Venture Safaris". Description: "Government-licensed trophy hunting outfitter, Gilgit, Pakistan. Licence No. 2087. Since 1996." Add address, email, website, hours (Pakistan Standard Time). Catalogue: one item per hunt with photo, season dates and "price on request". Greeting and away messages in English and Spanish. Quick replies for: season dates, inclusions PDF, firearm documentation. |
 | **Business card** | 85 × 55 mm. Front: stacked lockup (or full lockup) on bone stock. Back: field colour, name in display serif, role, phones (WhatsApp marked), email, website, "Govt. Licence No. 2087" in small brass caps. Optional Spanish reverse for Cinegética. Matt stock; the crimson horn tips may be spot colour. |
 
 ---

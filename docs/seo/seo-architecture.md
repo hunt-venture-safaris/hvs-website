@@ -37,7 +37,7 @@ Companion files in this folder:
 2. **Permit auction explained from the outfitter's side** (how HVS prices around the auction; minor rises absorbed, substantial rises invoiced) — unique, factual, from the brochure.
 3. **Logistics hunters actually worry about**: Islamabad–Gilgit flight with 4x4 fallback, firearm import/export documents (included), trophy export (excluded — say so plainly), altitude.
 4. **Community-controlled hunting areas** story — accurate, sourced, not inflated.
-5. **Heritage and licence**: "since 1989" and "Govt. licence No. 2087" are rare, verifiable trust signals among Pakistani competitors.
+5. **Heritage and licence**: "since 1996" and "Govt. licence No. 2087" are rare, verifiable trust signals among Pakistani competitors.
 6. **Spanish-language pages** for the Cinegética audience — near-empty SERP.
 7. **Brand SERP control**: get the official site above the marketplace profile for "hunt venture safaris".
 
@@ -63,7 +63,7 @@ No search volumes are claimed. "Priority" is relative, reasoned from commercial 
 | `/hunting-in-pakistan/travel-and-logistics/` | flights islamabad to gilgit | getting to gilgit, karakoram highway hunting travel | Informational | EN | Med | Real fallback (4x4) is a differentiator |
 | `/hunting-in-pakistan/hunting-seasons/` | pakistan hunting season dates | markhor season, ibex season pakistan | Informational | EN | Med | Facts HVS owns; easy featured-snippet target |
 | `/plan-your-hunt/` | book a hunt in pakistan | hunting enquiry pakistan | Transactional | EN | High (conversion) | Enquiry endpoint |
-| `/about/` | hunt venture safaris | gilgit hunting company since 1989, licence 2087 | Navigational | EN | Med | Brand/E-E-A-T |
+| `/about/` | hunt venture safaris | gilgit hunting company since 1996, licence 2087 | Navigational | EN | Med | Brand/E-E-A-T |
 | `/conservation/` | trophy hunting conservation pakistan | community trophy hunting gilgit-baltistan | Informational | EN | Med | Trust; links from conservation press |
 | `/tours-and-expeditions/` | jeep safari gilgit | trekking gilgit-baltistan, mountaineering expedition pakistan | Commercial | EN | Low | Secondary services |
 | `/contact/` | hunt venture safaris contact | hunting outfitter gilgit | Navigational | EN | Med | NAP page for local SEO |
@@ -226,7 +226,7 @@ Schema on every hunt page: `TouristTrip` + `BreadcrumbList` (+ optional `FAQPage
 
 | URL | Title tag | Meta description | H1 |
 |---|---|---|---|
-| `/` | Trophy Hunting in Pakistan Since 1989 \| Hunt Venture Safaris | Government-licensed (No. 2087) hunting outfitter in Gilgit since 1989. Astore markhor, Himalayan ibex, blue sheep and urial hunts. Rates on request. | Trophy hunting in Pakistan since 1989 |
+| `/` | Trophy Hunting in Pakistan Since 1996 \| Hunt Venture Safaris | Government-licensed (No. 2087) hunting outfitter in Gilgit since 1996. Astore markhor, Himalayan ibex, blue sheep and urial hunts. Rates on request. | Trophy hunting in Pakistan since 1996 |
 | `/hunts/` | Hunts in Pakistan: Markhor, Ibex, Blue Sheep, Urial \| HVS | Five guided hunts in Gilgit-Baltistan, Sindh–Balochistan and Punjab: season dates, altitude, duration and itineraries for 2027–28. Rates on request. | Hunts in Pakistan |
 | `/hunts/astore-markhor/` | Astore Markhor Hunt, Gilgit-Baltistan \| HVS | 20-day Astore markhor hunt with 15 hunting days at 2,500–4,700 m. Season 15 Oct–30 Apr, best mid Nov–mid Feb. Itinerary, inclusions, rates on request. | Astore markhor hunt |
 | `/hunts/himalayan-ibex/` | Himalayan Ibex Hunt in Upper Hunza, Pakistan \| HVS | 10–12 day Himalayan ibex hunt in Upper Hunza at 2,500–4,700 m. Season 1 Nov–26 Apr, best mid Nov–mid Feb. Full itinerary and inclusions. | Himalayan ibex hunt |
@@ -241,7 +241,7 @@ Schema on every hunt page: `TouristTrip` + `BreadcrumbList` (+ optional `FAQPage
 | `/hunting-in-pakistan/hunting-seasons/` | Pakistan Hunting Season Dates 2027–28 \| HVS | Legal and recommended hunting periods for Astore markhor, Himalayan ibex, blue sheep, Blanford urial, Sindh ibex and Punjab urial. | Hunting season dates in Pakistan, 2027–28 |
 | `/tours-and-expeditions/` | Tours, Treks, Jeep Safaris & Expeditions, Gilgit \| HVS | Beyond hunting: tours and trekking, jeep safaris and mountaineering expeditions in the Karakoram, Himalaya and Hindu Kush. Ask for details. | Tours, treks and expeditions |
 | `/plan-your-hunt/` | Plan Your Hunt in Pakistan: Enquiry \| HVS | Tell us your species, dates and party size. We reply with the 2027–28 rates, availability and a tailored itinerary. | Plan your hunt |
-| `/about/` | About Hunt Venture Safaris: Gilgit Since 1989 | Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1989, guiding hunts across the Karakoram, Himalaya and Hindu Kush. | About Hunt Venture Safaris |
+| `/about/` | About Hunt Venture Safaris: Gilgit Since 1996 | Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1996, guiding hunts across the Karakoram, Himalaya and Hindu Kush. | About Hunt Venture Safaris |
 | `/conservation/` | Conservation and Community Hunting Areas \| HVS | How regulated trophy hunting works in community-controlled areas of Gilgit-Baltistan, and how hunts contribute to wildlife and local communities. | Conservation and community hunting areas |
 | `/contact/` | Contact Hunt Venture Safaris, Gilgit \| HVS | Call +92 311 166 7829 or +92 300 989 3205, email huntventuresafaris@gmail.com, or visit our office at Hotel Riveria, Chinar Bagh, Gilgit. | Contact us |
 | `/privacy/` | Privacy Policy \| Hunt Venture Safaris | How Hunt Venture Safaris collects and uses the details you send through our enquiry form, email and WhatsApp. | Privacy policy |
@@ -250,7 +250,7 @@ Schema on every hunt page: `TouristTrip` + `BreadcrumbList` (+ optional `FAQPage
 
 **`/` Home**
 - H2: Our hunts · Why Hunt Venture Safaris · Hunting in Pakistan, explained · Conservation and communities · Beyond hunting · Plan your hunt
-- Blocks: trust strip (1989 · Licence No. 2087 · Karakoram, Himalaya, Hindu Kush); five hunt cards (duration, best time, altitude, area); "Why us" paraphrase of brochure; guide teasers; secondary services; contact band.
+- Blocks: trust strip (1996 · Licence No. 2087 · Karakoram, Himalaya, Hindu Kush); five hunt cards (duration, best time, altitude, area); "Why us" paraphrase of brochure; guide teasers; secondary services; contact band.
 - CTA: **Plan your hunt** (primary), WhatsApp (secondary).
 - Links out: all hunts, guides hub, about, conservation, contact. Links in: every page (logo).
 - Schema: `TravelAgency` (full Organization node), `WebSite`.
@@ -322,7 +322,7 @@ Schema on every hunt page: `TouristTrip` + `BreadcrumbList` (+ optional `FAQPage
 - Canonical without parameters. Success → `/thank-you/` (noindex). Schema: `ContactPage`, `BreadcrumbList`.
 
 **`/about/`**
-- H2: A legacy since 1989 · Licence No. 2087 · Our team (names/photos TBC with consent) · Where we hunt · How we work (responsible, sustainable hunting) · Visit us in Gilgit
+- H2: A legacy since 1996 · Licence No. 2087 · Our team (names/photos TBC with consent) · Where we hunt · How we work (responsible, sustainable hunting) · Visit us in Gilgit
 - Schema: `AboutPage` + full `TravelAgency` node can live here or home (one place only, referenced elsewhere by `@id`).
 
 **`/conservation/`**
@@ -339,7 +339,7 @@ Same outlines as the EN twins, translated by a human native speaker (not machine
 
 | URL | Title | Meta description | H1 |
 |---|---|---|---|
-| `/es/` | Caza en Pakistán desde 1989 \| Hunt Venture Safaris | Outfitter con licencia oficial n.º 2087 en Gilgit desde 1989. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial. Precio a consultar. | Caza en Pakistán desde 1989 |
+| `/es/` | Caza en Pakistán desde 1996 \| Hunt Venture Safaris | Outfitter con licencia oficial n.º 2087 en Gilgit desde 1996. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial. Precio a consultar. | Caza en Pakistán desde 1996 |
 | `/es/cazas/` | Cazas en Pakistán: markhor, íbice, carnero azul \| HVS | Cinco cacerías guiadas en Gilgit-Baltistán, Sind–Baluchistán y Punjab: temporadas, altitud, duración e itinerarios 2027–28. | Cazas en Pakistán |
 | `/es/cazas/markhor-de-astore/` | Caza de markhor de Astore en Pakistán \| HVS | Cacería de 20 días (15 de caza) a 2.500–4.700 m. Temporada 15 oct–30 abr; mejor de mediados de nov. a mediados de feb. Precio a consultar. | Caza de markhor de Astore |
 | `/es/cazas/ibice-del-himalaya/` | Caza de íbice del Himalaya en Hunza, Pakistán \| HVS | Cacería de 10–12 días en el Alto Hunza a 2.500–4.700 m. Temporada 1 nov–26 abr; mejor de mediados de nov. a mediados de feb. | Caza de íbice del Himalaya |
@@ -383,7 +383,7 @@ Spanish register: formal *usted*. Check species names with the client's Cinegét
 Key decisions in the templates:
 
 - **Licence 2087**: expressed as `identifier` (`PropertyValue`, `propertyID` "Pakistan government outfitter licence") plus `hasCredential`. Google lists its own preferred identifiers (`iso6523Code`, `vatID`, `taxID`, `duns`, `leiCode`); add the company's NTN/registration number as `taxID` only if the client supplies it (**TBC**).
-- **foundingDate** "1989"; **address** exactly as the brochure; both phones (one as `reservations` contact point); `areaServed` = GB, Sindh, Balochistan, Punjab.
+- **foundingDate** "1996"; **address** exactly as the brochure; both phones (one as `reservations` contact point); `areaServed` = GB, Sindh, Balochistan, Punjab.
 - **sameAs**: currently only the BookYourHunt profile. Add Facebook/Instagram/YouTube/LinkedIn URLs when the client confirms them (**TBC**). Do not add the Cinegética listing until a public URL exists.
 - **Price "on request"**: **omit `offers` entirely.** schema.org `Offer.price` expects a number; `"price": "on request"` or `0` is invalid or misleading, and a `priceSpecification` without a value adds nothing. If the client later publishes a figure, add `offers` with `price`, `priceCurrency` and `validFrom`/`validThrough` for the season.
 - **TouristTrip** carries `name`, `description` (incl. season, altitude, duration), `provider`, `tripOrigin`, `touristType`, `itinerary` (`ItemList` of days). Species (`Taxon`), language and location sit on the `subjectOf` `WebPage`, because `about`, `inLanguage` and `contentLocation` are CreativeWork properties, not Trip properties.
@@ -552,7 +552,7 @@ Also Phase 2: Spanish versions of permits/CITES and conservation; `/about/refere
 | Signal | Where | Status |
 |---|---|---|
 | Govt. licence No. 2087 | Footer, About, Contact, schema | Confirmed (brochure). Add a scan of the licence certificate if the client agrees (**TBC**) |
-| Operating since 1989 | Home trust strip, About | Confirmed |
+| Operating since 1996 | Home trust strip, About | Confirmed |
 | Legal entity "(Pvt) Limited" + registration/NTN | Footer, schema `taxID` | Registration number **TBC** |
 | Named team: owner/MD, lead guides, years of experience | About | **TBC**. The BookYourHunt profile names a managing director; confirm name and consent before publishing |
 | References/testimonials | `/about/references/` | Process: written consent per client (name, country, year, species), quote unedited except trimming, no trophy measurements unless verified by the client's records, offer "contact a past client" by request |
@@ -571,7 +571,7 @@ Also Phase 2: Spanish versions of permits/CITES and conservation; `/about/refere
 | Gilgit-Baltistan Tourism Department / Pakistan Tourism Development Corporation directories | Directories | **Unverified** |
 | Pakistani press (Dawn, ProPakistani, Pamir Times) | Earned media | They report each season's first hunts with outfitter names; offer factual statements and photos (non-graphic) |
 | Hunting forums (AccurateReloading Asian forum, Hunting-Washington) | Community | Participate as the outfitter with disclosure; no link-dropping |
-| Hunting writers ([Craig Boddington's Pakistan page](https://www.craigboddington.com/country/pakistan), Sporting Classics) | Editorial | Pitch the 1989 heritage story |
+| Hunting writers ([Craig Boddington's Pakistan page](https://www.craigboddington.com/country/pakistan), Sporting Classics) | Editorial | Pitch the 1996 heritage story |
 | Booking agents/consultants (HVS's B2B outreach) | Partner links | Ask partners who sell HVS hunts to link to the species page |
 
 ---

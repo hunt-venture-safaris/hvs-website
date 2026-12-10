@@ -8,7 +8,7 @@ COMPANY = {
     "legal": "Hunt Venture Safaris (Pvt) Limited",
     "licence": "Govt. Licence No. 2087",
     "licence_no": "2087",
-    "founded": "1989",
+    "founded": "1996",
     "ranges": "Karakoram · Himalaya · Hindu Kush",
     "phones": ["+92 311 166 7829", "+92 300 989 3205"],
     "whatsapp": "+92 311 166 7829",

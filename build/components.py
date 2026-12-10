@@ -311,7 +311,7 @@ def faq(items):
 
 def trust(L):
     U = L.UI
-    cells = [("1989", U["established"]), ("No. 2087" if L.LANG == "en" else "N.º 2087", U["licence"]), ("3", U["ranges"]), ("5", U["hunts_count"])]
+    cells = [("1996", U["established"]), ("No. 2087" if L.LANG == "en" else "N.º 2087", U["licence"]), ("3", U["ranges"]), ("5", U["hunts_count"])]
     return '<div class="hvs-trust" role="list">' + "".join(
         f'<div role="listitem"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in cells) + "</div>"
 

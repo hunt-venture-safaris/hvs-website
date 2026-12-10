@@ -3,7 +3,7 @@ slug: hunting-in-pakistan
 title: "Hunting in Pakistan: A Guide for Visiting Hunters | HVS"
 description: "Permits, CITES, firearms, trophy export, seasons and travel to Gilgit: what visiting hunters need to know before a hunt in Pakistan."
 h1: "Hunting in Pakistan: a guide for visiting hunters"
-lede: "Practical answers on permits, rifles, trophies, seasons and travel, from an outfitter that has guided hunts in Gilgit-Baltistan since 1989."
+lede: "Practical answers on permits, rifles, trophies, seasons and travel, from an outfitter that has guided hunts in Gilgit-Baltistan since 1996."
 updated: 2026-11-08
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex, punjab-urial
 ---

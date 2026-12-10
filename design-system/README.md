@@ -1,4 +1,4 @@
-Hunt Venture Safaris (HVS) is a government-licensed trophy hunting outfitter in Gilgit, Pakistan, operating since 1989. The system is built from the HVS logo and the 2027–28 brochures, and follows Apple's Human Interface Guidelines: content first, familiar controls, brand colour kept for the primary action and status, one signature element. It should feel like a serious, established mountain outfitter. Do not use generic travel-template patterns.
+Hunt Venture Safaris (HVS) is a government-licensed trophy hunting outfitter in Gilgit, Pakistan, operating since 1996. The system is built from the HVS logo and the 2027–28 brochures, and follows Apple's Human Interface Guidelines: content first, familiar controls, brand colour kept for the primary action and status, one signature element. It should feel like a serious, established mountain outfitter. Do not use generic travel-template patterns.
 
 ## Content fundamentals
 
@@ -10,7 +10,7 @@ Hunt Venture Safaris (HVS) is a government-licensed trophy hunting outfitter in 
 - **Dates:** "15 October – 30 April" (day, full month, spaced en dash). Seasons "2027–28" (closed en dash). Short form for cards only: "Mid Nov – mid Feb".
 - **Altitudes:** "2,500 m – 4,700 m" or "2,500–4,700 m" in tight spaces: comma thousands, a space before the unit. Dureji stays in feet as published: "500 – 3,000 ft (flat terrain)".
 - **Durations:** "20 days · 15 hunting days"; route "Islamabad to Islamabad". Use the middle dot `·` as the separator in meta lines.
-- **Credentials:** "Govt. Licence No. 2087" in compact lines, "Government Licence No. 2087" in running text. "Since 1989". Legal name "Hunt Venture Safaris (Pvt) Limited".
+- **Credentials:** "Govt. Licence No. 2087" in compact lines, "Government Licence No. 2087" in running text. "Since 1996". Legal name "Hunt Venture Safaris (Pvt) Limited".
 - **Prices:** never shown. Write "On request" and link to the enquiry form.
 - **Unknown facts:** write "TBC". Never invent a figure, testimonial or success rate.
 - **No emoji, no exclamation marks.**
@@ -56,7 +56,7 @@ Hunt Venture Safaris (HVS) is a government-licensed trophy hunting outfitter in 
 
 - Use landscapes at full scale: Karakoram peaks, snow valleys, hunters climbing, animals in their habitat. Mountains carry heroes. Trophy-with-hunter shots belong in galleries, never at hero scale.
 - **No blood, ever.** Never use a wounded animal or a gutted carcass. Crop out rifles pointed at camera.
-- Vintage 1990s film photographs may appear as "Since 1989" evidence, captioned with year and place if known (TBC).
+- Vintage 1990s film photographs may appear as "Since 1996" evidence, captioned with year and place if known (TBC).
 - Photos are full-bleed or `radius-0`. Do not apply duotones or colour tints. A `scrim` band carries any overlaid text.
 
 ### Logo
