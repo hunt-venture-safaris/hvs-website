@@ -54,7 +54,7 @@ def wa_link(text=""):
 def nav(L, current, alt_href):
     U = L.UI
     es = L.LANG == "es"
-    items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"])] +
+    items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"]), ("gallery", U["nav_gallery"], L.PATHS["gallery"])] +
              ([("planning", U["nav_planning"], "/hunting-in-pakistan/")]) +
              ([] if es else [("conservation", U["nav_conservation"], "/conservation/"), ("about", U["nav_about"], "/about/")]) +
              [("contact", U["nav_contact"], L.PATHS["contact"])])
@@ -76,7 +76,7 @@ def footer(L, hunts):
     U = L.UI
     hp = lambda h: L.PATHS["hunt"].format(slug=h["path_slug"])
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
-    company = [(U["footer_about"], "/about/"), (U["footer_conservation"], "/conservation/"),
+    company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)

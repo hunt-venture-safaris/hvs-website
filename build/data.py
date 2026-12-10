@@ -310,3 +310,26 @@ HUNTS = [
 HUNT_BY_SLUG = {h["slug"]: h for h in HUNTS}
 
 GUIDES = ["permits-and-cites", "trophy-export", "firearms", "travel-and-logistics", "hunting-seasons"]
+# Display order: best and cleanest photos first.
+GALLERY = [
+    ('gallery-09', 'ibex', 'Himalayan ibex in a snow-covered valley', 'Íbice del Himalaya en un valle nevado'),
+    ('gallery-16', 'bluesheep', 'Naeem Ud Din with a blue sheep', 'Naeem Ud Din con un carnero azul'),
+    ('gallery-10', 'ibex', 'A handshake over a Himalayan ibex', 'Un apretón de manos junto a un íbice del Himalaya'),
+    ('gallery-12', 'ibex', 'Naeem Ud Din with a hunter and a mature Himalayan ibex', 'Naeem Ud Din con un cazador y un íbice del Himalaya adulto'),
+    ('gallery-13', 'ibex', 'Himalayan ibex beneath the peaks of Gilgit-Baltistan', 'Íbice del Himalaya bajo las cumbres de Gilgit-Baltistán'),
+    ('gallery-11', 'ibex', 'Himalayan ibex, Hunza', 'Íbice del Himalaya, Hunza'),
+    ('gallery-06', 'markhor', 'Naeem Ud Din with a hunter and his Astore markhor', 'Naeem Ud Din con un cazador y su markhor de Astore'),
+    ('gallery-17', 'bluesheep', 'Blue sheep, Shimshal, with the hunting team', 'Carnero azul, Shimshal, con el equipo de caza'),
+    ('gallery-18', 'field', 'Garlands for a successful hunt', 'Guirnaldas para celebrar una cacería con éxito'),
+    ('gallery-08', 'field', 'Spotting markhor from the valley floor', 'Avistando markhor desde el fondo del valle'),
+    ('gallery-20', 'field', 'Naeem Ud Din in the mountains', 'Naeem Ud Din en las montañas'),
+    ('gallery-19', 'field', 'Setting up camp on a hunt in Astore', 'Montando el campamento en una cacería en Astore'),
+    ('gallery-03', 'markhor', 'Naeem Ud Din with Astore markhor horns', 'Naeem Ud Din con los cuernos de un markhor de Astore'),
+    ('gallery-04', 'markhor', 'An Astore markhor trophy in Gilgit', 'Trofeo de markhor de Astore en Gilgit'),
+    ('gallery-01', 'markhor', 'Astore markhor in the rocks of Gilgit-Baltistan', 'Markhor de Astore entre las rocas de Gilgit-Baltistán'),
+    ('gallery-14', 'ibex', 'Himalayan ibex after a snowfall', 'Íbice del Himalaya tras una nevada'),
+    ('gallery-15', 'ibex', 'Himalayan ibex high above the valley', 'Íbice del Himalaya en lo alto del valle'),
+    ('gallery-07', 'markhor', 'Kashmir markhor, Chitral, from our early years', 'Markhor de Cachemira, Chitral, de nuestros primeros años'),
+    ('gallery-02', 'markhor', 'Astore markhor, Nagar', 'Markhor de Astore, Nagar'),
+    ('gallery-05', 'markhor', 'Astore markhor taken at last light', 'Markhor de Astore cazado al anochecer'),
+]

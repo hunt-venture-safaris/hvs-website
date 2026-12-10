@@ -13,6 +13,7 @@ PATHS = {
     "thanks": "/es/gracias/",
     "contact": "/es/contacto/",
     "cinegetica": "/es/cinegetica/",
+    "gallery": "/es/galeria/",
 }
 
 UI = {
@@ -36,6 +37,7 @@ UI = {
     "office": "Oficina",
     "phone": "Teléfono",
     "rates_on_request": "A consultar",
+    "nav_gallery": "Galería",
     "instagram_label": "Siga a Hunt Venture Safaris en Instagram (@hvs.pak)",
     "price_from": "Desde {p}",
     "price_on_request": "Precio a consultar",
@@ -495,4 +497,19 @@ EXTRAS = {
     "south": {"airport": "desde y hasta el aeropuerto de Karachi", "base": "Karachi",
               "flights": "Vuelo nacional de ida y vuelta",
               "guide": "Guía con licencia y cazador profesional"},
+}
+
+GALLERY_PAGE = {
+    "title": "Galería: caza de markhor, íbice y carnero azul en Pakistán | HVS",
+    "description": "Fotografías de las cacerías de Hunt Venture Safaris desde 1996: markhor de Astore, íbice del Himalaya y carnero azul en Gilgit-Baltistán.",
+    "h1": "Galería",
+    "lede": "Cacerías, trofeos y la vida en el campo con Hunt Venture Safaris, desde nuestros primeros años hasta las temporadas más recientes.",
+    "filters": [("all", "Todas"), ("markhor", "Markhor"), ("ibex", "Íbice"), ("bluesheep", "Carnero azul"), ("field", "En el campo")],
+    "filter_label": "Mostrar fotos de",
+    "open": "Abrir foto",
+    "close": "Cerrar",
+    "prev": "Foto anterior",
+    "next": "Foto siguiente",
+    "cta_h2": "Su cacería puede ser la próxima",
+    "cta_text": "Indíquenos la especie y el mes que tiene en mente. Le responderemos con la disponibilidad, el precio 2027–28 y un programa día a día.",
 }

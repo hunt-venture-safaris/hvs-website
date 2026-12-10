@@ -1,7 +1,7 @@
 """Generate huntventuresafaris.com into ./site. Run: python3 build/build.py"""
 import os, re, shutil, json, types, importlib, datetime, glob
 import markdown
-from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM
+from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY
 import components as C
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
 
@@ -297,6 +297,42 @@ def page_contact(L):
     ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "ContactPage", "url": SITE + L.PATHS["contact"], "about": {"@id": C.ORG_ID}}]
     write(L.PATHS["contact"], page(L, path=L.PATHS["contact"], title=P["title"], description=P["description"], body=body,
                                    current="contact", alt_path=alt_of(L, alts), alternates=alts, ld=ld), L.LANG, alts)
+
+
+def page_gallery(L):
+    P = L.GALLERY_PAGE
+    U = L.UI
+    crumbs = [(U["home_crumb"], L.PATHS["home"]), (P["h1"], None)]
+    cap = 2 if L.LANG == "en" else 3
+    chips = "".join(f'<button type="button" class="gal-chip" data-filter="{k}" aria-pressed="{"true" if k == "all" else "false"}">{E(t)}</button>'
+                    for k, t in P["filters"])
+    figs = []
+    for i, g in enumerate(GALLERY):
+        name, cat, text = g[0], g[1], g[cap]
+        info = C.IMAGES[name]
+        big = f'/assets/img/{name}-{info["sizes"][-1]}.jpg'
+        figs.append(f'<figure class="gal-item" data-cat="{cat}"><a href="{big}" class="gal-link" data-index="{i}" aria-label="{E(P["open"])}: {E(text)}">'
+                    f'{picture(name, text, "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw")}</a>'
+                    f'<figcaption>{E(text)}</figcaption></figure>')
+    body = f'''<div class="wrap page-head">{breadcrumb(L, crumbs)}{heading(None, P["h1"], P["lede"], level=1)}</div>
+<section class="band band-tight"><div class="wrap">
+  <div class="gal-filters" role="group" aria-label="{E(P["filter_label"])}">{chips}</div>
+  <div class="gal-grid">{"".join(figs)}</div>
+</div></section>
+<dialog class="gal-box" aria-label="{E(P["h1"])}">
+  <button type="button" class="gal-close" aria-label="{E(P["close"])}">{icon("x")}</button>
+  <button type="button" class="gal-prev" aria-label="{E(P["prev"])}">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button type="button" class="gal-next" aria-label="{E(P["next"])}">›</button>
+</dialog>
+{cta_band(L, P["cta_h2"], P["cta_text"])}'''
+    alts = twin("gallery")
+    ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "ImageGallery", "url": SITE + L.PATHS["gallery"],
+          "name": P["title"].split(" | ")[0], "inLanguage": L.HTML_LANG, "about": {"@id": C.ORG_ID},
+          "image": [{"@type": "ImageObject", "contentUrl": f'{SITE}/assets/img/{g[0]}-{C.IMAGES[g[0]]["sizes"][-1]}.jpg', "caption": g[cap]} for g in GALLERY]}]
+    write(L.PATHS["gallery"], page(L, path=L.PATHS["gallery"], title=P["title"], description=P["description"], body=body,
+                                   current="gallery", alt_path=alt_of(L, alts), alternates=alts, ld=ld,
+                                   og_image=f'/assets/img/{GALLERY[8][0]}-{C.IMAGES[GALLERY[8][0]]["sizes"][-1]}.jpg'), L.LANG, alts)
 
 
 def page_cinegetica(L):
@@ -615,7 +651,7 @@ def main():
         page_home(L); page_hunts(L)
         for h in L.HUNTS:
             page_hunt(L, h)
-        page_plan(L); page_thanks(L); page_contact(L); page_cinegetica(L)
+        page_plan(L); page_thanks(L); page_contact(L); page_cinegetica(L); page_gallery(L)
     pages_en_only()
     g = pages_guides()
     page_404()

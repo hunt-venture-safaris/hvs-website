@@ -13,6 +13,7 @@ PATHS = {
     "thanks": "/thank-you/",
     "contact": "/contact/",
     "cinegetica": "/cinegetica/",
+    "gallery": "/gallery/",
 }
 
 UI = {
@@ -21,6 +22,7 @@ UI = {
     "nav_planning": "Planning",
     "nav_conservation": "Conservation",
     "nav_about": "About",
+    "nav_gallery": "Gallery",
     "nav_contact": "Contact",
     "nav_cta": "Plan your hunt",
     "nav_cta_short": "Enquire",
@@ -259,4 +261,19 @@ GUIDE_UI = {
     "back_hub": "All planning guides",
     "related_hunts": "Hunts this guide applies to",
     "in_this_guide": "In this guide",
+}
+
+GALLERY_PAGE = {
+    "title": "Gallery: Markhor, Ibex and Blue Sheep Hunts in Pakistan | HVS",
+    "description": "Photographs from Hunt Venture Safaris hunts since 1996: Astore markhor, Himalayan ibex and blue sheep in Gilgit-Baltistan, and life in the field.",
+    "h1": "Gallery",
+    "lede": "Hunts, trophies and life in the field with Hunt Venture Safaris, from our early years to the most recent seasons.",
+    "filters": [("all", "All"), ("markhor", "Markhor"), ("ibex", "Ibex"), ("bluesheep", "Blue sheep"), ("field", "In the field")],
+    "filter_label": "Show photos of",
+    "open": "Open photo",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "cta_h2": "Your hunt could be next",
+    "cta_text": "Tell us the species and the month you have in mind. We reply with availability, the 2027–28 rate and a day-by-day plan.",
 }
