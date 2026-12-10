@@ -323,7 +323,7 @@ def pages_en_only():
     prose_page("/about/", "About Hunt Venture Safaris: Gilgit Since 1989",
                "Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1989, guiding hunts across the Karakoram, Himalaya and Hindu Kush.",
                "About Hunt Venture Safaris", "A Gilgit outfitter, licensed by the government and guiding hunters from around the world since 1989.",
-               md(ABOUT_MD), "About", current="about", ld_type="AboutPage", image=("markhor-heritage", "An Astore markhor hunt from the early years of Hunt Venture Safaris"))
+               md(ABOUT_MD).replace("<p>[[TEAM]]</p>", team_html()), "About", current="about", ld_type="AboutPage", image=("markhor-heritage", "An Astore markhor hunt from the early years of Hunt Venture Safaris"))
     prose_page("/conservation/", "Conservation and Community Hunting Areas | HVS",
                "How regulated trophy hunting works in community-controlled areas of Gilgit-Baltistan, and how hunts contribute to wildlife and local communities.",
                "Conservation and community hunting areas", "Trophy hunting in Gilgit-Baltistan is regulated, limited and run with the communities who live alongside the wildlife.",
@@ -341,12 +341,80 @@ def pages_en_only():
                "Privacy policy", f"Last updated {datetime.date.today().strftime('%-d %B %Y')}.", md(PRIVACY_MD), "Privacy")
 
 
+# The people behind the company. Add "photo": "<image name>" once a portrait is in assets/img (see IMAGES).
+TEAM = [
+    {
+        "name": "Naeem Ud Din",
+        "initials": "NU",
+        "photo": "team-naeem",
+        "photo_alt": "Naeem Ud Din with a blue sheep in the mountains of Gilgit-Baltistan",
+        "role": "Managing Director · Professional Hunter",
+        "bio": [
+            "Naeem has guided trophy hunts in Gilgit-Baltistan for more than twenty years and is among the most experienced professional hunters in the region. 99% of the hunts he has led have ended with a trophy.",
+            "He has hosted accomplished hunters from the United States, Canada and Europe, and he is known among them for his professionalism, from the first message to the last day on the mountain.",
+        ],
+    },
+    {
+        "name": "Furrukh Ejaz",
+        "initials": "FE",
+        "photo": "team-furrukh",
+        "photo_alt": "Furrukh Ejaz in the cockpit during his years as a Pakistan Army Aviation pilot",
+        "role": "Director",
+        "bio": [
+            "Furrukh is a former Pakistan Army Aviation gunship pilot, and few people know the terrain of Gilgit-Baltistan as well as he does: its valleys, ridges and passes, from the air and on foot.",
+            "A keen hunter himself, he has hunted all over Pakistan, from Tharparkar in Sindh to Balochistan, Khyber Pakhtunkhwa and Gilgit-Baltistan.",
+            "His love of the mountains goes far beyond his work. An experienced trekker, he has walked to K2 Base Camp and to the other great base camps of the region, and he brings that same knowledge of the high country to every hunt we plan.",
+        ],
+    },
+    {
+        "name": "Muhammad Sheryar",
+        "initials": "MS",
+        "photo": "team-sheryar",
+        "photo_alt": "Muhammad Sheryar in a mountain valley in northern Pakistan",
+        "role": "Director of Operations · Boots on the ground",
+        "bio": [
+            "Sheryar is Naeem's son and carries the family's work into its next generation. He has hunted in the mountains of Gilgit-Baltistan for six years.",
+            "As Director of Operations he is our boots on the ground, looking after each hunt in the field alongside the guides, camp staff and the community's game watchers.",
+        ],
+    },
+    {
+        "name": "Ali Ahsan",
+        "initials": "AA",
+        "photo": "team-ali",
+        "photo_alt": "Ali Ahsan in a snow-covered mountain valley in northern Pakistan",
+        "role": "Digital Marketing & Social Media",
+        "bio": [
+            "Ali brings our work in the mountains to hunters around the world. He holds a bachelor's degree in Information Technology and manages all of Hunt Venture Safaris' social media and digital marketing, sharing photographs, stories and news from every season so that hunters, booking agents and friends of the company can follow life in the field long before they book a hunt of their own.",
+        ],
+    },
+]
+
+
+def team_html():
+    cards = []
+    for m in TEAM:
+        if m.get("photo"):
+            media = picture(m["photo"], m["photo_alt"], "(max-width: 700px) 100vw, 380px", cls="team-photo")
+        else:
+            media = f'<div class="team-photo team-monogram" aria-hidden="true">{E(m["initials"])}</div>'
+        bio = "".join(f"<p>{E(x)}</p>" for x in m["bio"])
+        cards.append(f'<article class="team-card">{media}<div class="team-body"><h3>{E(m["name"])}</h3>'
+                     f'<p class="team-role">{E(m["role"])}</p>{bio}</div></article>')
+    return f'<div class="team-grid">{"".join(cards)}</div>'
+
+
 ABOUT_MD = """
 ## A legacy since 1989
 
 Hunt Venture Safaris (Pvt) Limited was founded in Gilgit in 1989 and is one of the first trophy hunting companies in Gilgit-Baltistan. Since then we have welcomed hunters from around the world to the mountains of northern Pakistan, and to the hills of the south.
 
 Our work is built on respect for the mountains and the animals that live in them, on sustainable hunting, and on a long relationship with the communities who manage the hunting areas.
+
+## The people who guide you
+
+Hunt Venture Safaris is a family company. When you hunt with us, one of us is responsible for your hunt from the first enquiry to the day you fly home.
+
+[[TEAM]]
 
 ## Govt. Licence No. 2087
 
