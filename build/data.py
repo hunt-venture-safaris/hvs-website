@@ -185,7 +185,7 @@ HUNTS = [
         "legal": "1 November – 30 April",
         "best": "December and January",
         "best_months": [12, 1],
-        "alt": None, "alt_text": "500 – 3,000 ft (flat terrain)",
+        "alt": None, "alt_text": "Approx. 150 – 900 m (500 – 3,000 ft), flat terrain",
         "duration": "9 days", "duration_note": "5 hunting days: 3 for urial, 2 for ibex",
         "days": 9,
         "route": "Karachi to Karachi",
@@ -197,7 +197,7 @@ HUNTS = [
         "gallery": [("sindh-ibex-hunter", "A hunter with a Sindh ibex in the Dureji hills")],
         "summary": "Two species in one southern trip: three days for Blanford urial and two for Sindh ibex in the hills of Dureji.",
         "card": "A combination hunt in the dry hills of Dureji, Karachi to Karachi in nine days.",
-        "terrain": "Dureji lies between 500 and 3,000 ft, in dry, broken hills on the border of Sindh and Balochistan. The terrain is far easier than our mountain hunts, which makes this a good first hunt in Pakistan or a pairing with a northern species.",
+        "terrain": "Dureji lies between about 150 and 900 m (500–3,000 ft), in dry, broken hills on the border of Sindh and Balochistan. The terrain is far easier than our mountain hunts, which makes this a good first hunt in Pakistan or a pairing with a northern species.",
         "itinerary": [
             ("Day 1", "Arrive in Karachi; transfer to the hotel", False),
             ("Day 2", "Depart for the hunting area", False),
