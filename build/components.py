@@ -1,6 +1,6 @@
 """Layout and components for huntventuresafaris.com, using the HVS design system classes."""
 import html, json, datetime
-from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE
+from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM
 
 E = html.escape
 YEAR = datetime.date.today().year
@@ -111,11 +111,34 @@ def breadcrumb_ld(trail):
 ORG_ID = SITE + "/#organization"
 
 
+def person_id(m):
+    return SITE + "/about/#" + m["name"].lower().replace(" ", "-")
+
+
+def person_ld(m, full=False):
+    p = {"@type": "Person", "@id": person_id(m), "name": m["name"], "jobTitle": m["role"].split(" · ")[0],
+         "worksFor": {"@id": ORG_ID}}
+    if m.get("photo"):
+        info = IMAGES[m["photo"]]
+        p["image"] = f'{SITE}/assets/img/{m["photo"]}-{info["sizes"][-1]}.jpg'
+    if full:
+        p["description"] = " ".join(m["bio"])
+        p["url"] = SITE + "/about/"
+    return p
+
+
 def org_ld():
+    prices = [n for n in PRICE_FROM.values() if n]
     return {
         "@context": "https://schema.org", "@type": "TravelAgency", "@id": ORG_ID,
         "name": COMPANY["name"], "legalName": COMPANY["legal"], "url": SITE + "/",
-        "logo": SITE + "/assets/brand/icon-512.png", "image": SITE + "/assets/img/og-default.jpg",
+        "logo": SITE + "/assets/brand/icon-512.png",
+        "image": [SITE + "/assets/img/hero-ibex-snow-1600.jpg", SITE + "/assets/img/og-default.jpg"],
+        "description": "Government-licensed trophy hunting outfitter in Gilgit, Pakistan, since " + COMPANY["founded"]
+                       + ": Astore markhor, Himalayan ibex, blue sheep and urial hunts with permits, guides, camp and transport included.",
+        "priceRange": f"From US${min(prices):,}",
+        "sameAs": COMPANY["social"],
+        "employee": [person_ld(m) for m in TEAM],
         "foundingDate": COMPANY["founded"], "email": COMPANY["email"], "telephone": COMPANY["phones"][0],
         "identifier": {"@type": "PropertyValue", "name": "Government licence number", "value": COMPANY["licence_no"]},
         "address": {"@type": "PostalAddress", "streetAddress": COMPANY["street"], "addressLocality": COMPANY["locality"],

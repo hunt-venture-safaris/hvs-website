@@ -1,7 +1,7 @@
 """Generate huntventuresafaris.com into ./site. Run: python3 build/build.py"""
 import os, re, shutil, json, types, importlib, datetime, glob
 import markdown
-from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES
+from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM
 import components as C
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
 
@@ -202,6 +202,18 @@ def page_hunt(L, h):
             "touristType": "Trophy hunters", "provider": {"@id": C.ORG_ID},
             "image": f'{SITE}/assets/img/{h["img"]}-{C.IMAGES[h["img"]]["sizes"][-1]}.jpg',
             "contentLocation": {"@type": "Place", "name": h["area"], "address": {"@type": "PostalAddress", "addressRegion": h["region"], "addressCountry": "PK"}}}
+    n = C.PRICE_FROM.get(h["slug"])
+    offers = []
+    if n:
+        offers.append({"@type": "Offer", "name": "1 hunter" if L.LANG == "en" else "1 cazador",
+                       "description": U["permit_included"], "priceCurrency": "USD", "url": SITE + path,
+                       "price": n, "priceSpecification": {"@type": "PriceSpecification", "minPrice": n, "priceCurrency": "USD"},
+                       "seller": {"@id": C.ORG_ID}})
+    if h.get("extras_l"):
+        offers.append({"@type": "Offer", "name": U["rate_comp"], "price": C.COMPANION_PRICE, "priceCurrency": "USD",
+                       "url": SITE + path, "seller": {"@id": C.ORG_ID}})
+    if offers:
+        trip["offers"] = offers
     if h["itinerary"]:
         trip["itinerary"] = {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{d}: {t}"} for i, (d, t, _) in enumerate(h["itinerary"])]}
     write(path, page(L, path=path, title=h["seo"]["title"], description=h["seo"]["description"], body=body, current="hunts",
@@ -301,7 +313,7 @@ def page_cinegetica(L):
 
 # ---------------------------------------------------------------- English-only pages
 
-def prose_page(path, title, description, h1, lede, html_body, crumbs_label, current=None, eyebrow=None, ld_type=None, image=None):
+def prose_page(path, title, description, h1, lede, html_body, crumbs_label, current=None, eyebrow=None, ld_type=None, image=None, extra_ld=None):
     U = EN.UI
     crumbs = [(U["home_crumb"], "/"), (crumbs_label, None)]
     media = ""
@@ -313,6 +325,7 @@ def prose_page(path, title, description, h1, lede, html_body, crumbs_label, curr
     ld = [breadcrumb_ld(crumbs)]
     if ld_type:
         ld.append({"@context": "https://schema.org", "@type": ld_type, "url": SITE + path, "name": h1, "about": {"@id": C.ORG_ID}})
+    ld.extend(extra_ld or [])
     write(path, page(EN, path=path, title=title, description=description, body=body, current=current, ld=ld), "en")
 
 
@@ -324,7 +337,8 @@ def pages_en_only():
     prose_page("/about/", "About Hunt Venture Safaris: Gilgit Since 1996",
                "Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1996, guiding hunts across the Karakoram, Himalaya and Hindu Kush.",
                "About Hunt Venture Safaris", "A Gilgit outfitter, licensed by the government and guiding hunters from around the world since 1996.",
-               md(ABOUT_MD).replace("<p>[[TEAM]]</p>", team_html()), "About", current="about", ld_type="AboutPage", image=("markhor-heritage", "An Astore markhor hunt from the early years of Hunt Venture Safaris"))
+               md(ABOUT_MD).replace("<p>[[TEAM]]</p>", team_html()), "About", current="about", ld_type="AboutPage",
+               extra_ld=[C.org_ld(), {"@context": "https://schema.org", "@graph": [C.person_ld(m, full=True) for m in TEAM]}], image=("markhor-heritage", "An Astore markhor hunt from the early years of Hunt Venture Safaris"))
     prose_page("/conservation/", "Conservation and Community Hunting Areas | HVS",
                "How regulated trophy hunting works in community-controlled areas of Gilgit-Baltistan, and how hunts contribute to wildlife and local communities.",
                "Conservation and community hunting areas", "Trophy hunting in Gilgit-Baltistan is regulated, limited and run with the communities who live alongside the wildlife.",
@@ -340,55 +354,6 @@ def pages_en_only():
     prose_page("/privacy/", "Privacy Policy | Hunt Venture Safaris",
                "How Hunt Venture Safaris collects and uses the details you send through our enquiry form, email and WhatsApp.",
                "Privacy policy", f"Last updated {datetime.date.today().strftime('%-d %B %Y')}.", md(PRIVACY_MD), "Privacy")
-
-
-# The people behind the company. Add "photo": "<image name>" once a portrait is in assets/img (see IMAGES).
-TEAM = [
-    {
-        "name": "Naeem Ud Din",
-        "initials": "NU",
-        "photo": "team-naeem",
-        "photo_alt": "Naeem Ud Din with a blue sheep in the mountains of Gilgit-Baltistan",
-        "role": "Managing Director · Professional Hunter",
-        "bio": [
-            "Naeem has guided trophy hunts in Gilgit-Baltistan for more than twenty years and is among the most experienced professional hunters in the region. 99% of the hunts he has led have ended with a trophy.",
-            "He has hosted accomplished hunters from the United States, Canada and Europe, and he is known among them for his professionalism, from the first message to the last day on the mountain.",
-        ],
-    },
-    {
-        "name": "Furrukh Ejaz",
-        "initials": "FE",
-        "photo": "team-furrukh",
-        "photo_alt": "Furrukh Ejaz in the cockpit during his years as a Pakistan Army Aviation pilot",
-        "role": "Director",
-        "bio": [
-            "Furrukh is a former Pakistan Army Aviation gunship pilot, and few people know the terrain of Gilgit-Baltistan as well as he does: its valleys, ridges and passes, from the air and on foot.",
-            "A keen hunter himself, he has hunted all over Pakistan, from Tharparkar in Sindh to Balochistan, Khyber Pakhtunkhwa and Gilgit-Baltistan.",
-            "His love of the mountains goes far beyond his work. An experienced trekker, he has walked to K2 Base Camp and to the other great base camps of the region, and he brings that same knowledge of the high country to every hunt we plan.",
-        ],
-    },
-    {
-        "name": "Muhammad Sheryar",
-        "initials": "MS",
-        "photo": "team-sheryar",
-        "photo_alt": "Muhammad Sheryar in a mountain valley in northern Pakistan",
-        "role": "Director of Operations · Boots on the ground",
-        "bio": [
-            "Sheryar is Naeem's son and carries the family's work into its next generation. He has hunted in the mountains of Gilgit-Baltistan for six years.",
-            "As Director of Operations he is our boots on the ground, looking after each hunt in the field alongside the guides, camp staff and the community's game watchers.",
-        ],
-    },
-    {
-        "name": "Ali Ahsan",
-        "initials": "AA",
-        "photo": "team-ali",
-        "photo_alt": "Ali Ahsan in a snow-covered mountain valley in northern Pakistan",
-        "role": "Digital Marketing & Social Media",
-        "bio": [
-            "Ali brings our work in the mountains to hunters around the world. He holds a bachelor's degree in Information Technology and manages all of Hunt Venture Safaris' social media and digital marketing, sharing photographs, stories and news from every season so that hunters, booking agents and friends of the company can follow life in the field long before they book a hunt of their own.",
-        ],
-    },
-]
 
 
 def team_html():

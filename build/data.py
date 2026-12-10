@@ -22,7 +22,56 @@ COMPANY = {
     "reply": "We usually reply within 10–15 minutes.",
     "deposit": "A 40% advance confirms your hunt; the balance is due before the hunt starts.",
     "season": "2027–28",
+    "social": ["https://www.instagram.com/hvs.pak/"],
 }
+
+# The people behind the company. Add "photo": "<image name>" once a portrait is in assets/img (see IMAGES).
+TEAM = [
+    {
+        "name": "Naeem Ud Din",
+        "initials": "NU",
+        "photo": "team-naeem",
+        "photo_alt": "Naeem Ud Din with a blue sheep in the mountains of Gilgit-Baltistan",
+        "role": "Managing Director · Professional Hunter",
+        "bio": [
+            "Naeem has guided trophy hunts in Gilgit-Baltistan for more than twenty years and is among the most experienced professional hunters in the region. 99% of the hunts he has led have ended with a trophy.",
+            "He has hosted accomplished hunters from the United States, Canada and Europe, and he is known among them for his professionalism, from the first message to the last day on the mountain.",
+        ],
+    },
+    {
+        "name": "Furrukh Ejaz",
+        "initials": "FE",
+        "photo": "team-furrukh",
+        "photo_alt": "Furrukh Ejaz in the cockpit during his years as a Pakistan Army Aviation pilot",
+        "role": "Director",
+        "bio": [
+            "Furrukh is a former Pakistan Army Aviation gunship pilot, and few people know the terrain of Gilgit-Baltistan as well as he does: its valleys, ridges and passes, from the air and on foot.",
+            "A keen hunter himself, he has hunted all over Pakistan, from Tharparkar in Sindh to Balochistan, Khyber Pakhtunkhwa and Gilgit-Baltistan.",
+            "His love of the mountains goes far beyond his work. An experienced trekker, he has walked to K2 Base Camp and to the other great base camps of the region, and he brings that same knowledge of the high country to every hunt we plan.",
+        ],
+    },
+    {
+        "name": "Muhammad Sheryar",
+        "initials": "MS",
+        "photo": "team-sheryar",
+        "photo_alt": "Muhammad Sheryar in a mountain valley in northern Pakistan",
+        "role": "Director of Operations · Boots on the ground",
+        "bio": [
+            "Sheryar is Naeem's son and carries the family's work into its next generation. He has hunted in the mountains of Gilgit-Baltistan for six years.",
+            "As Director of Operations he is our boots on the ground, looking after each hunt in the field alongside the guides, camp staff and the community's game watchers.",
+        ],
+    },
+    {
+        "name": "Ali Ahsan",
+        "initials": "AA",
+        "photo": "team-ali",
+        "photo_alt": "Ali Ahsan in a snow-covered mountain valley in northern Pakistan",
+        "role": "Digital Marketing & Social Media",
+        "bio": [
+            "Ali brings our work in the mountains to hunters around the world. He holds a bachelor's degree in Information Technology and manages all of Hunt Venture Safaris' social media and digital marketing, sharing photographs, stories and news from every season so that hunters, booking agents and friends of the company can follow life in the field long before they book a hunt of their own.",
+        ],
+    },
+]
 
 INCLUDED = [
     "Trophy hunting permit for one {permit}",
