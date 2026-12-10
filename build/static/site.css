@@ -223,3 +223,9 @@ td { min-width: 140px; }
 .prose .team-body p { font-size: 16px; line-height: 26px; }
 .prose .team-body p:last-child { margin-bottom: 0; }
 @media (max-width: 640px) { .prose .team-grid { width: auto; grid-template-columns: 1fr; } }
+
+/* Prices */
+.card-foot-price { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
+.card-price { font-weight: 600; font-size: 15px; color: var(--brass); font-variant-numeric: tabular-nums lining-nums; }
+.hero-price { margin: var(--space-4) 0 0; font-size: 17px; line-height: 26px; color: rgba(244,241,234,.92); text-shadow: 0 1px 2px rgba(10,13,11,.55); }
+.hero-price strong { color: #fff; font-size: 22px; font-weight: 600; }

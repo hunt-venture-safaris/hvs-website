@@ -87,7 +87,7 @@ for h in EN.HUNTS:
 def page_home(L):
     P = L.HOME
     hp = lambda h: L.PATHS["hunt"].format(slug=h["path_slug"])
-    cards = "".join(C.hunt_card(L, h) for h in L.HUNTS)
+    cards = "".join(C.hunt_card(L, h, home=True) for h in L.HUNTS)
     north = [h for h in L.HUNTS if h.get("alt")]
     cols = "".join(
         f'<div class="hvs-elev-col">{C.elevation_svg(h["name"], *h["alt"], L.UI["alt_aria"].format(name=h["name"], lo=C.fmt_m(L, h["alt"][0]), hi=C.fmt_m(L, h["alt"][1])))}<a href="{hp(h)}"><span>{E(h["name"])}</span></a></div>'
@@ -190,6 +190,7 @@ def page_hunt(L, h):
     <span class="hvs-eyebrow">{E(h["region"])} · {E(L.UI["spec_best_short"])}: {E(h["best"])}</span>
     <h1 id="hunt-h" class="display">{E(h["seo"]["h1"])}</h1>{sci}
     <p class="lede">{E(h["summary"])}</p>
+    <p class="hero-price"><strong>{E(C.price_text(L, h))}</strong> · {E(U["permit_included"])}</p>
     <div class="hero-actions"><a class="hvs-btn hvs-btn-primary hvs-btn-lg" href="{enquire}">{E(U["enquire_hunt"])}</a><a class="hvs-btn hvs-btn-secondary hvs-btn-lg on-photo" href="{wa_link()}" rel="noopener">{icon("chat")} {E(U["whatsapp"])}</a></div>
   </div>
 </section>'''

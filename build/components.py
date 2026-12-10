@@ -1,6 +1,6 @@
 """Layout and components for huntventuresafaris.com, using the HVS design system classes."""
 import html, json, datetime
-from data import COMPANY, SITE
+from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE
 
 E = html.escape
 YEAR = datetime.date.today().year
@@ -205,7 +205,17 @@ def glance(L, h):
     return f'<dl class="hvs-glance">{cells}</dl>'
 
 
-def hunt_card(L, h, heading="h3"):
+def money(L, n):
+    return f"US${n:,}" if L.LANG == "en" else f"{n:,} USD".replace(",", ".")
+
+
+def price_text(L, h):
+    """'From US$25,000' or 'Rate on request'."""
+    n = PRICE_FROM.get(h["slug"])
+    return L.UI["price_from"].format(p=money(L, n)) if n else L.UI["price_on_request"]
+
+
+def hunt_card(L, h, heading="h3", home=False):
     U = L.UI
     href = L.PATHS["hunt"].format(slug=h["path_slug"])
     specs = [(U["spec_best_short"], h["best"]), (U["spec_duration"], h["duration"]),
@@ -214,12 +224,12 @@ def hunt_card(L, h, heading="h3"):
     sci = f'<p class="hvs-sci">{E(h["sci"])}</p>' if h.get("sci") else ""
     months = " ".join(str(m) for m in h["best_months"])
     return f'''<article class="hvs-card hunt-card" data-months="{months}">
-  <a class="hvs-card-media" href="{href}" tabindex="-1" aria-hidden="true">{picture(h["img"], h["img_alt"], "(max-width: 760px) 100vw, 400px")}</a>
+  <a class="hvs-card-media" href="{href}" tabindex="-1" aria-hidden="true">{picture(h.get("home_img") if home and h.get("home_img") else h["img"], h.get("home_img_alt") if home and h.get("home_img") else h["img_alt"], "(max-width: 760px) 100vw, 400px")}</a>
   <div class="hvs-card-body">
     <div><{heading} class="hvs-card-title"><a class="card-link" href="{href}">{E(h["name"])}</a></{heading}>{sci}</div>
     <p class="card-text">{E(h["card"])}</p>
     <dl class="hvs-specs">{dl}</dl>
-    <div class="hvs-card-foot"><a class="hvs-btn hvs-btn-tertiary" href="{href}">{E(U["view_hunt"])} {icon("arrow")}</a></div>
+    <div class="hvs-card-foot card-foot-price"><a class="hvs-btn hvs-btn-tertiary" href="{href}">{E(U["view_hunt"])} {icon("arrow")}</a><span class="card-price">{E(price_text(L, h))}</span></div>
   </div>
 </article>'''
 
@@ -281,9 +291,14 @@ def inclusions(L, h, included, not_included, extras):
 
 def rates(L, h, permit_note, enquire_href):
     U = L.UI
-    cells = "".join(f'<div class="hvs-rate"><h3>{E(k)}</h3><p>{E(U["rates_on_request"])}</p></div>'
-                    for k in (U["rate_1"], U["rate_2"], U["rate_comp"], U["rate_extra"]))
+    n = PRICE_FROM.get(h["slug"])
+    vals = [(U["rate_1"], U["price_from"].format(p=money(L, n)) if n else U["rates_on_request"]),
+            (U["rate_2"], U["rates_on_request"]),
+            (U["rate_comp"], money(L, COMPANION_PRICE)),
+            (U["rate_extra"], U["rates_on_request"])]
+    cells = "".join(f'<div class="hvs-rate"><h3>{E(k)}</h3><p>{E(v)}</p></div>' for k, v in vals)
     basis = U["rate_basis"].format(route=h["route"]) if h.get("route") else ""
+    basis = f'{basis} · {U["permit_included"]}' if basis else U["permit_included"]
     return f'''<div class="hvs-rates">{cells}</div>
 <div class="hvs-rates-meta"><span>{E(basis)}</span><a class="hvs-btn hvs-btn-secondary" href="{enquire_href}">{E(U["rate_cta"])}</a></div>
 <div class="hvs-note rate-note">{icon("info")}<div><strong>{E(U["please_note"])}</strong><p>{E(permit_note)}</p></div></div>'''

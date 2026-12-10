@@ -36,6 +36,9 @@ UI = {
     "office": "Oficina",
     "phone": "Teléfono",
     "rates_on_request": "A consultar",
+    "price_from": "Desde {p}",
+    "price_on_request": "Precio a consultar",
+    "permit_included": "Permiso de trofeo y licencia incluidos",
     "view_hunt": "Ver la cacería",
     "enquire_hunt": "Solicite el precio 2027–28",
     "since": "Desde",
@@ -103,7 +106,7 @@ UI = {
 
 HOME = {
     "title": "Caza en Pakistán desde 1989 | Hunt Venture Safaris",
-    "description": "Outfitter con licencia oficial n.º 2087 en Gilgit desde 1989. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial. Precio a consultar.",
+    "description": "Outfitter con licencia oficial n.º 2087 en Gilgit desde 1989. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial desde 25.000 USD.",
     "eyebrow": "Gilgit-Baltistán · Pakistán · Temporada 2027–28",
     "h1": "Caza en Pakistán desde 1989",
     "lede": "Hunt Venture Safaris es un organizador de caza con licencia gubernamental y sede en Gilgit. Organizamos cacerías de markhor de Astore, íbice del Himalaya, carnero azul (bharal) y urial en el Karakórum, el Himalaya y el Hindu Kush, y nos ocupamos de los permisos, de la documentación y de la montaña.",
@@ -146,7 +149,7 @@ HUNTS_INDEX = {
     "title": "Cazas en Pakistán: markhor, íbice, carnero azul | HVS",
     "description": "Cinco cacerías guiadas en Gilgit-Baltistán, Sind–Baluchistán y Punjab: temporadas, altitud, duración e itinerarios 2027–28.",
     "h1": "Cazas en Pakistán",
-    "lede": "Cinco cacerías para la temporada 2027–28, todas con el permiso de caza de trofeo, la licencia, los guías, el campamento, la manutención y el transporte incluidos. El precio es a consultar porque el importe de los permisos se fija cada temporada en una subasta pública del Gobierno.",
+    "lede": "Cinco cacerías para la temporada 2027–28, todas con el permiso de caza de trofeo, la licencia, los guías, el campamento, la manutención y el transporte incluidos. Los precios parten de 25.000 USD por cazador. El importe de los permisos de trofeo se fija cada temporada en una subasta pública del Gobierno, por lo que le confirmamos el precio exacto cuando nos consulte.",
     "north_h2": "Caza de montaña en Gilgit-Baltistán",
     "north_text": "Cacerías de alta montaña en el Karakórum y el Himalaya, con inicio y final en Islamabad.",
     "south_h2": "Cacerías en el sur de Pakistán",
@@ -314,6 +317,7 @@ HUNTS_ES = {
         "route": "De Islamabad a Islamabad",
         "permit": "un íbice del Himalaya",
         "img_alt": "Un cazador con un íbice del Himalaya bajo cumbres nevadas en el Alto Hunza",
+        "home_img_alt": "Un cazador estrecha la mano de su guía junto a un íbice del Himalaya en las montañas nevadas de Gilgit-Baltistán",
         "gallery": [
             ["ibex-group", "Cazadores y guías con un íbice del Himalaya bajo las cumbres de Hunza"],
             ["ibex-dark", "Un íbice del Himalaya adulto con su oscuro pelaje de invierno"],
@@ -352,6 +356,7 @@ HUNTS_ES = {
         "route": "De Islamabad a Islamabad",
         "permit": "un carnero azul",
         "img_alt": "Un trofeo de carnero azul frente a una cumbre nevada en el valle de Shimshal",
+        "home_img_alt": "Naeem Ud Din, nuestro cazador profesional, con un carnero azul adulto en las montañas de Gilgit-Baltistán",
         "gallery": [
             ["hunters-climbing", "Cazadores y un guía escalando una pared de roca empinada"],
         ],

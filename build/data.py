@@ -56,6 +56,17 @@ NOT_INCLUDED = [
     "Any service not listed as included",
 ]
 
+# Prices for 2027–28 in US dollars, one hunter, trophy permit and licence fee included.
+# None means "on request". Shown as "From US$…" on cards, hunt pages and rate tables.
+PRICE_FROM = {
+    "astore-markhor": None,
+    "himalayan-ibex": 25000,
+    "blue-sheep": 56000,
+    "blanford-urial-sindh-ibex": 54000,
+    "punjab-urial": None,
+}
+COMPANION_PRICE = 5000  # non-hunting companion, all hunts with a rate table
+
 PERMIT_NOTE = ("Rates are based on trophy permit fees for the 2027–28 season. Permits are allocated to Pakistani "
                "outfitters through an open government auction. We absorb minor increases; a substantial rise in "
                "permit fees will be communicated and invoiced separately.")
@@ -118,6 +129,8 @@ HUNTS = [
         "permit": "Himalayan Ibex",
         "extras": GILGIT_EXTRAS,
         "img": "ibex-hunza", "img_alt": "A hunter with a Himalayan ibex below snow-covered peaks in Upper Hunza",
+        "home_img": "ibex-handshake",  # home page card only
+        "home_img_alt": "A hunter shakes hands with his guide over a Himalayan ibex in the snow-covered mountains of Gilgit-Baltistan",
         "gallery": [("ibex-group", "Hunters and guides with a Himalayan ibex beneath the peaks of Hunza"),
                     ("ibex-dark", "A mature Himalayan ibex in its dark winter coat"),
                     ("ibex-heritage", "A Himalayan ibex hunt from the early years of Hunt Venture Safaris")],
@@ -156,6 +169,8 @@ HUNTS = [
         "permit": "Blue Sheep",
         "extras": GILGIT_EXTRAS,
         "img": "bluesheep-peak", "img_alt": "A blue sheep trophy facing a snow-covered peak in the Shimshal Valley",
+        "home_img": "bluesheep-naeem",  # home page card only
+        "home_img_alt": "Naeem Ud Din, our professional hunter, with a mature blue sheep in the mountains of Gilgit-Baltistan",
         "gallery": [("hunters-climbing", "Hunters and a guide climbing a steep rock face")],
         "summary": "The highest and most remote of our hunts: a two-day trek into the Shimshal Valley, then seven full days at 3,200–4,500 m.",
         "card": "Found in the high-altitude regions of northern Pakistan, offering an exhilarating hunt in breathtaking landscapes.",

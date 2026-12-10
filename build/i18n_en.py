@@ -36,6 +36,9 @@ UI = {
     "office": "Office",
     "phone": "Phone",
     "rates_on_request": "On request",
+    "price_from": "From {p}",
+    "price_on_request": "Rate on request",
+    "permit_included": "Trophy permit and licence fee included",
     "view_hunt": "View the hunt",
     "enquire_hunt": "Ask for the 2027–28 rate",
     "since": "Since",
@@ -103,7 +106,7 @@ UI = {
 
 HOME = {
     "title": "Trophy Hunting in Pakistan Since 1989 | Hunt Venture Safaris",
-    "description": "Government-licensed (No. 2087) hunting outfitter in Gilgit since 1989. Astore markhor, Himalayan ibex, blue sheep and urial hunts. Rates on request.",
+    "description": "Government-licensed (No. 2087) hunting outfitter in Gilgit since 1989. Astore markhor, Himalayan ibex, blue sheep and urial hunts from US$25,000.",
     "eyebrow": "Gilgit-Baltistan · Pakistan · Season 2027–28",
     "h1": "Trophy hunting in Pakistan since 1989",
     "lede": "Hunt Venture Safaris is a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
@@ -144,9 +147,9 @@ HOME = {
 
 HUNTS_INDEX = {
     "title": "Hunts in Pakistan: Markhor, Ibex, Blue Sheep, Urial | HVS",
-    "description": "Five guided hunts in Gilgit-Baltistan, Sindh–Balochistan and Punjab: season dates, altitude, duration and itineraries for 2027–28. Rates on request.",
+    "description": "Five guided hunts in Gilgit-Baltistan, Sindh–Balochistan and Punjab: season dates, altitude, duration and itineraries for 2027–28. Hunts from US$25,000, permit included.",
     "h1": "Hunts in Pakistan",
-    "lede": "Five hunts for season 2027–28, each with the trophy permit, licence fee, guides, camp, meals and transport included. Rates are on request because permit fees are set by government auction each season.",
+    "lede": "Five hunts for season 2027–28, each with the trophy permit, licence fee, guides, camp, meals and transport included. Prices start from US$25,000 per hunter. Trophy permit fees are set by government auction each season, so we confirm your exact rate when you enquire.",
     "north_h2": "Gilgit-Baltistan mountain hunts",
     "north_text": "High-altitude hunts in the Karakoram and Himalaya, starting and finishing in Islamabad.",
     "south_h2": "Southern Pakistan hunts",
