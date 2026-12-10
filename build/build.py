@@ -369,12 +369,98 @@ def md(text):
     return markdown.markdown(text, extensions=["tables", "sane_lists"])
 
 
+def team_html():
+    cards = []
+    for m in TEAM:
+        if m.get("photo"):
+            media = picture(m["photo"], m["photo_alt"], "(max-width: 700px) 100vw, 260px", cls="team-photo", fit=m.get("photo_pos"))
+        else:
+            media = f'<div class="team-photo team-monogram" aria-hidden="true">{E(m["initials"])}</div>'
+        bio = "".join(f"<p>{E(x)}</p>" for x in m["bio"])
+        anchor = C.person_id(m).split("#")[1]
+        cards.append(f'<article class="team-card" id="{anchor}">{media}<div class="team-body"><h3>{E(m["name"])}</h3>'
+                     f'<p class="team-role">{E(m["role"])}</p>{bio}</div></article>')
+    return f'<div class="team-grid">{"".join(cards)}</div>'
+
+
+ABOUT_HANDLE = [
+    ("Govt. Licence No. 2087", "We take part in the government's open auction for trophy permits, and we handle the permit, the provincial shooting licence, the firearm documents and the liaison with the authorities."),
+    ("Licensed guides on every hunt", "Every hunt is led by a licensed guide and professional hunter, supported by shikar guides, cooks and staff from the area."),
+    ("Planned for the mountains", "We plan conservatively around weather and altitude, and we keep our own 4×4 transport in case flights to Gilgit are cancelled."),
+    ("Your trophy, looked after", "Our team takes care of the trophy from field care to skinning, salting and packing, and completes the trophy permit formalities."),
+]
+
+ABOUT_REGIONS = [
+    ("Gilgit-Baltistan", "Karakoram, Himalaya and Hindu Kush",
+     [("Astore Markhor", "astore-markhor", "Nagar, Skardu, Astore, Gilgit, Bunji, Kargah"),
+      ("Himalayan Ibex", "himalayan-ibex", "Upper Hunza"),
+      ("Blue Sheep", "blue-sheep", "Shimshal Valley")]),
+    ("Sindh–Balochistan", "The desert ranges of Dureji",
+     [("Blanford Urial & Sindh Ibex", "blanford-urial-sindh-ibex", "Dureji")]),
+    ("Punjab", "The hills of northern Punjab",
+     [("Punjab Urial", "punjab-urial", "Kala Bagh, Jhelum, Padri")]),
+]
+
+
+def page_about():
+    L = EN
+    U = L.UI
+    year = COMPANY["founded"]
+    crumbs = [(U["home_crumb"], "/"), ("About", None)]
+    hp = lambda slug: L.PATHS["hunt"].format(slug=slug)
+    why = "".join(f'<div class="why-item"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in ABOUT_HANDLE)
+    reg = "".join(
+        f'<article class="region-card"><h3>{E(r)}</h3><p class="region-sub">{E(sub)}</p><ul>'
+        + "".join(f'<li><a href="{hp(slug)}">{E(n)}</a><span>{E(area)}</span></li>' for n, slug, area in hs)
+        + "</ul></article>" for r, sub, hs in ABOUT_REGIONS)
+    maps = "https://www.google.com/maps/search/?api=1&query=Hotel%20Riveria%20Chinar%20Bagh%20Gilgit"
+    address = "<br>".join(E(x) for x in COMPANY["address_lines"])
+    story = f'''<section class="band band-tight" aria-labelledby="story-h"><div class="wrap split split-photo about-story">
+  <div>{heading("Our story", "A legacy since " + year, hid="story-h")}
+    <p>Hunt Venture Safaris (Pvt) Limited was founded in Gilgit in {year} and is one of the first trophy hunting companies in Gilgit-Baltistan. Since then we have welcomed hunters from around the world to the mountains of northern Pakistan, and to the hills of the south.</p>
+    <p>Our work is built on respect for the mountains and the animals that live in them, on sustainable hunting, and on a long relationship with the communities who manage the hunting areas.</p>
+    <p><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">See the gallery {icon("arrow")}</a></p>
+  </div>
+  <figure class="split-media about-photo">{picture("markhor-heritage", "A markhor hunt from the early years of Hunt Venture Safaris", "(max-width: 860px) 100vw, 55vw")}<figcaption>From our early years in the mountains</figcaption></figure>
+</div></section>'''
+    visit = f'''<section class="band" aria-labelledby="visit-h"><div class="wrap two-col about-visit">
+  <div>{heading("Beyond hunting", "Tours, treks and expeditions")}
+    <p>Outside the hunting season, and for companions who do not hunt, we organise tours, trekking, jeep safaris and mountaineering expeditions across the Karakoram, Himalaya and Hindu Kush.</p>
+    <p><a class="hvs-btn hvs-btn-secondary" href="/tours-and-expeditions/">Tours and expeditions</a></p>
+  </div>
+  <div class="visit-card">{heading("Visit us", "Our office in Gilgit", hid="visit-h")}
+    <p>{address}</p>
+    <p><a href="tel:+923111667829">+92 311 166 7829</a> <span class="muted">· WhatsApp</span><br><a href="tel:+923009893205">+92 300 989 3205</a><br><a href="mailto:{COMPANY["email"]}">{COMPANY["email"]}</a></p>
+    <p><a class="hvs-btn hvs-btn-secondary" href="{maps}" rel="noopener">{icon("pin")} Open in Google Maps</a></p>
+  </div>
+</div></section>'''
+    head = heading("Gilgit · Since " + year, "About Hunt Venture Safaris",
+                   "A Gilgit outfitter, licensed by the government and guiding hunters from around the world since " + year + ".", level=1)
+    body = (f'<div class="wrap page-head">{breadcrumb(L, crumbs)}{head}</div>'
+            + story
+            + C.trust(L)
+            + section(heading("Our team", "The people who guide you",
+                              "Hunt Venture Safaris is a family company. When you hunt with us, one of us is responsible for your hunt from the first enquiry to the day you fly home.",
+                              hid="team-h") + team_html(), cls="band-deep", label="team-h")
+            + section(heading("How we work", "Everything in Pakistan, handled",
+                              "Your job is the mountain. We take care of the permits, the paperwork, the travel and the camp.", hid="work-h")
+                      + f'<div class="why-grid">{why}</div>', label="work-h")
+            + section(heading("Where we hunt", "Three regions, five hunts", hid="where-h")
+                      + f'<div class="region-grid">{reg}</div><p class="region-more"><a class="hvs-btn hvs-btn-secondary" href="{L.PATHS["hunts"]}">All hunts for season 2027–28</a></p>',
+                      cls="band-deep", label="where-h")
+            + visit
+            + cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"]))
+    ld = [breadcrumb_ld(crumbs),
+          {"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/about/", "name": "About Hunt Venture Safaris", "about": {"@id": C.ORG_ID}},
+          C.org_ld(), {"@context": "https://schema.org", "@graph": [C.person_ld(m, full=True) for m in TEAM]}]
+    write("/about/", page(L, path="/about/", title="About Hunt Venture Safaris: Gilgit Since " + year,
+                          description="Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since " + year
+                                      + ", guiding hunts across the Karakoram, Himalaya and Hindu Kush. Meet the team.",
+                          body=body, current="about", ld=ld, og_image="/assets/img/team-naeem-960.jpg"), "en")
+
+
 def pages_en_only():
-    prose_page("/about/", "About Hunt Venture Safaris: Gilgit Since 1996",
-               "Hunt Venture Safaris (Pvt) Limited: government licence No. 2087, Gilgit-based since 1996, guiding hunts across the Karakoram, Himalaya and Hindu Kush.",
-               "About Hunt Venture Safaris", "A Gilgit outfitter, licensed by the government and guiding hunters from around the world since 1996.",
-               md(ABOUT_MD).replace("<p>[[TEAM]]</p>", team_html()), "About", current="about", ld_type="AboutPage",
-               extra_ld=[C.org_ld(), {"@context": "https://schema.org", "@graph": [C.person_ld(m, full=True) for m in TEAM]}], image=("markhor-heritage", "An Astore markhor hunt from the early years of Hunt Venture Safaris"))
+    page_about()
     prose_page("/conservation/", "Conservation and Community Hunting Areas | HVS",
                "How regulated trophy hunting works in community-controlled areas of Gilgit-Baltistan, and how hunts contribute to wildlife and local communities.",
                "Conservation and community hunting areas", "Trophy hunting in Gilgit-Baltistan is regulated, limited and run with the communities who live alongside the wildlife.",
@@ -391,55 +477,6 @@ def pages_en_only():
                "How Hunt Venture Safaris collects and uses the details you send through our enquiry form, email and WhatsApp.",
                "Privacy policy", f"Last updated {datetime.date.today().strftime('%-d %B %Y')}.", md(PRIVACY_MD), "Privacy")
 
-
-def team_html():
-    cards = []
-    for m in TEAM:
-        if m.get("photo"):
-            media = picture(m["photo"], m["photo_alt"], "(max-width: 700px) 100vw, 380px", cls="team-photo")
-        else:
-            media = f'<div class="team-photo team-monogram" aria-hidden="true">{E(m["initials"])}</div>'
-        bio = "".join(f"<p>{E(x)}</p>" for x in m["bio"])
-        cards.append(f'<article class="team-card">{media}<div class="team-body"><h3>{E(m["name"])}</h3>'
-                     f'<p class="team-role">{E(m["role"])}</p>{bio}</div></article>')
-    return f'<div class="team-grid">{"".join(cards)}</div>'
-
-
-ABOUT_MD = """
-## A legacy since 1996
-
-Hunt Venture Safaris (Pvt) Limited was founded in Gilgit in 1996 and is one of the first trophy hunting companies in Gilgit-Baltistan. Since then we have welcomed hunters from around the world to the mountains of northern Pakistan, and to the hills of the south.
-
-Our work is built on respect for the mountains and the animals that live in them, on sustainable hunting, and on a long relationship with the communities who manage the hunting areas.
-
-## The people who guide you
-
-Hunt Venture Safaris is a family company. When you hunt with us, one of us is responsible for your hunt from the first enquiry to the day you fly home.
-
-[[TEAM]]
-
-## Govt. Licence No. 2087
-
-We operate under government licence No. 2087. As a licensed Pakistani outfitter we take part in the government's open auction for trophy permits, and we handle the permit, the provincial shooting licence, the firearm documents and the liaison with the authorities for every hunter we guide.
-
-## Where we hunt
-
-- **Gilgit-Baltistan:** Astore markhor in Nagar, Skardu, Astore, Gilgit, Bunji and Kargah; Himalayan ibex in Upper Hunza; blue sheep in the Shimshal Valley.
-- **Sindh–Balochistan:** Blanford urial and Sindh ibex in Dureji.
-- **Punjab:** Punjab urial in Kala Bagh, Jhelum and Padri.
-
-See [all hunts for season 2027–28](/hunts/).
-
-## How we work
-
-Every hunt is led by a licensed guide and professional hunter, supported by shikar guides, cooks and staff from the area. We plan conservatively around weather and altitude, we keep our own 4x4 transport in case flights to Gilgit are cancelled, and we look after the trophy from field care to packing.
-
-Beyond hunting, we organise [tours, treks, jeep safaris and mountaineering expeditions](/tours-and-expeditions/) across the Karakoram, Himalaya and Hindu Kush.
-
-## Visit us in Gilgit
-
-Our office is at Hotel Riveria, River View Road, Chinar Bagh, Gilgit, Gilgit-Baltistan, Pakistan – 15100. Call +92 311 166 7829 (also WhatsApp) or +92 300 989 3205, or email huntventuresafaris@gmail.com. [All contact details](/contact/).
-"""
 
 CONSERVATION_MD = """
 ## Community-controlled hunting areas

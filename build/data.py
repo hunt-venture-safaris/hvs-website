@@ -31,6 +31,7 @@ TEAM = [
         "name": "Naeem Ud Din",
         "initials": "NU",
         "photo": "team-naeem",
+        "photo_pos": "64% 30%",
         "photo_alt": "Naeem Ud Din with a blue sheep in the mountains of Gilgit-Baltistan",
         "role": "Managing Director · Professional Hunter",
         "bio": [
@@ -42,6 +43,7 @@ TEAM = [
         "name": "Furrukh Ejaz",
         "initials": "FE",
         "photo": "team-furrukh",
+        "photo_pos": "44% 45%",
         "photo_alt": "Furrukh Ejaz in the cockpit during his years as a Pakistan Army Aviation pilot",
         "role": "Director",
         "bio": [
@@ -54,6 +56,7 @@ TEAM = [
         "name": "Muhammad Sheryar",
         "initials": "MS",
         "photo": "team-sheryar",
+        "photo_pos": "50% 40%",
         "photo_alt": "Muhammad Sheryar in a mountain valley in northern Pakistan",
         "role": "Director of Operations · Boots on the ground",
         "bio": [
@@ -65,6 +68,7 @@ TEAM = [
         "name": "Ali Ahsan",
         "initials": "AA",
         "photo": "team-ali",
+        "photo_pos": "52% 35%",
         "photo_alt": "Ali Ahsan in a snow-covered mountain valley in northern Pakistan",
         "role": "Digital Marketing & Social Media",
         "bio": [

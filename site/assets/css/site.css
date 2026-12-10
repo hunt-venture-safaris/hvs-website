@@ -212,17 +212,36 @@ td { min-width: 140px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print { .site-header, .sticky-bar, .cta-band, .hvs-footer { display: none; } }
 
-/* Team cards on the About page */
-.prose .team-grid { width: calc(min(var(--container-max), 100vw) - 2 * var(--gutter)); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); margin: var(--space-5) 0 var(--space-6); }
-.team-card { background: var(--panel); border-top: var(--rule-width) solid var(--brass-rule); border-radius: var(--radius-1); overflow: hidden; display: flex; flex-direction: column; }
-.team-photo, .team-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.team-monogram { display: grid; place-items: center; background: var(--field-deep); color: var(--brass); font-family: var(--font-display); font-size: 56px; letter-spacing: 0.04em; }
+/* About page */
+.about-story p { margin: 0 0 var(--space-4); max-width: 62ch; }
+.about-photo { margin: 0; }
+.about-photo figcaption { margin-top: var(--space-2); font-size: 14px; color: var(--ink-muted); }
+.team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); }
+.team-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); background: var(--panel); border-top: var(--rule-width) solid var(--brass-rule); border-radius: var(--radius-1); overflow: hidden; }
+.team-photo { display: block; align-self: start; aspect-ratio: 4 / 5; }
+.team-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.team-monogram { display: grid; place-items: center; background: var(--field-deep); color: var(--brass); font-family: var(--font-display); font-size: 48px; }
 .team-body { padding: var(--space-5); }
-.prose .team-body h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 26px; line-height: 32px; }
-.prose .team-body .team-role { margin: var(--space-1) 0 var(--space-4); color: var(--brass); font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; }
-.prose .team-body p { font-size: 16px; line-height: 26px; }
-.prose .team-body p:last-child { margin-bottom: 0; }
-@media (max-width: 640px) { .prose .team-grid { width: auto; grid-template-columns: 1fr; } }
+.team-body h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 26px; line-height: 32px; }
+.team-role { margin: var(--space-1) 0 var(--space-3); color: var(--brass); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.team-body p:not(.team-role) { margin: 0 0 var(--space-3); font-size: 15px; line-height: 24px; color: var(--ink-muted); }
+.team-body p:last-child { margin-bottom: 0; }
+@media (max-width: 1100px) { .team-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .team-card { grid-template-columns: 1fr; } .team-photo { aspect-ratio: 4 / 3; } }
+.region-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); }
+.region-card { background: var(--panel); border-top: var(--rule-width) solid var(--brass-rule); border-radius: var(--radius-1); padding: var(--space-5); }
+.region-card h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 24px; line-height: 30px; }
+.region-sub { margin: var(--space-1) 0 var(--space-4); color: var(--ink-muted); font-size: 15px; }
+.region-card ul { list-style: none; margin: 0; padding: 0; }
+.region-card li { display: flex; flex-direction: column; gap: 2px; padding: var(--space-3) 0; border-top: 1px solid rgba(201,164,92,.25); }
+.region-card li a { color: var(--ink); font-weight: 600; text-decoration-color: var(--brass-rule); text-underline-offset: 3px; }
+.region-card li a:hover { color: var(--brass); }
+.region-card li span { font-size: 14px; color: var(--ink-muted); }
+.region-more { margin: var(--space-6) 0 0; }
+@media (max-width: 900px) { .region-grid { grid-template-columns: 1fr; } }
+.about-visit p { margin: 0 0 var(--space-4); }
+.visit-card { background: var(--panel); border-top: var(--rule-width) solid var(--brass-rule); border-radius: var(--radius-1); padding: var(--space-6); }
+.visit-card a:not(.hvs-btn) { color: var(--ink); }
 
 /* Prices */
 .card-foot-price { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
