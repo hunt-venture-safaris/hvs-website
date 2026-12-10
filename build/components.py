@@ -89,6 +89,7 @@ def footer(L, hunts):
         <p><a href="tel:+923111667829">+92 311 166 7829</a> <span class="muted">· WhatsApp</span><br><a href="tel:+923009893205">+92 300 989 3205</a><br><a href="mailto:{COMPANY["email"]}">{COMPANY["email"]}</a></p>
         <p>{"<br>".join(E(x) for x in COMPANY["address_lines"])}</p>
       </address>
+      <p class="footer-social"><a class="social-link" href="{COMPANY["social"][0]}" rel="noopener me" target="_blank" aria-label="{E(U["instagram_label"])}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg><span>@hvs.pak</span></a></p>
     </div>
     <div><h2>{E(U["footer_hunts"])}</h2><ul>{hunt_links}</ul></div>
     <div><h2>{E(U["footer_company"])}</h2><ul>{comp}</ul></div>

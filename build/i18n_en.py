@@ -36,6 +36,7 @@ UI = {
     "office": "Office",
     "phone": "Phone",
     "rates_on_request": "On request",
+    "instagram_label": "Follow Hunt Venture Safaris on Instagram (@hvs.pak)",
     "price_from": "From {p}",
     "price_on_request": "Rate on request",
     "permit_included": "Trophy permit and licence fee included",
