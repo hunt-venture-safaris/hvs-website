@@ -59,7 +59,7 @@ UI = {
     "footer_agents": "For booking agents",
     "footer_privacy": "Privacy",
     "footer_tagline": "Government-licensed trophy hunting outfitter in Gilgit-Baltistan since 1996. Hunting, tours and trekking, jeep safaris and mountaineering across the Karakoram, Himalaya and Hindu Kush.",
-    "rights": "© {year} Hunt Venture Safaris (Pvt) Limited · Govt. Licence No. 2087",
+    "rights": "© {year} Hunt Venture Safaris (Pvt) Limited · Govt. Licence ID-2087",
     "replies": "We usually reply within 10–15 minutes.",
     # spec labels
     "spec_species": "Species",
@@ -109,7 +109,7 @@ UI = {
 
 HOME = {
     "title": "Licensed Trophy Hunting in Pakistan | Hunt Venture Safaris",
-    "description": "Government-licensed (No. 2087) hunting outfitter in Gilgit since 1996. Astore markhor, Himalayan ibex, blue sheep and urial hunts from US$25,000.",
+    "description": "Government-licensed (ID-2087) hunting outfitter in Gilgit since 1996. Astore markhor, Himalayan ibex, blue sheep and urial hunts from US$25,000.",
     "eyebrow": "Gilgit-Baltistan · Pakistan · Season 2027–28",
     "h1": "Licensed trophy hunting in Pakistan since 1996",
     "lede": "Hunt Venture Safaris is a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
@@ -125,7 +125,7 @@ HOME = {
     "why_eyebrow": "Why Hunt Venture Safaris",
     "why_h2": "Decades in the mountains of Gilgit-Baltistan",
     "why_points": [
-        ["Licensed since 1996", "One of the first trophy hunting companies in Gilgit-Baltistan, operating under Govt. Licence No. 2087."],
+        ["Licensed since 1996", "One of the first trophy hunting companies in Gilgit-Baltistan, operating under Govt. Licence ID-2087."],
         ["Permits and paperwork handled", "We secure the trophy permit, the provincial licence and the firearm documents, and liaise with the government for you."],
         ["Local guides who know the ground", "Every hunt is led by a licensed guide and professional hunter, with shikar guides from the community that manages the area."],
         ["Hunting that pays for conservation", "Hunts take place in community-controlled areas, and every hunt contributes to the species and to the local communities."],
@@ -242,7 +242,7 @@ CONTACT = {
     "office_text": "Our office is at Hotel Riveria on River View Road, Chinar Bagh, in the centre of Gilgit.",
     "map": "Open in Google Maps",
     "company_h": "Company details",
-    "company_lines": ["Hunt Venture Safaris (Pvt) Limited", "Govt. Licence No. 2087", "Established 1996"],
+    "company_lines": ["Hunt Venture Safaris (Pvt) Limited", "Govt. Licence ID-2087", "Established 1996"],
     "enquire_h": "Planning a hunt?",
     "enquire_text": "Use the enquiry form to send your species, month and party size in one message.",
 }

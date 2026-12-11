@@ -59,7 +59,7 @@ UI = {
     "footer_agents": "Para agencias",
     "footer_privacy": "Privacidad",
     "footer_tagline": "Organizador de caza de trofeos con licencia gubernamental en Gilgit-Baltistán desde 1996. Caza, viajes y trekking, safaris en todoterreno y montañismo en el Karakórum, el Himalaya y el Hindu Kush.",
-    "rights": "© {year} Hunt Venture Safaris (Pvt) Limited · Licencia gubernamental n.º 2087",
+    "rights": "© {year} Hunt Venture Safaris (Pvt) Limited · Licencia gubernamental ID-2087",
     "replies": "Solemos responder en 10–15 minutos.",
     # spec labels
     "spec_species": "Especie",
@@ -109,7 +109,7 @@ UI = {
 
 HOME = {
     "title": "Caza de trofeos con licencia en Pakistán | Hunt Venture Safaris",
-    "description": "Outfitter con licencia oficial n.º 2087 en Gilgit desde 1996. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial desde 25.000 USD.",
+    "description": "Outfitter con licencia oficial ID-2087 en Gilgit desde 1996. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial desde 25.000 USD.",
     "eyebrow": "Gilgit-Baltistán · Pakistán · Temporada 2027–28",
     "h1": "Caza de trofeos con licencia en Pakistán desde 1996",
     "lede": "Hunt Venture Safaris es un organizador de caza con licencia gubernamental y sede en Gilgit. Organizamos cacerías de markhor de Astore, íbice del Himalaya, carnero azul (bharal) y urial en el Karakórum, el Himalaya y el Hindu Kush, y nos ocupamos de los permisos, de la documentación y de la montaña.",
@@ -125,7 +125,7 @@ HOME = {
     "why_eyebrow": "Por qué Hunt Venture Safaris",
     "why_h2": "Décadas en las montañas de Gilgit-Baltistán",
     "why_points": [
-        ["Con licencia desde 1996", "Una de las primeras empresas de caza de trofeos de Gilgit-Baltistán, con licencia gubernamental n.º 2087."],
+        ["Con licencia desde 1996", "Una de las primeras empresas de caza de trofeos de Gilgit-Baltistán, con licencia gubernamental ID-2087."],
         ["Permisos y trámites resueltos", "Tramitamos el permiso de caza de trofeo, la licencia provincial de caza y la documentación de las armas, y gestionamos por usted la relación con la Administración."],
         ["Guías locales que conocen el terreno", "Cada cacería la dirige un guía con licencia y cazador profesional, con guías de caza (shikar) de la comunidad que gestiona el coto."],
         ["Caza que financia la conservación", "Las cacerías se desarrollan en cotos gestionados por las comunidades locales, y cada una contribuye a la especie y a esas comunidades."],
@@ -242,7 +242,7 @@ CONTACT = {
     "office_text": "Nuestra oficina está en el Hotel Riveria, River View Road, Chinar Bagh, en el centro de Gilgit.",
     "map": "Abrir en Google Maps",
     "company_h": "Datos de la empresa",
-    "company_lines": ["Hunt Venture Safaris (Pvt) Limited", "Licencia gubernamental n.º 2087", "Fundada en 1996"],
+    "company_lines": ["Hunt Venture Safaris (Pvt) Limited", "Licencia gubernamental ID-2087", "Fundada en 1996"],
     "enquire_h": "¿Está planificando una cacería?",
     "enquire_text": "Utilice el formulario de consulta para enviarnos la especie, el mes y el número de personas en un solo mensaje.",
 }

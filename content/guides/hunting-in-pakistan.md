@@ -8,7 +8,7 @@ updated: 2026-11-08
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex, punjab-urial
 ---
 
-> **In short:** Trophy hunting in Pakistan is legal under government quotas and permits, and visiting hunters book through a licensed Pakistani outfitter. Hunt Venture Safaris (Pvt) Limited, Govt. Licence No. 2087, arranges the permit, the firearm documents and your travel within Pakistan. These guides explain each step.
+> **In short:** Trophy hunting in Pakistan is legal under government quotas and permits, and visiting hunters book through a licensed Pakistani outfitter. Hunt Venture Safaris (Pvt) Limited, Govt. Licence ID-2087, arranges the permit, the firearm documents and your travel within Pakistan. These guides explain each step.
 
 Hunts take place in Gilgit-Baltistan for [Astore Markhor](/hunts/astore-markhor/), [Himalayan Ibex](/hunts/himalayan-ibex/) and [Blue Sheep](/hunts/blue-sheep/), and in southern Pakistan for the [Blanford Urial and Sindh Ibex combination](/hunts/blanford-urial-sindh-ibex/) and [Punjab Urial](/hunts/punjab-urial/).
 

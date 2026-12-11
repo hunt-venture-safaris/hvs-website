@@ -6,8 +6,8 @@ SITE = "https://huntventuresafaris.com"
 COMPANY = {
     "name": "Hunt Venture Safaris",
     "legal": "Hunt Venture Safaris (Pvt) Limited",
-    "licence": "Govt. Licence No. 2087",
-    "licence_no": "2087",
+    "licence": "Govt. Licence ID-2087",
+    "licence_no": "ID-2087",
     "founded": "1996",
     "ranges": "Karakoram · Himalaya · Hindu Kush",
     "phones": ["+92 311 166 7829", "+92 300 989 3205"],
@@ -62,6 +62,7 @@ TEAM = [
         "bio": [
             "Sheryar is Naeem's son and carries the family's work into its next generation. He has hunted in the mountains of Gilgit-Baltistan for six years.",
             "As Director of Operations he is our boots on the ground, looking after each hunt in the field alongside the guides, camp staff and the community's game watchers.",
+            "A graduate software engineer, Sheryar has trekked to almost every base camp in the region, from K2 and Rakaposhi to Fairy Meadows. He loves discovering and exploring new places.",
         ],
     },
     {
@@ -72,7 +73,8 @@ TEAM = [
         "photo_alt": "Ali Ahsan in a snow-covered mountain valley in northern Pakistan",
         "role": "Digital Marketing & Social Media",
         "bio": [
-            "Ali brings our work in the mountains to hunters around the world. He holds a bachelor's degree in Information Technology and manages all of Hunt Venture Safaris' social media and digital marketing, sharing photographs, stories and news from every season so that hunters, booking agents and friends of the company can follow life in the field long before they book a hunt of their own.",
+            "Ali brings our work in the mountains to hunters around the world. He holds a bachelor's degree in Information Technology and manages all of Hunt Venture Safaris' social media and digital marketing.",
+            "He shares photographs, stories and news from every season, so that hunters, booking agents and friends of the company can follow life in the field long before they book a hunt of their own.",
         ],
     },
 ]

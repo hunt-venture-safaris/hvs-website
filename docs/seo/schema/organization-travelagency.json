@@ -13,7 +13,7 @@
     "height": 324
   },
   "image": "https://huntventuresafaris.com/assets/og/og-default.jpg",
-  "description": "Government-licensed (No. 2087) trophy hunting outfitter in Gilgit, Pakistan, since 1996. Guided hunts for Astore markhor, Himalayan ibex, blue sheep, Blanford urial, Sindh ibex and Punjab urial, plus tours, treks, jeep safaris and mountaineering expeditions in the Karakoram, Himalaya and Hindu Kush.",
+  "description": "Government-licensed (ID-2087) trophy hunting outfitter in Gilgit, Pakistan, since 1996. Guided hunts for Astore markhor, Himalayan ibex, blue sheep, Blanford urial, Sindh ibex and Punjab urial, plus tours, treks, jeep safaris and mountaineering expeditions in the Karakoram, Himalaya and Hindu Kush.",
   "foundingDate": "1996",
   "address": {
     "@type": "PostalAddress",
@@ -47,12 +47,12 @@
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "Pakistan government outfitter licence",
-    "value": "2087"
+    "value": "ID-2087"
   },
   "hasCredential": {
     "@type": "EducationalOccupationalCredential",
     "credentialCategory": "licence",
-    "name": "Government licence No. 2087"
+    "name": "Government licence ID-2087"
   },
   "areaServed": [
     {

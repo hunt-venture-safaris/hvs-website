@@ -10,7 +10,7 @@ Hunt Venture Safaris (HVS) is a government-licensed trophy hunting outfitter in 
 - **Dates:** "15 October – 30 April" (day, full month, spaced en dash). Seasons "2027–28" (closed en dash). Short form for cards only: "Mid Nov – mid Feb".
 - **Altitudes:** "2,500 m – 4,700 m" or "2,500–4,700 m" in tight spaces: comma thousands, a space before the unit. Dureji stays in feet as published: "500 – 3,000 ft (flat terrain)".
 - **Durations:** "20 days · 15 hunting days"; route "Islamabad to Islamabad". Use the middle dot `·` as the separator in meta lines.
-- **Credentials:** "Govt. Licence No. 2087" in compact lines, "Government Licence No. 2087" in running text. "Since 1996". Legal name "Hunt Venture Safaris (Pvt) Limited".
+- **Credentials:** "Govt. Licence ID-2087" in compact lines, "Government Licence ID-2087" in running text. "Since 1996". Legal name "Hunt Venture Safaris (Pvt) Limited".
 - **Prices:** never shown. Write "On request" and link to the enquiry form.
 - **Unknown facts:** write "TBC". Never invent a figure, testimonial or success rate.
 - **No emoji, no exclamation marks.**
