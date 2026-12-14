@@ -341,3 +341,15 @@ td { min-width: 140px; }
 .terms-list > div { padding: var(--space-5); background: var(--panel); border-radius: var(--radius-1); border-top: 2px solid var(--brass-rule); }
 .terms-list dt { font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); margin-bottom: var(--space-3); }
 .terms-list dd { margin: 0; line-height: 1.5; color: var(--ink); }
+
+/* Markhor auction alert sign-up */
+.signup-box { display: grid; grid-template-columns: 1fr 1.3fr; gap: var(--space-6); align-items: center; padding: var(--space-6); background: var(--panel); border-radius: var(--radius-1); border-top: 2px solid var(--brass-rule); }
+.signup-copy p:last-child { margin-bottom: 0; }
+.signup-row { display: grid; grid-template-columns: 1.4fr 1fr 1fr auto; gap: var(--space-3); }
+.signup-note { margin: var(--space-3) 0 0; font-size: 14px; color: var(--ink-soft, inherit); opacity: .85; }
+.signup-error { margin: var(--space-2) 0 0; color: #b3261e; font-size: 14px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 960px) { .signup-box { grid-template-columns: 1fr; } .signup-row { grid-template-columns: 1fr 1fr; } .signup-row input[type=email], .signup-row button { grid-column: 1 / -1; } }
+
+/* Let wide tables scroll inside guide articles instead of widening the page */
+.guide-grid > * { min-width: 0; }

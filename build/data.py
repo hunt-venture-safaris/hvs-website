@@ -124,6 +124,12 @@ COMPANION_PRICE = 5000
 # Single-species prices shown alongside the combination hunt
 SINGLE_PRICES = {"blanford-urial-sindh-ibex": [("sindh", 42000), ("blanford", 49000)]}
 
+# Markhor auction alert sign-ups go to a Google Form (huntventuresafaris@gmail.com) linked to a Google Sheet.
+AUCTION_FORM = {
+    "action": "https://docs.google.com/forms/d/e/1FAIpQLScDaHyPLknMD4MFxT58IvIUWY05BuIN7FutGYD9_JOcNeVccg/formResponse",
+    "email": "entry.1505657659", "name": "entry.1590450208", "country": "entry.1485116342", "page": "entry.2030925319",
+}
+
 # Gilgit-Baltistan Astore markhor permit auctions (sources in content/guides/astore-markhor-hunting-cost.md)
 MARKHOR_AUCTIONS = [  # season, permits, base, winning bids (US$)
     ("2026–27", "3", 200000, [356000, 301000, 294000]),

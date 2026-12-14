@@ -194,3 +194,29 @@
     if (e.key === 'ArrowRight') step(1);
   });
 })();
+
+/* Markhor auction alerts */
+(function () {
+  'use strict';
+  /* Markhor auction alerts: post to the Google Form, show a confirmation in place. */
+  Array.prototype.forEach.call(document.querySelectorAll('.signup-form'), function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = f.elements.email.value.trim(), err = f.querySelector('.signup-error');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.hidden = false; f.elements.email.focus(); return; }
+      err.hidden = true;
+      var body = new URLSearchParams();
+      body.append(f.getAttribute('data-f-email'), email);
+      body.append(f.getAttribute('data-f-name'), f.elements.name.value.trim());
+      body.append(f.getAttribute('data-f-country'), f.elements.country.value.trim());
+      body.append(f.getAttribute('data-f-page'), location.pathname);
+      var btn = f.querySelector('button'); btn.disabled = true;
+      var done = function () {
+        var box = f.parentNode, ok = box.querySelector('.signup-done');
+        f.hidden = true; ok.hidden = false; ok.focus();
+        try { if (window.va) window.va('event', { name: 'Auction alert sign-up', data: { page: location.pathname } }); } catch (x) {}
+      };
+      fetch(f.getAttribute('data-action'), { method: 'POST', mode: 'no-cors', body: body }).then(done, function () { btn.disabled = false; err.hidden = false; });
+    });
+  });
+})();

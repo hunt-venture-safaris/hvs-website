@@ -170,6 +170,7 @@ def page_hunt(L, h):
         secs.append(section(heading(None, U["h_rates"], hid="rate-h") + C.rates(L, h, L.PERMIT_NOTE, enquire), label="rate-h"))
         if h["slug"] == "astore-markhor":
             secs.append(section(markhor_auctions(L), cls="band-deep", label="auc-h"))
+            secs.append(section(C.auction_signup(L), cls="band-tight", label="signup-h"))
     else:
         secs.append(section(f'<div class="narrow">{heading(None, U["h_rates"], hid="rate-h")}<p>{E(U["punjab_note"])}</p><p><a class="hvs-btn hvs-btn-primary" href="{enquire}">{E(U["enquire_hunt"])}</a></p></div>', cls="band-deep", label="rate-h"))
     getting = U["getting_north"] if h["group"] == "north" else (U["getting_south"] if h.get("route") else U["getting_punjab"])
@@ -563,7 +564,7 @@ def pages_en_only():
     prose_page("/agents/", "For Booking Agents and Hunting Consultants | HVS",
                "Work with Hunt Venture Safaris, a licensed outfitter in Gilgit since 1996: hunt sheets for 2027–28, quick replies and full in-country logistics.",
                "For booking agents and hunting consultants", "Sell hunts in Pakistan with an outfitter that handles permits, paperwork and the mountain.",
-               md(AGENTS_MD), "Booking agents")
+               md(AGENTS_MD).replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>"), "Booking agents")
     prose_page("/tours-and-expeditions/", "Tours, Treks, Jeep Safaris & Expeditions, Gilgit | HVS",
                "Beyond hunting: tours and trekking, jeep safaris and mountaineering expeditions in the Karakoram, Himalaya and Hindu Kush. Ask for details.",
                "Tours, treks and expeditions", "Outside the hunting season, and for companions who do not hunt, we organise travel across the mountains of northern Pakistan.",
@@ -654,9 +655,13 @@ When you send an enquiry through our website, by email or on WhatsApp, we receiv
 
 The enquiry form on this website does not store your details on our website. It prepares a message that you send to us yourself, by WhatsApp or email.
 
+If you sign up for our markhor auction results, we store the email address, name and country you give us, and the page you signed up from, in a Google Form and Google Sheet in our company Google account.
+
 ## How we use it
 
 We use your details only to reply to your enquiry, to plan and book your hunt or trip, and to arrange the permits, documents and travel it needs. To do this we may share the necessary details with Pakistani government authorities (for permits, licences and firearm documents) and with airlines, hotels and transport providers involved in your trip.
+
+We use auction sign-ups only to email you the results of the markhor permit auction and the permits we have available, about once a year. Reply to any of these emails to be removed from the list.
 
 We do not sell your details or use them for advertising.
 
@@ -670,7 +675,7 @@ You can ask us at any time what details we hold about you, ask us to correct the
 
 ## Third-party services
 
-If you contact us on WhatsApp or by email, those services process your message under their own privacy policies. This website uses fonts from Google Fonts.
+If you contact us on WhatsApp or by email, those services process your message under their own privacy policies. This website uses fonts from Google Fonts. Auction sign-ups are stored with Google Forms and Google Sheets. We count visits with Vercel Web Analytics, which does not use cookies and does not record your name, email or other personal details.
 """
 
 
@@ -718,6 +723,7 @@ def pages_guides():
   <article class="prose">{html_body}</article>
   <aside class="guide-aside"><h2 class="h3">{E(G["back_hub"] if not hub else "Guides")}</h2><ul class="guide-list">{side}</ul>{'' if hub else f'<p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/">{E(G["back_hub"])} {icon("arrow")}</a></p>'}</aside>
 </div></section>
+{section(C.auction_signup(EN), cls="band-tight", label="signup-h") if slug == "astore-markhor-hunting-cost" else ""}
 {section(heading(None, G["related_hunts"], hid="gr-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="gr-h") if rel else ""}
 {cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
         ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage" if hub else "Article",

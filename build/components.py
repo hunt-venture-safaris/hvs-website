@@ -333,6 +333,26 @@ def rates(L, h, permit_note, enquire_href):
 <div class="hvs-note rate-note">{icon("info")}<div><strong>{E(U["please_note"])}</strong><p>{E(permit_note)}</p></div></div>'''
 
 
+def auction_signup(L):
+    """Sign-up box: get the next markhor permit auction results by email (posts to a Google Form)."""
+    from data import AUCTION_FORM as F
+    S = L.UI["auction_signup"]
+    return f'''<div class="signup-box" id="auction-alerts">
+  <div class="signup-copy"><p class="hvs-eyebrow">{E(S["eyebrow"])}</p><h2 class="h3" id="signup-h">{E(S["h"])}</h2><p>{E(S["text"])}</p></div>
+  <form class="signup-form" data-action="{F["action"]}" data-f-email="{F["email"]}" data-f-name="{F["name"]}" data-f-country="{F["country"]}" data-f-page="{F["page"]}" novalidate>
+    <div class="signup-row">
+      <label class="sr-only" for="su-email">{E(S["email"])}</label><input class="hvs-input" id="su-email" name="email" type="email" autocomplete="email" placeholder="{E(S["email"])}" required>
+      <label class="sr-only" for="su-name">{E(S["name"])}</label><input class="hvs-input" id="su-name" name="name" autocomplete="name" placeholder="{E(S["name"])}">
+      <label class="sr-only" for="su-country">{E(S["country"])}</label><input class="hvs-input" id="su-country" name="country" autocomplete="country-name" placeholder="{E(S["country"])}">
+      <button class="hvs-btn hvs-btn-primary" type="submit">{E(S["button"])}</button>
+    </div>
+    <p class="signup-note">{E(S["note"])} <a href="/privacy/">{E(S["privacy"])}</a></p>
+    <p class="signup-error" role="alert" hidden>{E(S["error"])}</p>
+  </form>
+  <div class="signup-done hvs-success" role="status" tabindex="-1" hidden>{icon("check")}<div><strong>{E(S["done_h"])}</strong><p>{E(S["done"])}</p></div></div>
+</div>'''
+
+
 def faq(items):
     return '<div class="faq">' + "".join(
         f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in items) + "</div>"
