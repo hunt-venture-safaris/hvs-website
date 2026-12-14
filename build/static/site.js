@@ -2,6 +2,21 @@
 (function () {
   'use strict';
 
+  /* Enquiry tracking (Vercel Web Analytics). Counts contact clicks and form enquiries by page. */
+  function track(name, data) { try { if (window.va) window.va('event', { name: name, data: data }); } catch (e) {} }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var kind = /^https:\/\/wa\.me\//.test(href) ? 'WhatsApp click' : /^mailto:/.test(href) ? 'Email click' : /^tel:/.test(href) ? 'Call click' : '';
+    if (!kind) {
+      if (/\/(plan-your-hunt|es\/planificar-caceria)\//.test(href) && !/\/(plan-your-hunt|es\/planificar-caceria)\//.test(location.pathname)) kind = 'Plan your hunt click';
+      else return;
+    }
+    var place = a.id || (a.closest('.sticky-bar') ? 'sticky bar' : a.closest('footer') ? 'footer' : a.closest('header, nav') ? 'header' : 'page');
+    track(kind, { page: location.pathname, place: place });
+  });
+
   /* Mobile navigation */
   var nav = document.getElementById('nav');
   if (nav) {
@@ -97,6 +112,7 @@
     }
     summary.hidden = true;
     var msg = buildMessage();
+    track('Enquiry form', { hunts: (msg.hunts.join(', ') || 'none').slice(0, 250), source: form.elements.source ? form.elements.source.value : 'website' });
     var endpoint = form.getAttribute('data-endpoint');
     if (endpoint) {
       var btn = form.querySelector('button[type="submit"]'); var label = btn.textContent;

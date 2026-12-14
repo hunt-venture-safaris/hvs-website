@@ -200,6 +200,8 @@ def page(L, *, path, title, description, body, current=None, alt_path=None, alte
 </main>
 {footer(L, L.HUNTS)}
 {sticky_html}
+<script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
