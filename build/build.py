@@ -531,8 +531,8 @@ def page_about():
   <div>
     <span class="hvs-eyebrow">Licensed and registered</span>
     <h2 id="lic-h">A registered Pakistani company</h2>
-    <p>Hunt Venture Safaris (Pvt) Limited is a private limited company in Gilgit, licensed by the government for trophy hunting under licence ID-2087. Every permit we arrange comes through the government's official auction.</p>
-    <ul class="badge-row"><li>Govt. Licence ID-2087</li><li>(Pvt) Limited company</li><li>Gilgit since {year}</li></ul>
+    <p>Hunt Venture Safaris (Pvt) Limited is a private limited company in Gilgit, licensed by the government for trophy hunting under licence ID-2087. Every permit we arrange comes through the government's official auction. In 2019 the company was registered with the Securities and Exchange Commission of Pakistan (SECP) and the Department of Tourist Services (DTS), and we opened our office at Hotel Riveria, Chinar Bagh, Gilgit.</p>
+    <ul class="badge-row"><li>Govt. Licence ID-2087</li><li>(Pvt) Limited company</li><li>SECP &amp; DTS registered 2019</li><li>Gilgit since {year}</li></ul>
     <p>Outside the hunting season, and for companions who do not hunt, we also organise <a href="/tours-and-expeditions/">tours, trekking and expeditions</a>.</p>
   </div>
   <div class="visit-card">
