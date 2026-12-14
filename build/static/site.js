@@ -132,10 +132,26 @@
     document.getElementById('send-wa').href = 'https://wa.me/923111667829?text=' + encodeURIComponent(msg.text);
     var subject = (T.msg_intro || 'Hunt enquiry') + (msg.hunts.length ? ' — ' + msg.hunts.join(', ') : '');
     document.getElementById('send-mail').href = 'mailto:huntventuresafaris@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg.text);
+    document.getElementById('send-wa').setAttribute('target', '_blank');
     if (note) { var p = panel.querySelector('.hvs-success p'); if (p) p.textContent = note; }
     panel.hidden = false; panel.focus();
     panel.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
+
+  /* After the enquiry is handed to WhatsApp or email, show the thank-you page.
+     Its page views, tagged with UTM values, count enquiries in Vercel Web Analytics (free plan). */
+  function toThanks(channel) {
+    var hunts = Array.prototype.slice.call(form.querySelectorAll('input[name="hunt"]:checked')).map(function (c) { return c.value; });
+    var src = form.elements.source ? form.elements.source.value : 'website';
+    var q = '?utm_source=' + encodeURIComponent(src || 'website') + '&utm_medium=enquiry&utm_campaign=' + channel +
+            '&utm_content=' + encodeURIComponent(hunts.join('+') || 'none');
+    try { sessionStorage.removeItem(DRAFT); } catch (e) {}
+    setTimeout(function () { location.href = form.getAttribute('data-thanks') + q; }, channel === 'email' ? 1500 : 800);
+  }
+  ['send-wa', 'send-mail'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('click', function () { toThanks(id === 'send-wa' ? 'whatsapp' : 'email'); });
+  });
 
   var copyBtn = document.getElementById('send-copy');
   if (copyBtn) copyBtn.addEventListener('click', function () {

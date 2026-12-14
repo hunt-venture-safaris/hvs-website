@@ -241,8 +241,8 @@ PLAN = {
 THANKS = {
     "title": "Gracias | Hunt Venture Safaris",
     "description": "Gracias por su consulta. Solemos responder en 10–15 minutos.",
-    "h1": "Gracias, hemos recibido su consulta",
-    "lede": "Solemos responder en 10–15 minutos. Si no tiene noticias nuestras, escríbanos por WhatsApp.",
+    "h1": "Gracias por su consulta",
+    "lede": "Compruebe que ha pulsado Enviar en WhatsApp o en su programa de correo. Solemos responder en 10–15 minutos; si no tiene noticias nuestras, escríbanos por WhatsApp.",
 }
 
 CONTACT = {
