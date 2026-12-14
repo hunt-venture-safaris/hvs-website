@@ -4,7 +4,7 @@ title: "Pakistan Hunting Season Dates 2027–28 | HVS"
 description: "Legal and recommended hunting periods for Astore markhor, Himalayan ibex, blue sheep, Blanford urial, Sindh ibex and Punjab urial."
 h1: "Hunting season dates in Pakistan, 2027–28"
 lede: "Pakistan's trophy hunting season runs through the autumn, winter and early spring. Here are the legal and recommended periods for each of our hunts in 2027–28, with altitude, duration and start city."
-updated: 2026-11-08
+updated: 2026-12-14
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex, punjab-urial
 ---
 
@@ -46,6 +46,24 @@ Season dates follow the official notification each season and may change. For re
 The mountain hunts take place in winter in the Karakoram, Himalaya and Hindu Kush, between 2,500 m and 4,700 m. Expect cold conditions and snow at height; personal clothing and equipment are yours to bring, while tents and camping equipment are provided.
 
 Weather varies by valley and by month. Ask us about typical conditions for your dates and we will advise on clothing and timing.
+
+## Frequently asked questions
+
+### When is the hunting season in Pakistan?
+
+Trophy hunting runs from autumn to spring. For 2027–28, the Astore markhor season is 15 October – 30 April, Himalayan ibex 1 November – 26 April, and blue sheep and the Blanford urial and Sindh ibex hunt 1 November – 30 April.
+
+### What is the best month to hunt Astore markhor and Himalayan ibex?
+
+Mid November to mid February.
+
+### When is the best time to hunt blue sheep?
+
+November, March and April. The hunt starts with a two-day trek into the Shimshal Valley.
+
+### Do the season dates change from year to year?
+
+Yes. They follow the official notification each season. The Gilgit-Baltistan 2026–27 season was reported as 15 October 2026 to 10 April 2027, and we confirm the dates for your hunt once the 2027–28 notification is issued.
 
 ## Check dates for your hunt
 

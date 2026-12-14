@@ -323,8 +323,10 @@ def rates(L, h, permit_note, enquire_href):
     cells = "".join(f'<div class="hvs-rate"><h3>{E(k)}</h3><p>{E(v)}</p></div>' for k, v in vals)
     basis = U["rate_basis"].format(route=h["route"]) if h.get("route") else ""
     basis = f'{basis} · {U["permit_included"]}' if basis else U["permit_included"]
+    cost_link = (f'<a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/astore-markhor-hunting-cost/">What a markhor hunt costs {icon("arrow")}</a>'
+                 if h["slug"] == "astore-markhor" and L.LANG == "en" else "")
     return f'''<div class="hvs-rates">{cells}</div>
-<div class="hvs-rates-meta"><span>{E(basis)}</span><a class="hvs-btn hvs-btn-secondary" href="{enquire_href}">{E(U["rate_cta"])}</a></div>
+<div class="hvs-rates-meta"><span>{E(basis)}</span>{cost_link}<a class="hvs-btn hvs-btn-secondary" href="{enquire_href}">{E(U["rate_cta"])}</a></div>
 <div class="hvs-note rate-note">{icon("info")}<div><strong>{E(U["please_note"])}</strong><p>{E(permit_note)}</p></div></div>'''
 
 

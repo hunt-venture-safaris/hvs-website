@@ -689,6 +689,13 @@ def pages_guides():
               "headline": meta.get("h1", slug), "description": meta.get("description", ""), "url": SITE + path,
               "inLanguage": "en-GB", "author": {"@id": C.ORG_ID}, "publisher": {"@id": C.ORG_ID},
               **({"dateModified": upd} if upd else {})}]
+        faq_m = re.search(r"^## Frequently asked questions\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+        if faq_m:
+            qas = re.findall(r"^### (.+?)\n\n(.+?)(?=\n\n### |\n*\Z)", faq_m.group(1).strip() + "\n", re.S | re.M)
+            if qas:
+                strip = lambda t: re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t).replace("*", "").strip()
+                ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qas]})
         write(path, page(EN, path=path, title=meta.get("title", slug), description=meta.get("description", ""), body=body_html,
                          current="planning", ld=ld), "en")
     return list(guides)

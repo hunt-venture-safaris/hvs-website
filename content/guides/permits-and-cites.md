@@ -4,7 +4,7 @@ title: "Trophy Hunting Permits & CITES in Pakistan | HVS"
 description: "How Pakistan allocates trophy permits by open government auction, what that means for your rate, and the CITES paperwork for your trophy."
 h1: "Trophy hunting permits and CITES in Pakistan"
 lede: "Every hunt we run is built around a government trophy hunting permit. This guide explains how those permits are allocated, what is included in your package, and which CITES documents your trophy will need."
-updated: 2026-11-08
+updated: 2026-12-14
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex, punjab-urial
 ---
 
@@ -26,7 +26,7 @@ Our 2027–28 rates are based on the trophy permit fees for that season. Because
 - Minor increases are absorbed by Hunt Venture Safaris.
 - A substantial rise in permit fees will be communicated and invoiced separately.
 
-We publish no prices on this site. Write to us for a quotation for one or two hunters, a non-hunting companion or extra hunting days. Payment is 40% in advance, with the balance due before the hunt starts.
+Starting prices for each hunt are on its [hunt page](/hunts/), with the permit and licence fee included; for markhor, see [what an Astore markhor hunt costs](/hunting-in-pakistan/astore-markhor-hunting-cost/). Write to us for an exact quotation for one or two hunters, a non-hunting companion or extra hunting days. Payment is 40% in advance, with the balance due before the hunt starts.
 
 ## Permits included in your package
 
@@ -75,6 +75,24 @@ Rules change, so confirm the current requirements with your own authority and wi
 - For a markhor hunt, start your home-country import permit application as soon as your hunt is confirmed; processing can take months.
 
 Related guides: [Exporting your trophy from Pakistan](/hunting-in-pakistan/trophy-export/) and [Hunting season dates](/hunting-in-pakistan/hunting-seasons/). Hunts: [Astore Markhor](/hunts/astore-markhor/), [Himalayan Ibex](/hunts/himalayan-ibex/), [Blue Sheep](/hunts/blue-sheep/), [Blanford Urial and Sindh Ibex](/hunts/blanford-urial-sindh-ibex/), [Punjab Urial](/hunts/punjab-urial/).
+
+## Frequently asked questions
+
+### How are hunting permits allocated in Pakistan?
+
+Through an open government auction each autumn, within quotas approved under CITES. Outfitters bid for the permits; in Gilgit-Baltistan the 2026–27 auction offered 3 Astore markhor, 14 blue sheep and 100 Himalayan ibex permits.
+
+### Is the trophy permit included in your prices?
+
+Yes. Our starting prices include the trophy permit for one animal and the provincial shooting licence fee. Minor increases in permit fees are absorbed by Hunt Venture Safaris.
+
+### How much of the permit fee goes to local communities?
+
+About 80% of hunting revenue in Gilgit-Baltistan goes to the local communities for conservation and development, as reported by Dawn.
+
+### Do I need an import permit for a markhor trophy?
+
+Usually yes. Markhor is CITES Appendix I, so your own country normally issues an import permit before Pakistan issues the export permit. Start the application as soon as your hunt is confirmed.
 
 ## Ask about permits for your species
 

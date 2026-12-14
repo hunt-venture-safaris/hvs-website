@@ -315,7 +315,7 @@ HUNTS = [
 
 HUNT_BY_SLUG = {h["slug"]: h for h in HUNTS}
 
-GUIDES = ["permits-and-cites", "trophy-export", "firearms", "travel-and-logistics", "hunting-seasons"]
+GUIDES = ["permits-and-cites", "trophy-export", "firearms", "travel-and-logistics", "hunting-seasons", "astore-markhor-hunting-cost"]
 # Display order: best and cleanest photos first.
 GALLERY = [
     ('gallery-09', 'ibex', 'Himalayan ibex in a snow-covered valley', 'Íbice del Himalaya en un valle nevado'),

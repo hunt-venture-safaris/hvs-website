@@ -7,6 +7,10 @@
   ],
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/lander", "destination": "/", "permanent": true }
+    { "source": "/lander", "destination": "/", "permanent": true },
+    { "source": "/request-a-quote", "destination": "/plan-your-hunt/", "permanent": true },
+    { "source": "/request-a-quote/", "destination": "/plan-your-hunt/", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact/", "permanent": true },
+    { "source": "/contact-us/", "destination": "/contact/", "permanent": true }
   ]
 }

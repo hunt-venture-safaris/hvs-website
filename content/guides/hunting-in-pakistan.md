@@ -32,6 +32,10 @@ Mountain hunts start in Islamabad, with an included flight to Gilgit and 4x4 tra
 
 Legal and recommended periods for every hunt in 2027–28, in one table. [Read the season dates guide](/hunting-in-pakistan/hunting-seasons/).
 
+## What a hunt costs
+
+Starting prices for 2027–28 are on each [hunt page](/hunts/) and include the trophy permit and licence fee. The Astore markhor permit is sold at a government auction each autumn, so that hunt is quoted once the permit is secured. [What an Astore markhor hunt costs](/hunting-in-pakistan/astore-markhor-hunting-cost/)
+
 ## Before you book
 
 - Choose your species and check the recommended period.
@@ -39,6 +43,6 @@ Legal and recommended periods for every hunt in 2027–28, in one table. [Read t
 - Check your passport has at least six months' validity and look up the visa rules for your nationality.
 - Arrange travel, medical and evacuation insurance; it is not included.
 - Send us your rifle details if you plan to bring one.
-- Note our terms: 40% in advance, balance before the hunt starts. Rates for 2027–28 are on request.
+- Note our terms: 40% in advance, balance before the hunt starts. Starting prices for 2027–28 are on each [hunt page](/hunts/); the markhor rate depends on the permit auction ([what a markhor hunt costs](/hunting-in-pakistan/astore-markhor-hunting-cost/)).
 
 When you are ready, tell us your species, dates and party size through [Plan your hunt](/plan-your-hunt/), or message us on WhatsApp at [+92 311 166 7829](https://wa.me/923111667829). We usually reply within 10–15 minutes.

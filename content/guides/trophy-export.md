@@ -4,7 +4,7 @@ title: "Exporting Your Hunting Trophy from Pakistan | HVS"
 description: "What we include (skinning, salting, packing, permit formalities) and what is arranged separately: trophy export, shipment and customs."
 h1: "Exporting your trophy from Pakistan"
 lede: "Your trophy is prepared and packed in the field as part of every hunt. Shipping it home, and clearing it into your own country, is a separate step with its own paperwork and costs."
-updated: 2026-11-08
+updated: 2026-12-14
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex, punjab-urial
 ---
 
@@ -65,6 +65,20 @@ Import rules are set by your own country, change from time to time, and differ b
 Many hunters use a specialist trophy import broker or taxidermist at home to handle this side. We will send you whatever documents from Pakistan they need.
 
 Related hunts: [Astore Markhor](/hunts/astore-markhor/), [Himalayan Ibex](/hunts/himalayan-ibex/), [Blue Sheep](/hunts/blue-sheep/), [Blanford Urial and Sindh Ibex](/hunts/blanford-urial-sindh-ibex/), [Punjab Urial](/hunts/punjab-urial/). See also [Bringing your rifle to Pakistan](/hunting-in-pakistan/firearms/).
+
+## Frequently asked questions
+
+### Is trophy export included in the hunt price?
+
+No. Trophy skinning, salting and packing, and the trophy permit formalities and fees, are included. Trophy export from Pakistan, shipment, customs clearance and excess baggage are paid separately.
+
+### Do I need a CITES permit to bring my trophy home?
+
+Most of our species are CITES-listed, so the trophy leaves Pakistan with an export document. Astore markhor is Appendix I, so your own country normally needs to issue an import permit first. Himalayan ibex, blue sheep and Sindh ibex are Appendix III.
+
+### How long does it take for the trophy to arrive?
+
+It depends on the Pakistani export paperwork, your home-country import permit and the shipping route. Applying for your import permit as soon as the hunt is confirmed is the biggest time saver.
 
 ## Plan your trophy's journey home
 
