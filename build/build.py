@@ -174,7 +174,7 @@ def page_hunt(L, h):
     gal = ""
     if h["gallery"]:
         figs = "".join(f'<figure>{picture(n, a, "(max-width: 760px) 100vw, 33vw")}<figcaption>{E(a)}</figcaption></figure>' for n, a in h["gallery"])
-        gal = f'<div class="gallery">{figs}</div>'
+        gal = f'<div class="gallery{" gallery-3" if len(h["gallery"]) > 4 else ""}">{figs}</div>'
     secs.append(section(f'''<div class="two-col">
   <div>{heading(None, U["h_getting_there"], hid="get-h")}<p>{E(getting)}</p></div>
   <div><h2 class="h2">{E(U["h_community"])}</h2><p>{E(U["community_text"])}</p><p><a class="hvs-btn hvs-btn-tertiary" href="/conservation/">{E(U["community_link"])} {icon("arrow")}</a></p></div>
