@@ -63,7 +63,7 @@ Not included: trophy export from Pakistan and shipment, personal insurance, resc
 1. **Tell us your preferred season and area.** We hunt Astore markhor in Nagar, Skardu, Astore, Gilgit, Bunji and Kargah.
 2. **We bid at the auction.** Permits for each season are auctioned in early autumn, so enquiries made before then give us time to plan.
 3. **We confirm your rate.** Once the permit is secured, we send a single all-inclusive rate for the package.
-4. **You confirm with a 50% deposit.** The balance is due before the hunt starts.
+4. **You confirm with a 50% deposit.** The balance is due 20 days before the hunt starts. See our [booking terms](/plan-your-hunt/#terms).
 
 Minor changes in permit fees are absorbed by Hunt Venture Safaris. A substantial rise between quote and auction is explained to you before anything is invoiced.
 

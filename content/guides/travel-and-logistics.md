@@ -54,7 +54,7 @@ Personal insurance and medication, and ground or helicopter rescue, are not incl
 
 ## Payment
 
-Payment terms are a 50% deposit, with the balance due before the hunt starts.
+Payment terms are a 50% deposit, with the balance due 20 days before the hunt starts. Full details are in our [booking terms](/plan-your-hunt/#terms).
 
 Related hunts: [Astore Markhor](/hunts/astore-markhor/), [Himalayan Ibex](/hunts/himalayan-ibex/), [Blue Sheep](/hunts/blue-sheep/). See also [Hunting season dates](/hunting-in-pakistan/hunting-seasons/).
 

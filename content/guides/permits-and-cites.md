@@ -26,7 +26,7 @@ Our 2027–28 rates are based on the trophy permit fees for that season. Because
 - Minor increases are absorbed by Hunt Venture Safaris.
 - A substantial rise in permit fees will be communicated and invoiced separately.
 
-Starting prices for each hunt are on its [hunt page](/hunts/), with the permit and licence fee included; for markhor, see [what an Astore markhor hunt costs](/hunting-in-pakistan/astore-markhor-hunting-cost/). Write to us for an exact quotation for one or two hunters, a non-hunting companion or extra hunting days. Payment is a 50% deposit, with the balance due before the hunt starts.
+Starting prices for each hunt are on its [hunt page](/hunts/), with the permit and licence fee included; for markhor, see [what an Astore markhor hunt costs](/hunting-in-pakistan/astore-markhor-hunting-cost/). Write to us for an exact quotation for one or two hunters, a non-hunting companion or extra hunting days. Payment is a 50% deposit, with the balance due 20 days before the hunt starts ([booking terms](/plan-your-hunt/#terms)).
 
 ## Permits included in your package
 

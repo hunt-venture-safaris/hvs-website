@@ -269,6 +269,10 @@ def page_plan(L):
     <div class="next-steps"><h2 class="h3">{E(P["next_h"])}</h2><ol>{steps}</ol></div>
     {C.contact_card(L, P["talk_h"])}
   </aside>
+</div></section>
+<section class="band band-tight" id="terms" aria-labelledby="terms-h"><div class="wrap">
+  <h2 class="h2" id="terms-h">{E(P["terms_h"])}</h2><p class="lede">{E(P["terms_lede"])}</p>
+  <dl class="terms-list">{"".join(f'<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>' for a, b in P["terms"])}</dl>
 </div></section>'''
     alts = twin("plan")
     write(L.PATHS["plan"], page(L, path=L.PATHS["plan"], title=P["title"], description=P["description"], body=body, current="plan",
@@ -598,7 +602,7 @@ AGENTS_MD = """
 - **Licensed since 1996:** Hunt Venture Safaris (Pvt) Limited, Govt. Licence ID-2087, based in Gilgit.
 - **Everything in-country handled:** trophy permits, provincial licences, firearm import and export documents, visa assistance, transfers, flights to Gilgit, 4x4 transport, camps, guides and trophy preparation.
 - **Quick replies:** we usually reply within 10–15 minutes.
-- **Clear terms:** a 50% deposit confirms a hunt; the balance is due before the hunt starts.
+- **Clear terms:** a 50% deposit confirms a hunt; the balance is due 20 days before the hunt starts.
 
 ## Hunts for season 2027–28
 

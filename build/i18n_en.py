@@ -94,6 +94,7 @@ UI = {
     "rate_extra": "Extra hunting day",
     "rate_basis": "Season 2027–28 · {route} · Full board",
     "rate_cta": "Ask for the rate",
+    "rate_terms": "Booking terms",
     "please_note": "Please note",
     "alt_label": "Altitude",
     "alt_aria": "{name} hunting altitude: {lo} to {hi} metres",
@@ -170,6 +171,15 @@ HUNTS_INDEX = {
 }
 
 PLAN = {
+    "terms_h": "Booking terms",
+    "terms_lede": "Simple terms, the same for every hunt.",
+    "terms": [
+        ["Deposit", "A 50% deposit confirms your hunt and secures your dates."],
+        ["Balance", "The remaining 50% is due 20 days before the hunt starts."],
+        ["If you cancel", "The deposit is non-refundable."],
+        ["If the permit is not issued", "If the government does not issue the permit or cancels the hunt, your payment is carried over to the next season."],
+        ["If you do not take a trophy", "If bad weather or the lack of a good-sized trophy stops you, you can stay on or come back within a month to try again. If you still do not take a trophy, you choose: a refund, or your hunt booked for next season."],
+    ],
     "title": "Plan Your Hunt in Pakistan: Enquiry | HVS",
     "description": "Tell us your species, dates and party size. We reply with the 2027–28 rates, availability and a tailored itinerary.",
     "h1": "Plan your hunt",
@@ -223,7 +233,7 @@ PLAN = {
     "next_steps": [
         ["We reply", "Usually within 10–15 minutes, with availability and the 2027–28 rate."],
         ["We agree the plan", "Dates, party size, any extra days or species, and a written offer."],
-        ["You confirm", "A 50% deposit confirms your hunt; the balance is due before the hunt starts."],
+        ["You confirm", "A 50% deposit confirms your hunt; the balance is due 20 days before the hunt starts."],
         ["We prepare", "Permit, firearm documents and visa assistance, then we meet you on arrival."],
     ],
 }

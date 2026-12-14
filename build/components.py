@@ -327,7 +327,7 @@ def rates(L, h, permit_note, enquire_href):
     cost_link = (f'<a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/astore-markhor-hunting-cost/">What a markhor hunt costs {icon("arrow")}</a>'
                  if h["slug"] == "astore-markhor" and L.LANG == "en" else "")
     return f'''<div class="hvs-rates">{cells}</div>
-<div class="hvs-rates-meta"><span>{E(basis)}</span>{cost_link}<a class="hvs-btn hvs-btn-secondary" href="{enquire_href}">{E(U["rate_cta"])}</a></div>
+<div class="hvs-rates-meta"><span>{E(basis)}</span>{cost_link}<a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["plan"]}#terms">{E(U["rate_terms"])} {icon("arrow")}</a><a class="hvs-btn hvs-btn-secondary" href="{enquire_href}">{E(U["rate_cta"])}</a></div>
 <div class="hvs-note rate-note">{icon("info")}<div><strong>{E(U["please_note"])}</strong><p>{E(permit_note)}</p></div></div>'''
 
 

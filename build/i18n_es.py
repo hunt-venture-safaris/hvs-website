@@ -94,6 +94,7 @@ UI = {
     "rate_extra": "Día de caza adicional",
     "rate_basis": "Temporada 2027–28 · {route} · Pensión completa",
     "rate_cta": "Solicitar el precio",
+    "rate_terms": "Condiciones de reserva",
     "please_note": "Tenga en cuenta",
     "alt_label": "Altitud",
     "alt_aria": "Altitud de caza ({name}): de {lo} a {hi} metros",
@@ -170,6 +171,15 @@ HUNTS_INDEX = {
 }
 
 PLAN = {
+    "terms_h": "Condiciones de reserva",
+    "terms_lede": "Condiciones sencillas, iguales para todas las cacerías.",
+    "terms": [
+        ["Depósito", "Un depósito del 50 % confirma su cacería y reserva sus fechas."],
+        ["Resto del pago", "El 50 % restante se abona 20 días antes del inicio de la cacería."],
+        ["Si usted cancela", "El depósito no es reembolsable."],
+        ["Si no se emite el permiso", "Si el Gobierno no emite el permiso o cancela la cacería, su pago se traslada a la temporada siguiente."],
+        ["Si no abate un trofeo", "Si el mal tiempo o la falta de un trofeo de buen tamaño se lo impiden, puede quedarse o volver en el plazo de un mes para intentarlo de nuevo. Si aun así no abate un trofeo, usted elige: un reembolso o su cacería reservada para la temporada siguiente."],
+    ],
     "title": "Planifique su cacería en Pakistán | HVS",
     "description": "Indíquenos especie, fechas y número de cazadores. Le enviamos precios 2027–28, disponibilidad e itinerario a medida.",
     "h1": "Planifique su cacería",
@@ -223,7 +233,7 @@ PLAN = {
     "next_steps": [
         ["Le respondemos", "Normalmente en 10–15 minutos, con la disponibilidad y el precio 2027–28."],
         ["Acordamos el programa", "Fechas, número de personas, días o especies adicionales y una oferta por escrito."],
-        ["Usted confirma", "Un depósito del 50 % confirma su cacería; el resto se abona antes del inicio de la cacería."],
+        ["Usted confirma", "Un depósito del 50 % confirma su cacería; el resto se abona 20 días antes del inicio de la cacería."],
         ["Lo preparamos todo", "Permiso, documentación de armas y ayuda con el visado; después, le recibimos a su llegada."],
     ],
 }

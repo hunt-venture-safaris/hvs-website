@@ -335,3 +335,9 @@ td { min-width: 140px; }
 .auction-table tbody th { font-weight: 600; }
 .auction-outlook { margin-top: var(--space-5); max-width: 70ch; }
 .small { font-size: 14px; }
+
+/* Booking terms */
+.terms-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); margin: var(--space-5) 0 0; }
+.terms-list > div { padding: var(--space-5); background: var(--panel); border-radius: var(--radius-1); border-top: 2px solid var(--brass-rule); }
+.terms-list dt { font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); margin-bottom: var(--space-3); }
+.terms-list dd { margin: 0; line-height: 1.5; color: var(--ink); }
