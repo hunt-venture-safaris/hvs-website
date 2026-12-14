@@ -89,6 +89,8 @@ UI = {
     "rate_1": "1 hunter",
     "rate_2": "2 hunters",
     "rate_comp": "Non-hunting companion",
+    "rate_sindh": "Sindh ibex only (5 days)",
+    "rate_blanford": "Blanford urial only (7 days)",
     "rate_extra": "Extra hunting day",
     "rate_basis": "Season 2027–28 · {route} · Full board",
     "rate_cta": "Ask for the rate",
@@ -109,7 +111,7 @@ UI = {
 
 HOME = {
     "title": "Licensed Trophy Hunting in Pakistan | Hunt Venture Safaris",
-    "description": "Government-licensed (ID-2087) hunting outfitter in Gilgit since 1996. Astore markhor, Himalayan ibex, blue sheep and urial hunts from US$25,000.",
+    "description": "Government-licensed (ID-2087) hunting outfitter in Gilgit since 1996. Astore markhor, Himalayan ibex, blue sheep and urial hunts from US$26,800.",
     "eyebrow": "Gilgit-Baltistan · Pakistan · Season 2027–28",
     "h1": "Licensed trophy hunting in Pakistan since 1996",
     "lede": "Hunt Venture Safaris is a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
@@ -150,9 +152,9 @@ HOME = {
 
 HUNTS_INDEX = {
     "title": "Hunts in Pakistan: Markhor, Ibex, Blue Sheep, Urial | HVS",
-    "description": "Five guided hunts in Gilgit-Baltistan, Sindh–Balochistan and Punjab: season dates, altitude, duration and itineraries for 2027–28. Hunts from US$25,000, permit included.",
+    "description": "Five guided hunts in Gilgit-Baltistan, Sindh–Balochistan and Punjab: season dates, altitude, duration and itineraries for 2027–28. Hunts from US$26,800, permit included.",
     "h1": "Hunts in Pakistan",
-    "lede": "Five hunts for season 2027–28, each with the trophy permit, licence fee, guides, camp, meals and transport included. Prices start from US$25,000 per hunter. Trophy permit fees are set by government auction each season, so we confirm your exact rate when you enquire.",
+    "lede": "Five hunts for season 2027–28, each with the trophy permit, licence fee, guides, camp, meals and transport included. Prices start from US$26,800 per hunter. Trophy permit fees are set by government auction each season, so we confirm your exact rate when you enquire.",
     "north_h2": "Gilgit-Baltistan mountain hunts",
     "north_text": "High-altitude hunts in the Karakoram and Himalaya, starting and finishing in Islamabad.",
     "south_h2": "Southern Pakistan hunts",
@@ -221,7 +223,7 @@ PLAN = {
     "next_steps": [
         ["We reply", "Usually within 10–15 minutes, with availability and the 2027–28 rate."],
         ["We agree the plan", "Dates, party size, any extra days or species, and a written offer."],
-        ["You confirm", "A 40% advance confirms your hunt; the balance is due before the hunt starts."],
+        ["You confirm", "A 50% deposit confirms your hunt; the balance is due before the hunt starts."],
         ["We prepare", "Permit, firearm documents and visa assistance, then we meet you on arrival."],
     ],
 }

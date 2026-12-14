@@ -1,7 +1,7 @@
 """Generate huntventuresafaris.com into ./site. Run: python3 build/build.py"""
 import os, re, shutil, json, types, importlib, datetime, glob
 import markdown
-from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY
+from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
 import components as C
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
 
@@ -168,13 +168,15 @@ def page_hunt(L, h):
     if h.get("extras_l"):
         secs.append(section(heading(None, U["h_included"], hid="inc-h") + C.inclusions(L, h, L.INCLUDED, L.NOT_INCLUDED, h["extras_l"]), cls="band-deep", label="inc-h"))
         secs.append(section(heading(None, U["h_rates"], hid="rate-h") + C.rates(L, h, L.PERMIT_NOTE, enquire), label="rate-h"))
+        if h["slug"] == "astore-markhor":
+            secs.append(section(markhor_auctions(L), cls="band-deep", label="auc-h"))
     else:
         secs.append(section(f'<div class="narrow">{heading(None, U["h_rates"], hid="rate-h")}<p>{E(U["punjab_note"])}</p><p><a class="hvs-btn hvs-btn-primary" href="{enquire}">{E(U["enquire_hunt"])}</a></p></div>', cls="band-deep", label="rate-h"))
     getting = U["getting_north"] if h["group"] == "north" else (U["getting_south"] if h.get("route") else U["getting_punjab"])
     gal = ""
     if h["gallery"]:
         figs = "".join(f'<figure>{picture(n, a, "(max-width: 760px) 100vw, 33vw")}<figcaption>{E(a)}</figcaption></figure>' for n, a in h["gallery"])
-        gal = f'<div class="gallery{" gallery-3" if len(h["gallery"]) > 4 else ""}">{figs}</div>'
+        gal = f'<div class="gallery{" gallery-3" if len(h["gallery"]) >= 3 else ""}">{figs}</div>'
     secs.append(section(f'''<div class="two-col">
   <div>{heading(None, U["h_getting_there"], hid="get-h")}<p>{E(getting)}</p></div>
   <div><h2 class="h2">{E(U["h_community"])}</h2><p>{E(U["community_text"])}</p><p><a class="hvs-btn hvs-btn-tertiary" href="/conservation/">{E(U["community_link"])} {icon("arrow")}</a></p></div>
@@ -209,6 +211,9 @@ def page_hunt(L, h):
                        "description": U["permit_included"], "priceCurrency": "USD", "url": SITE + path,
                        "price": n, "priceSpecification": {"@type": "PriceSpecification", "minPrice": n, "priceCurrency": "USD"},
                        "seller": {"@id": C.ORG_ID}})
+    for k, pr in C.SINGLE_PRICES.get(h["slug"], []):
+        offers.append({"@type": "Offer", "name": U["rate_" + k], "description": U["permit_included"], "price": pr,
+                       "priceCurrency": "USD", "url": SITE + path, "seller": {"@id": C.ORG_ID}})
     if h.get("extras_l"):
         offers.append({"@type": "Offer", "name": U["rate_comp"], "price": C.COMPANION_PRICE, "priceCurrency": "USD",
                        "url": SITE + path, "seller": {"@id": C.ORG_ID}})
@@ -297,6 +302,32 @@ def page_contact(L):
     ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "ContactPage", "url": SITE + L.PATHS["contact"], "about": {"@id": C.ORG_ID}}]
     write(L.PATHS["contact"], page(L, path=L.PATHS["contact"], title=P["title"], description=P["description"], body=body,
                                    current="contact", alt_path=alt_of(L, alts), alternates=alts, ld=ld), L.LANG, alts)
+
+
+def markhor_auctions(L):
+    en = L.LANG == "en"
+    m = lambda n: C.money(L, n)
+    rows = "".join(
+        f'<tr><th scope="row">{E(season)}</th><td>{E(permits)}</td><td>{m(base)}</td>'
+        f'<td>{m(max(bids))}</td><td>{(m(min(bids)) + " – " + m(max(bids))) if len(bids) > 1 else ("Top bid only" if en else "Solo puja máxima")}</td></tr>'
+        for season, permits, base, bids in MARKHOR_AUCTIONS)
+    hd = (["Season", "Permits", "Base price", "Top bid", "Range of winning bids"] if en
+          else ["Temporada", "Permisos", "Precio base", "Puja máxima", "Rango de pujas ganadoras"])
+    title = "Markhor permit prices, last three seasons" if en else "Precio del permiso de markhor, últimas tres temporadas"
+    lede = ("Almost all of the cost of a markhor hunt is the permit, sold at the Gilgit-Baltistan auction each autumn. "
+            "Prices have roughly doubled since 2024–25." if en else
+            "Casi todo el coste de una cacería de markhor es el permiso, que se subasta en Gilgit-Baltistán cada otoño. "
+            "Los precios casi se han duplicado desde 2024–25.")
+    outlook = ("Our outlook for 2027–28: most permits likely between US$300,000 and US$350,000, with US$370,000 or more possible if fewer permits are offered. This is an estimate, not a quotation." if en else
+               "Nuestra previsión para 2027–28: la mayoría de los permisos, probablemente entre 300.000 y 350.000 USD, y 370.000 USD o más si se ofrecen menos permisos. Es una estimación, no un presupuesto.")
+    link = ("Full price history and outlook" if en else "Historial completo y previsión (en inglés)")
+    src = ("Source: Gilgit-Baltistan auction results reported by Dawn and ProPakistani." if en else
+           "Fuente: resultados de las subastas de Gilgit-Baltistán publicados por Dawn y ProPakistani.")
+    head = "".join(f'<th scope="col">{E(x)}</th>' for x in hd)
+    return (heading(None, title, lede, hid="auc-h")
+            + f'<div class="table-wrap"><table class="auction-table"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+            + f'<p class="auction-outlook"><strong>{E(outlook)}</strong></p><p class="muted small">{E(src)}</p>'
+            + f'<p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/astore-markhor-hunting-cost/">{E(link)} {icon("arrow")}</a></p>')
 
 
 def page_gallery(L):
@@ -567,7 +598,7 @@ AGENTS_MD = """
 - **Licensed since 1996:** Hunt Venture Safaris (Pvt) Limited, Govt. Licence ID-2087, based in Gilgit.
 - **Everything in-country handled:** trophy permits, provincial licences, firearm import and export documents, visa assistance, transfers, flights to Gilgit, 4x4 transport, camps, guides and trophy preparation.
 - **Quick replies:** we usually reply within 10–15 minutes.
-- **Clear terms:** a 40% advance confirms a hunt; the balance is due before the hunt starts.
+- **Clear terms:** a 50% deposit confirms a hunt; the balance is due before the hunt starts.
 
 ## Hunts for season 2027–28
 

@@ -20,7 +20,7 @@ COMPANY = {
     "region": "Gilgit-Baltistan",
     "postcode": "15100",
     "reply": "We usually reply within 10–15 minutes.",
-    "deposit": "A 40% advance confirms your hunt; the balance is due before the hunt starts.",
+    "deposit": "A 50% deposit confirms your hunt; the balance is due before the hunt starts.",
     "season": "2027–28",
     "social": ["https://www.instagram.com/hvs.pak/"],
 }
@@ -111,16 +111,25 @@ NOT_INCLUDED = [
     "Any service not listed as included",
 ]
 
-# Prices for 2027–28 in US dollars, one hunter, trophy permit and licence fee included.
+# Prices in US dollars, one hunter, trophy permit and licence fee included (regular rates as listed on BookYourHunt).
 # None means "on request". Shown as "From US$…" on cards, hunt pages and rate tables.
 PRICE_FROM = {
     "astore-markhor": None,
-    "himalayan-ibex": 25000,
-    "blue-sheep": 56000,
+    "himalayan-ibex": 26800,
+    "blue-sheep": 57400,
     "blanford-urial-sindh-ibex": 54000,
     "punjab-urial": None,
 }
-COMPANION_PRICE = 5000  # non-hunting companion, all hunts with a rate table
+COMPANION_PRICE = 5000
+# Single-species prices shown alongside the combination hunt
+SINGLE_PRICES = {"blanford-urial-sindh-ibex": [("sindh", 42000), ("blanford", 49000)]}
+
+# Gilgit-Baltistan Astore markhor permit auctions (sources in content/guides/astore-markhor-hunting-cost.md)
+MARKHOR_AUCTIONS = [  # season, permits, base, winning bids (US$)
+    ("2026–27", "3", 200000, [356000, 301000, 294000]),
+    ("2025–26", "4", 200000, [370000, 286000, 270000, 240000]),
+    ("2024–25", "4", 150000, [161000]),
+]  # non-hunting companion, all hunts with a rate table
 
 PERMIT_NOTE = ("Rates are based on trophy permit fees for the 2027–28 season. Permits are allocated to Pakistani "
                "outfitters through an open government auction. We absorb minor increases; a substantial rise in "
@@ -190,9 +199,12 @@ HUNTS = [
         "img": "ibex-hunza", "img_alt": "A hunter with a Himalayan ibex below snow-covered peaks in Upper Hunza",
         "home_img": "ibex-handshake",  # home page card only
         "home_img_alt": "A hunter shakes hands with his guide over a Himalayan ibex in the snow-covered mountains of Gilgit-Baltistan",
-        "gallery": [("ibex-group", "Hunters and guides with a Himalayan ibex beneath the peaks of Hunza"),
-                    ("ibex-dark", "A mature Himalayan ibex in its dark winter coat"),
-                    ("ibex-heritage", "A Himalayan ibex hunt from the early years of Hunt Venture Safaris")],
+        "gallery": [("gallery-12", "Naeem Ud Din with a hunter and a mature Himalayan ibex"),
+                    ("gallery-10", "A handshake over a Himalayan ibex"),
+                    ("gallery-13", "Himalayan ibex beneath the peaks of Gilgit-Baltistan"),
+                    ("gallery-09", "Himalayan ibex in a snow-covered valley"),
+                    ("gallery-11", "Himalayan ibex, Hunza"),
+                    ("gallery-14", "Himalayan ibex after a snowfall")],
         "summary": "Long, ridged horns and steep high country in Upper Hunza. A focused hunt of 10 to 12 days from Islamabad.",
         "card": "Our guides take you deep into the mountains for this goat, known for its horns and its agility on steep slopes.",
         "terrain": "Himalayan ibex hold on steep rock and scree between 2,500 and 4,700 m in Upper Hunza. Hunting is mostly glassing from high ground followed by stalks across rock and snow.",
@@ -230,7 +242,9 @@ HUNTS = [
         "img": "bluesheep-peak", "img_alt": "A blue sheep trophy facing a snow-covered peak in the Shimshal Valley",
         "home_img": "bluesheep-naeem",  # home page card only
         "home_img_alt": "Naeem Ud Din, our professional hunter, with a mature blue sheep in the mountains of Gilgit-Baltistan",
-        "gallery": [("hunters-climbing", "Hunters and a guide climbing a steep rock face")],
+        "gallery": [("gallery-16", "Naeem Ud Din with a blue sheep"),
+                    ("gallery-17", "Blue sheep, Shimshal, with the hunting team"),
+                    ("hunters-climbing", "Hunters and a guide climbing a steep rock face")],
         "summary": "The highest and most remote of our hunts: a two-day trek into the Shimshal Valley, then seven full days at 3,200–4,500 m.",
         "card": "Found in the high-altitude regions of northern Pakistan, offering an exhilarating hunt in breathtaking landscapes.",
         "terrain": "Blue sheep live on open high slopes between 3,200 and 4,500 m. Reaching them takes a two-day trek in from the road head, so good fitness and time to acclimatise matter more on this hunt than on any other we run.",

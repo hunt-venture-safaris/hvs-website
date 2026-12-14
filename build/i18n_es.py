@@ -89,6 +89,8 @@ UI = {
     "rate_1": "1 cazador",
     "rate_2": "2 cazadores",
     "rate_comp": "Acompañante no cazador",
+    "rate_sindh": "Solo íbice de Sind (5 días)",
+    "rate_blanford": "Solo urial de Blanford (7 días)",
     "rate_extra": "Día de caza adicional",
     "rate_basis": "Temporada 2027–28 · {route} · Pensión completa",
     "rate_cta": "Solicitar el precio",
@@ -109,7 +111,7 @@ UI = {
 
 HOME = {
     "title": "Caza de trofeos con licencia en Pakistán | Hunt Venture Safaris",
-    "description": "Outfitter con licencia oficial ID-2087 en Gilgit desde 1996. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial desde 25.000 USD.",
+    "description": "Outfitter con licencia oficial ID-2087 en Gilgit desde 1996. Caza de markhor de Astore, íbice del Himalaya, carnero azul y urial desde 26.800 USD.",
     "eyebrow": "Gilgit-Baltistán · Pakistán · Temporada 2027–28",
     "h1": "Caza de trofeos con licencia en Pakistán desde 1996",
     "lede": "Hunt Venture Safaris es un organizador de caza con licencia gubernamental y sede en Gilgit. Organizamos cacerías de markhor de Astore, íbice del Himalaya, carnero azul (bharal) y urial en el Karakórum, el Himalaya y el Hindu Kush, y nos ocupamos de los permisos, de la documentación y de la montaña.",
@@ -152,7 +154,7 @@ HUNTS_INDEX = {
     "title": "Cazas en Pakistán: markhor, íbice, carnero azul | HVS",
     "description": "Cinco cacerías guiadas en Gilgit-Baltistán, Sind–Baluchistán y Punjab: temporadas, altitud, duración e itinerarios 2027–28.",
     "h1": "Cazas en Pakistán",
-    "lede": "Cinco cacerías para la temporada 2027–28, todas con el permiso de caza de trofeo, la licencia, los guías, el campamento, la manutención y el transporte incluidos. Los precios parten de 25.000 USD por cazador. El importe de los permisos de trofeo se fija cada temporada en una subasta pública del Gobierno, por lo que le confirmamos el precio exacto cuando nos consulte.",
+    "lede": "Cinco cacerías para la temporada 2027–28, todas con el permiso de caza de trofeo, la licencia, los guías, el campamento, la manutención y el transporte incluidos. Los precios parten de 26.800 USD por cazador. El importe de los permisos de trofeo se fija cada temporada en una subasta pública del Gobierno, por lo que le confirmamos el precio exacto cuando nos consulte.",
     "north_h2": "Caza de montaña en Gilgit-Baltistán",
     "north_text": "Cacerías de alta montaña en el Karakórum y el Himalaya, con inicio y final en Islamabad.",
     "south_h2": "Cacerías en el sur de Pakistán",
@@ -221,7 +223,7 @@ PLAN = {
     "next_steps": [
         ["Le respondemos", "Normalmente en 10–15 minutos, con la disponibilidad y el precio 2027–28."],
         ["Acordamos el programa", "Fechas, número de personas, días o especies adicionales y una oferta por escrito."],
-        ["Usted confirma", "Un anticipo del 40 % confirma su cacería; el resto se abona antes del inicio de la cacería."],
+        ["Usted confirma", "Un depósito del 50 % confirma su cacería; el resto se abona antes del inicio de la cacería."],
         ["Lo preparamos todo", "Permiso, documentación de armas y ayuda con el visado; después, le recibimos a su llegada."],
     ],
 }

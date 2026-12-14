@@ -1,6 +1,6 @@
 """Layout and components for huntventuresafaris.com, using the HVS design system classes."""
 import html, json, datetime
-from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM
+from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES
 
 E = html.escape
 YEAR = datetime.date.today().year
@@ -234,7 +234,7 @@ def money(L, n):
 
 
 def price_text(L, h):
-    """'From US$25,000' or 'Rate on request'."""
+    """'From US$26,800' or 'Rate on request'."""
     n = PRICE_FROM.get(h["slug"])
     return L.UI["price_from"].format(p=money(L, n)) if n else L.UI["price_on_request"]
 
@@ -320,6 +320,7 @@ def rates(L, h, permit_note, enquire_href):
             (U["rate_2"], U["rates_on_request"]),
             (U["rate_comp"], money(L, COMPANION_PRICE)),
             (U["rate_extra"], U["rates_on_request"])]
+    vals[2:2] = [(U["rate_" + k], U["price_from"].format(p=money(L, p))) for k, p in SINGLE_PRICES.get(h["slug"], [])]
     cells = "".join(f'<div class="hvs-rate"><h3>{E(k)}</h3><p>{E(v)}</p></div>' for k, v in vals)
     basis = U["rate_basis"].format(route=h["route"]) if h.get("route") else ""
     basis = f'{basis} · {U["permit_included"]}' if basis else U["permit_included"]
