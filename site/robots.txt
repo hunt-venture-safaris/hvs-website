@@ -3,4 +3,4 @@ Allow: /
 Disallow: /thank-you/
 Disallow: /es/gracias/
 
-Sitemap: https://huntventuresafaris.com/sitemap.xml
+Sitemap: https://www.huntventuresafaris.com/sitemap.xml

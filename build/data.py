@@ -1,7 +1,7 @@
 """Facts for huntventuresafaris.com, taken from the 2027–28 hunt sheets and company profile.
 Edit facts here; every page is generated from this file."""
 
-SITE = "https://huntventuresafaris.com"
+SITE = "https://www.huntventuresafaris.com"
 
 COMPANY = {
     "name": "Hunt Venture Safaris",
