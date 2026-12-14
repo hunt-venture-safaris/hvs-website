@@ -787,6 +787,20 @@ def copy_assets():
     shutil.copy(os.path.join(ROOT, "assets", "brand", "favicon-32.png"), os.path.join(OUT, "favicon.ico"))
 
 
+def version_assets():
+    """Add ?v=<content hash> to CSS/JS links so visitors get new files after each update (assets are cached 7 days)."""
+    import hashlib
+    vers = {}
+    for f in glob.glob(os.path.join(OUT, "assets", "css", "*.css")) + glob.glob(os.path.join(OUT, "assets", "js", "*.js")):
+        rel = "/" + os.path.relpath(f, OUT).replace(os.sep, "/")
+        vers[rel] = hashlib.md5(open(f, "rb").read()).hexdigest()[:8]
+    for f in glob.glob(os.path.join(OUT, "**", "*.html"), recursive=True):
+        t = open(f, encoding="utf-8").read()
+        n = re.sub(r'(href|src)="(/assets/(?:css|js)/[^"?]+)"', lambda m: f'{m.group(1)}="{m.group(2)}?v={vers[m.group(2)]}"' if m.group(2) in vers else m.group(0), t)
+        if n != t:
+            open(f, "w", encoding="utf-8").write(n)
+
+
 def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -801,6 +815,7 @@ def main():
     g = pages_guides()
     page_404()
     write_meta()
+    version_assets()
     print(f"Built {len(PAGES)} pages ({'with' if ES else 'without'} Spanish; {len(g)} guides) into {OUT}")
 
 
