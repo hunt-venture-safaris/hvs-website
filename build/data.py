@@ -184,6 +184,9 @@ HUNTS = [
             ("How long is the markhor hunt?", "20 days from Islamabad to Islamabad, with 15 full hunting days in the community-controlled hunting area."),
             ("Is the markhor permit included?", "Yes. The trophy hunting permit for one Astore markhor and the provincial shooting licence fee are included. Permits are allocated to Pakistani outfitters through an open government auction."),
             ("Is trophy export included?", "Trophy skinning, salting and packing and the trophy permit formalities are included. Trophy export from Pakistan, shipment and customs clearance are arranged separately."),
+            ("How much does an Astore markhor hunt cost?", "The trophy permit is sold at a Gilgit-Baltistan government auction each autumn. For 2026–27, Astore markhor permits sold for US$294,000 to US$356,000 against a base price of US$200,000. Our package for guiding, camps, travel in Pakistan and trophy preparation comes on top, and we quote the full rate once the permit is secured."),
+            ("Is markhor hunting legal in Pakistan?", "Yes. Markhor hunting is legal under a CITES-approved community trophy hunting programme, with an export quota of 12 markhor trophies a year for Pakistan. You hunt with a government permit, through a licensed outfitter such as Hunt Venture Safaris (licence ID-2087)."),
+            ("Can I take my markhor trophy home?", "Yes. We buy exportable permits only, and help with the CITES export permit. Trophy shipping from Pakistan is not included in the package."),
         ],
         "related": ["himalayan-ibex", "blue-sheep"],
     },
@@ -227,6 +230,9 @@ HUNTS = [
             ("Where does the ibex hunt take place?", "In District Hunza (Upper Hunza), Gilgit-Baltistan, in a community-controlled hunting area."),
             ("How many hunting days are there?", "The 10-day plan includes five days of hunting. The hunt can run 10 to 12 days; extra hunting days can be added on request."),
             ("Can I combine ibex with another species?", "Yes. Hunters often combine Himalayan ibex with markhor or blue sheep. Tell us what you have in mind and we will plan the dates."),
+            ("How much does a Himalayan ibex hunt cost?", "From US$26,800 for one hunter in 2027–28, with the exportable trophy permit and provincial licence included. A non-hunting companion is US$5,000."),
+            ("How much is an ibex hunting permit in Pakistan?", "Gilgit-Baltistan sells ibex permits at a government auction. For 2026–27 the base price was US$11,000 and prime exportable permits sold for US$11,500 to US$13,200. The permit is included in our price."),
+            ("Is ibex hunting legal in Pakistan?", "Yes. Himalayan ibex are hunted legally under Gilgit-Baltistan\u2019s community trophy hunting programme, with a set number of permits each season, through a licensed outfitter such as Hunt Venture Safaris."),
         ],
         "related": ["astore-markhor", "blue-sheep"],
     },
@@ -267,6 +273,8 @@ HUNTS = [
             ("When is the best time to hunt blue sheep?", "The legal hunting period is 1 November to 30 April. We recommend November, March and April."),
             ("How fit do I need to be?", "Fit enough to trek for two days at altitude and hunt between 3,200 and 4,500 m. Tell us about your fitness and previous mountain hunts and we will advise honestly."),
             ("Where is the Shimshal Valley?", "In District Hunza, Gilgit-Baltistan, close to the border with China. We reach the hunting area by road and then on foot."),
+            ("How much does a blue sheep hunt cost?", "From US$57,400 for one hunter in 2027–28, with the exportable trophy permit and provincial licence included. A non-hunting companion is US$5,000."),
+            ("Is blue sheep hunting legal in Pakistan?", "Yes. Blue sheep are hunted legally in Gilgit-Baltistan under the community trophy hunting programme. For 2026–27 the government offered 14 blue sheep permits, which we buy and manage for you."),
         ],
         "related": ["himalayan-ibex", "astore-markhor"],
     },
@@ -304,6 +312,8 @@ HUNTS = [
             ("When is the best time for the Dureji combination hunt?", "The legal hunting period is 1 November to 30 April. We recommend December and January."),
             ("Where does the hunt start?", "In Karachi. The hunt runs nine days, Karachi to Karachi, with accommodation in Karachi and at the hunting camp."),
             ("Are both permits included?", "Yes. Trophy hunting permits for Blanford urial and Sindh ibex are included, with the provincial shooting licence fee."),
+            ("How much does the Sindh ibex and Blanford urial hunt cost?", "The combination hunt is from US$54,000 for one hunter, with both permits included. On their own, Sindh ibex is from US$42,000 (5 days) and Blanford urial from US$49,000 (7 days)."),
+            ("Is it legal to hunt Sindh ibex and urial in Pakistan?", "Yes, in designated community hunting areas with a government permit for each animal, bought through a licensed outfitter. We arrange both permits and the firearm licence."),
         ],
         "related": ["punjab-urial", "astore-markhor"],
     },
@@ -332,6 +342,8 @@ HUNTS = [
             ("When is the best time to hunt Punjab urial?", "We recommend December to March."),
             ("Where do you hunt Punjab urial?", "In the Kala Bagh, Jhelum and Padri areas of Punjab."),
             ("Can you send a full itinerary?", "Yes. Ask us and we will send the itinerary, dates and 2027–28 rate for the Punjab urial hunt."),
+            ("How much does a Punjab urial hunt cost?", "Punjab urial is quoted on request, as the permit is issued by the Punjab Wildlife Department each season. Write to us with your dates and we reply with the rate."),
+            ("Is Punjab urial hunting legal?", "Yes, in designated areas of Punjab with a government trophy permit, arranged through a licensed outfitter such as Hunt Venture Safaris."),
         ],
         "related": ["blanford-urial-sindh-ibex", "himalayan-ibex"],
     },
@@ -339,7 +351,7 @@ HUNTS = [
 
 HUNT_BY_SLUG = {h["slug"]: h for h in HUNTS}
 
-GUIDES = ["permits-and-cites", "trophy-export", "firearms", "travel-and-logistics", "hunting-seasons", "astore-markhor-hunting-cost"]
+GUIDES = ["hunting-prices", "is-hunting-legal-in-pakistan", "astore-markhor-hunting-cost", "himalayan-ibex-hunting-cost", "markhor-vs-ibex", "hunting-seasons", "permits-and-cites", "trophy-export", "firearms", "travel-and-logistics"]
 # Display order: best and cleanest photos first.
 GALLERY = [
     ('gallery-09', 'ibex', 'Himalayan ibex in a snow-covered valley', 'Íbice del Himalaya en un valle nevado'),

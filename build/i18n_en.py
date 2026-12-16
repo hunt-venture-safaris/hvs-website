@@ -122,11 +122,11 @@ UI = {
 }
 
 HOME = {
-    "title": "Licensed Trophy Hunting in Pakistan | Hunt Venture Safaris",
-    "description": "Government-licensed (ID-2087) hunting outfitter in Gilgit since 1996. Astore markhor, Himalayan ibex, blue sheep and urial hunts from US$26,800.",
+    "title": "Hunting in Pakistan: Licensed Trophy Hunting Experts Since 1996 | HVS",
+    "description": "Hunt Venture Safaris are trophy hunting experts in Pakistan since 1996: government-licensed (ID-2087) in Gilgit. Markhor, ibex, blue sheep and urial hunts from US$26,800.",
     "eyebrow": "Gilgit-Baltistan · Pakistan · Season 2027–28",
     "h1": "Licensed trophy hunting in Pakistan since 1996",
-    "lede": "Hunt Venture Safaris is a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
+    "lede": "Hunt Venture Safaris are hunting experts in Pakistan: a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
     "cta_primary": "Plan your hunt",
     "cta_secondary": "See the hunts",
     "hero_alt": "Naeem Ud Din, a guide and a hunter with a Himalayan ibex in a snow-covered valley of Gilgit-Baltistan",
@@ -137,7 +137,7 @@ HOME = {
     "alt_h2": "Every species lives at its own altitude",
     "alt_lede": "Altitude decides how a hunt feels: how far you climb, how long you need to acclimatise and how fit you should be. These are the ranges we hunt in.",
     "why_eyebrow": "Why Hunt Venture Safaris",
-    "why_h2": "Decades in the mountains of Gilgit-Baltistan",
+    "why_h2": "The hunting experts in Pakistan since 1996",
     "why_points": [
         ["Licensed since 1996", "One of the first trophy hunting companies in Gilgit-Baltistan, operating under Govt. Licence ID-2087."],
         ["Permits and paperwork handled", "We secure the trophy permit, the provincial licence and the firearm documents, and liaise with the government for you."],
@@ -153,6 +153,8 @@ HOME = {
         ["Exporting your trophy", "/hunting-in-pakistan/trophy-export/"],
         ["Travel to Gilgit and Karachi", "/hunting-in-pakistan/travel-and-logistics/"],
         ["Season dates 2027–28", "/hunting-in-pakistan/hunting-seasons/"],
+        ["Hunting prices 2027–28", "/hunting-in-pakistan/hunting-prices/"],
+        ["Is hunting legal in Pakistan?", "/hunting-in-pakistan/is-hunting-legal-in-pakistan/"],
     ],
     "beyond_eyebrow": "Beyond hunting",
     "beyond_h2": "Tours, treks, jeep safaris and expeditions",

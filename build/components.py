@@ -135,7 +135,8 @@ def org_ld():
         "name": COMPANY["name"], "legalName": COMPANY["legal"], "url": SITE + "/",
         "logo": SITE + "/assets/brand/icon-512.png",
         "image": [SITE + "/assets/img/hero-ibex-snow-1600.jpg", SITE + "/assets/img/og-default.jpg"],
-        "description": "Government-licensed trophy hunting outfitter in Gilgit, Pakistan, since " + COMPANY["founded"]
+        "slogan": "Hunting experts in Pakistan since " + COMPANY["founded"],
+        "description": "Trophy hunting experts in Pakistan: government-licensed hunting outfitter in Gilgit since " + COMPANY["founded"]
                        + ": Astore markhor, Himalayan ibex, blue sheep and urial hunts with permits, guides, camp and transport included.",
         "priceRange": f"From US${min(prices):,}",
         "sameAs": COMPANY["social"],

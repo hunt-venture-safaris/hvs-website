@@ -71,11 +71,11 @@ def alt_of(L, alts):
 
 
 HUNT_SEO_EN = {
-    "astore-markhor": ("Astore Markhor Hunt, Gilgit-Baltistan | HVS", "20-day Astore markhor hunt with 15 hunting days at 2,500–4,700 m. Season 15 Oct–30 Apr, best mid Nov–mid Feb. Itinerary, inclusions, rates on request.", "Astore markhor hunt"),
-    "himalayan-ibex": ("Himalayan Ibex Hunt in Upper Hunza, Pakistan | HVS", "10–12 day Himalayan ibex hunt in Upper Hunza at 2,500–4,700 m. Season 1 Nov–26 Apr, best mid Nov–mid Feb. Full itinerary and inclusions.", "Himalayan ibex hunt"),
-    "blue-sheep": ("Blue Sheep Hunt in Shimshal Valley, Pakistan | HVS", "15–16 day blue sheep hunt in Shimshal, Hunza, at 3,200–4,500 m with a two-day trek in. Season 1 Nov–30 Apr, best Nov, Mar and Apr.", "Blue sheep hunt in Shimshal Valley"),
-    "blanford-urial-sindh-ibex": ("Blanford Urial & Sindh Ibex Combo Hunt, Dureji | HVS", "9-day combination hunt in Dureji, Sindh–Balochistan: 3 days for Blanford urial, 2 for Sindh ibex. Karachi to Karachi, best Dec–Jan.", "Blanford urial and Sindh ibex combination hunt"),
-    "punjab-urial": ("Punjab Urial Hunt: Kala Bagh, Jhelum, Padri | HVS", "Punjab urial hunt of up to five hunting days in Kala Bagh, Jhelum and Padri. Best December to March. Itinerary and rates on request.", "Punjab urial hunt"),
+    "astore-markhor": ("Astore Markhor Hunting in Pakistan: Price, Permit & Season | HVS", "Astore markhor hunting in Gilgit-Baltistan with licensed hunting experts since 1996: 20 days, 15 hunting days. 2026–27 permits sold for $294,000–$356,000. Itinerary and inclusions.", "Astore markhor hunt"),
+    "himalayan-ibex": ("Himalayan Ibex Hunting in Pakistan from US$26,800 | HVS", "Himalayan ibex hunt in Upper Hunza, Pakistan, from US$26,800 with the trophy permit included. 10–12 days, best mid Nov–mid Feb. Itinerary and inclusions.", "Himalayan ibex hunt"),
+    "blue-sheep": ("Blue Sheep Hunting in Pakistan from US$57,400 | Shimshal | HVS", "Blue sheep (bharal) hunt in Shimshal, Hunza, from US$57,400 with the permit included. 15–16 days at 3,200–4,500 m, best Nov, Mar and Apr.", "Blue sheep hunt in Shimshal Valley"),
+    "blanford-urial-sindh-ibex": ("Sindh Ibex & Blanford Urial Hunting in Pakistan from US$54,000 | HVS", "Sindh ibex and Blanford urial combination hunt in Dureji, Sindh–Balochistan, from US$54,000 with both permits. 9 days Karachi to Karachi, best Dec–Jan.", "Blanford urial and Sindh ibex combination hunt"),
+    "punjab-urial": ("Punjab Urial Hunting in Pakistan: Kala Bagh, Jhelum, Padri | HVS", "Punjab urial hunt of up to five hunting days in Kala Bagh, Jhelum and Padri. Best December to March. Itinerary and rates on request.", "Punjab urial hunt"),
 }
 for h in EN.HUNTS:
     t, d, h1 = HUNT_SEO_EN[h["slug"]]
@@ -223,7 +223,8 @@ def page_hunt(L, h):
     if h["itinerary"]:
         trip["itinerary"] = {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{d}: {t}"} for i, (d, t, _) in enumerate(h["itinerary"])]}
     write(path, page(L, path=path, title=h["seo"]["title"], description=h["seo"]["description"], body=body, current="hunts",
-                     alt_path=alt_of(L, alts), alternates=alts, ld=[trip, breadcrumb_ld(crumbs)], sticky=sticky,
+                     alt_path=alt_of(L, alts), alternates=alts, ld=[trip, breadcrumb_ld(crumbs)] + ([{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": L.HTML_LANG, "mainEntity": [
+                         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in h["faq"]]}] if h.get("faq") else []), sticky=sticky,
                      og_image=f'/assets/img/{h["img"]}-{C.IMAGES[h["img"]]["sizes"][-1]}.jpg'), L.LANG, alts)
 
 
@@ -717,7 +718,8 @@ def pages_guides():
         others = [(s, m.get("h1", s)) for s, (m, _) in guides.items() if s not in (slug, "hunting-in-pakistan")]
         side = "".join(f'<li><a class="guide-link" href="/hunting-in-pakistan/{s}/"><span>{E(t)}</span>{icon("arrow")}</a></li>' for s, t in others)
         upd = meta.get("updated")
-        upd_txt = f'<p class="updated">{E(G["updated"])} {datetime.date.fromisoformat(upd).strftime("%-d %B %Y")}</p>' if upd else ""
+        upd_txt = (f'<p class="updated">By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, professional hunter · Hunt Venture Safaris, hunting experts in Pakistan since 1996'
+                   + (f' · {E(G["updated"])} {datetime.date.fromisoformat(upd).strftime("%-d %B %Y")}' if upd else "") + '</p>')
         body_html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading("Hunting in Pakistan" if not hub else None, meta.get("h1", slug), meta.get("lede"), level=1)}{upd_txt}</div>
 <section class="band band-tight"><div class="wrap guide-grid">
   <article class="prose">{html_body}</article>
@@ -728,7 +730,7 @@ def pages_guides():
 {cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
         ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage" if hub else "Article",
               "headline": meta.get("h1", slug), "description": meta.get("description", ""), "url": SITE + path,
-              "inLanguage": "en-GB", "author": {"@id": C.ORG_ID}, "publisher": {"@id": C.ORG_ID},
+              "inLanguage": "en-GB", "author": {"@id": C.person_id(TEAM[0])}, "publisher": {"@id": C.ORG_ID},
               **({"dateModified": upd} if upd else {})}]
         faq_m = re.search(r"^## Frequently asked questions\n(.*?)(?=^## |\Z)", body, re.S | re.M)
         if faq_m:
