@@ -208,7 +208,7 @@ HUNTS = [
         "permit": "Kashmir Markhor",
         "extras": {"airport": "", "base": "Chitral", "flights": "Islamabad – Chitral flight or 4x4 road transfer",
                    "guide": "Licensed mountain guide and professional hunter"},
-        "img": "markhor-heritage", "img_alt": "Naeem Ud Din with a hunter and a Kashmir markhor in Chitral",
+        "img": "kashmir-markhor-chitral", "img_alt": "Naeem Ud Din with a hunter and a Kashmir markhor in Chitral",
         "gallery": [],
         "summary": "The flare-horned markhor of Chitral, hunted on steep oak-covered slopes above the Chitral River in the winter rut.",
         "card": "Tightly twisted, flaring horns: the markhor of Chitral, hunted in Toshi Shasha and Gehrait.",
