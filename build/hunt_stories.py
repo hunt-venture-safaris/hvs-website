@@ -149,7 +149,9 @@ STORIES = {
 GETTING = {
     "kashmir-markhor": ("The Kashmir markhor hunt starts and finishes in Islamabad. We meet you at the airport and take you to "
                         "Chitral by domestic flight, weather permitting, or by road through the Lowari Tunnel in our own 4x4 "
-                        "transport, then on to the hunting area."),
+                        "transport, then on to the hunting area. Where it is needed, for example when winter weather cancels the "
+                        "scheduled flight or your time is short, we arrange a private helicopter from Islamabad to Chitral and back "
+                        "on request; it is quoted separately and depends on the weather and flight permissions."),
     "sulaiman-markhor": ("The Sulaiman markhor hunt starts and finishes in Islamabad. We meet you at the airport, fly you to "
                          "Quetta and drive you to the hunting area with our team and the community's game guards."),
 }
