@@ -20,6 +20,14 @@ related_hunts: astore-markhor, himalayan-ibex
 | Habitat | Steep cliffs, rocky gorges and forested slopes at lower and middle heights | Open cliffs and alpine slopes higher up, close to the snowline |
 | Status | Pakistan's national animal; listed by CITES, with an export quota of 12 trophies a year for Pakistan | More widespread; hunted under provincial quotas |
 
+## Three markhor to choose from
+
+Pakistan has three huntable markhor, and we hunt all three:
+
+- **[Astore markhor](/hunts/astore-markhor/)**, Gilgit-Baltistan: open, flaring corkscrew horns.
+- **[Kashmir markhor](/hunts/kashmir-markhor/)**, Chitral: tighter, flaring spirals.
+- **[Sulaiman markhor](/hunts/sulaiman-markhor/)**, Balochistan: a tight, straight corkscrew.
+
 ## How the hunts compare
 
 | | Astore markhor hunt | Himalayan ibex hunt |

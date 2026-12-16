@@ -20,6 +20,8 @@ related_hunts: himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex
 | Sindh ibex only | Dureji | 5 days | from US$42,000 |
 | Blanford urial only | Dureji | 7 days | from US$49,000 |
 | [Astore markhor](/hunts/astore-markhor/) | Nagar, Skardu, Astore, Gilgit, Bunji, Kargah | 20 days | on request, after the permit auction |
+| [Kashmir markhor](/hunts/kashmir-markhor/) | Toshi Shasha and Gehrait, Lower Chitral | about 12 days | on request, after the permit auction |
+| [Sulaiman markhor](/hunts/sulaiman-markhor/) | Torghar, Balochistan | about 10 days | on request, after the permit auction |
 | [Punjab urial](/hunts/punjab-urial/) | Kala Bagh, Jhelum, Padri | up to 5 hunting days | on request |
 | Non-hunting companion | any hunt | | US$5,000 |
 
@@ -38,6 +40,8 @@ In Gilgit-Baltistan, permits are sold at an open auction each autumn. For 2026�
 | Himalayan ibex (prime, exportable) | $11,000 | $11,500 – $13,200 |
 
 Sources: [Dawn, August 2026](https://www.dawn.com/news/2025436), [Dawn, September 2026](https://www.dawn.com/news/2028988), [ProPakistani, August 2026](https://propakistani.pk/2026/08/27/gb-announces-trophy-hunting-permit-rates/).
+
+Markhor permits in other provinces are sold the same way. For 2026–27, Khyber Pakhtunkhwa's four international Kashmir markhor permits sold for $260,000 to $335,600 ([Dawn](https://www.dawn.com/news/2035976)), and Balochistan issues four Sulaiman markhor licences a year, one of which sold for $245,000 in 2023–24 ([Dawn](https://www.dawn.com/news/1845012)).
 
 The markhor is the exception: its permit price is only known after the auction, so we quote it once the permit is secured. See [what an Astore markhor hunt costs](/hunting-in-pakistan/astore-markhor-hunting-cost/) for four seasons of results and our 2027–28 outlook, and [what a Himalayan ibex hunt costs](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 

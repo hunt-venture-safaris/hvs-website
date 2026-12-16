@@ -25,13 +25,15 @@ Three levels of government are involved:
 | Species | Where | Our hunt |
 |---|---|---|
 | Astore markhor | Gilgit-Baltistan | [Astore markhor hunt](/hunts/astore-markhor/) |
+| Kashmir markhor | Chitral, Khyber Pakhtunkhwa | [Kashmir markhor hunt](/hunts/kashmir-markhor/) |
+| Sulaiman markhor | Balochistan | [Sulaiman markhor hunt](/hunts/sulaiman-markhor/) |
 | Himalayan ibex | Gilgit-Baltistan | [Himalayan ibex hunt](/hunts/himalayan-ibex/) |
 | Blue sheep (bharal) | Gilgit-Baltistan | [Blue sheep hunt](/hunts/blue-sheep/) |
 | Sindh ibex | Sindh and Balochistan | [Combination hunt](/hunts/blanford-urial-sindh-ibex/) |
 | Blanford urial | Sindh and Balochistan | [Combination hunt](/hunts/blanford-urial-sindh-ibex/) |
 | Punjab urial | Punjab | [Punjab urial hunt](/hunts/punjab-urial/) |
 
-Other markhor subspecies (Kashmir, Suleiman) are hunted in Khyber Pakhtunkhwa and Balochistan. Snow leopard, Marco Polo sheep and other protected animals cannot be hunted.
+Snow leopard, Marco Polo sheep and other protected animals cannot be hunted.
 
 ## The rules every visiting hunter must follow
 
@@ -59,7 +61,7 @@ Yes. Foreign hunters take part in Pakistan's trophy hunting programmes every sea
 
 ### What animals can you hunt in Pakistan?
 
-Foreign hunters can hunt markhor, Himalayan ibex, blue sheep, Sindh ibex, Blanford urial and Punjab urial in their designated areas and seasons. Protected species such as snow leopard and Marco Polo sheep cannot be hunted.
+Foreign hunters can hunt markhor (Astore, Kashmir and Sulaiman), Himalayan ibex, blue sheep, Sindh ibex, Blanford urial and Punjab urial in their designated areas and seasons. Protected species such as snow leopard and Marco Polo sheep cannot be hunted.
 
 ### Is markhor hunting legal in Pakistan?
 

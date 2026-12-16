@@ -78,6 +78,8 @@ def footer(L, hunts):
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
+               (U.get("footer_credentials", "Licences & credentials"), "/credentials/"), (U.get("footer_news", "News"), "/news/"),
+               (U.get("footer_guide", "Free planning guide (PDF)"), "/pakistan-hunt-planning-guide/"),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)
     return f'''<footer class="hvs-footer">
@@ -334,12 +336,12 @@ def rates(L, h, permit_note, enquire_href):
 <div class="hvs-note rate-note">{icon("info")}<div><strong>{E(U["please_note"])}</strong><p>{E(permit_note)}</p></div></div>'''
 
 
-def auction_signup(L):
-    """Sign-up box: get the next markhor permit auction results by email (posts to a Google Form)."""
+def auction_signup(L, S=None, box_id="auction-alerts", hid="signup-h", done_extra=""):
+    """Sign-up box (posts to the Google Form). Default: markhor auction results; pass S for other sign-ups."""
     from data import AUCTION_FORM as F
-    S = L.UI["auction_signup"]
-    return f'''<div class="signup-box" id="auction-alerts">
-  <div class="signup-copy"><p class="hvs-eyebrow">{E(S["eyebrow"])}</p><h2 class="h3" id="signup-h">{E(S["h"])}</h2><p>{E(S["text"])}</p></div>
+    S = S or L.UI["auction_signup"]
+    return f'''<div class="signup-box" id="{box_id}">
+  <div class="signup-copy"><p class="hvs-eyebrow">{E(S["eyebrow"])}</p><h2 class="h3" id="{hid}">{E(S["h"])}</h2><p>{E(S["text"])}</p></div>
   <form class="signup-form" data-action="{F["action"]}" data-f-email="{F["email"]}" data-f-name="{F["name"]}" data-f-country="{F["country"]}" data-f-page="{F["page"]}" novalidate>
     <div class="signup-row">
       <label class="sr-only" for="su-email">{E(S["email"])}</label><input class="hvs-input" id="su-email" name="email" type="email" autocomplete="email" placeholder="{E(S["email"])}" required>
@@ -350,7 +352,7 @@ def auction_signup(L):
     <p class="signup-note">{E(S["note"])} <a href="/privacy/">{E(S["privacy"])}</a></p>
     <p class="signup-error" role="alert" hidden>{E(S["error"])}</p>
   </form>
-  <div class="signup-done hvs-success" role="status" tabindex="-1" hidden>{icon("check")}<div><strong>{E(S["done_h"])}</strong><p>{E(S["done"])}</p></div></div>
+  <div class="signup-done hvs-success" role="status" tabindex="-1" hidden>{icon("check")}<div><strong>{E(S["done_h"])}</strong><p>{E(S["done"])}</p>{done_extra}</div></div>
 </div>'''
 
 
@@ -361,7 +363,7 @@ def faq(items):
 
 def trust(L):
     U = L.UI
-    cells = [("1996", U["established"]), ("ID-2087" if L.LANG == "en" else "ID-2087", U["licence"]), ("3", U["ranges"]), ("5", U["hunts_count"])]
+    cells = [("1996", U["established"]), ("ID-2087" if L.LANG == "en" else "ID-2087", U["licence"]), ("3", U["ranges"]), (str(len(L.HUNTS)), U["hunts_count"])]
     return '<div class="hvs-trust" role="list">' + "".join(
         f'<div role="listitem"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in cells) + "</div>"
 

@@ -1,6 +1,7 @@
 """Generate huntventuresafaris.com into ./site. Run: python3 build/build.py"""
 import os, re, shutil, json, types, importlib, datetime, glob
 import markdown
+import hunt_stories
 from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
 import components as C
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
@@ -35,9 +36,15 @@ def load_lang(code):
             x["gallery"] = [tuple(g) for g in tr["gallery"]]
             x["path_slug"] = h["es_slug"]
             x["extras_l"] = None if h["extras"] is None else L.EXTRAS["south" if h["group"] == "south" else "north"]
+            if tr.get("extras"):
+                x["extras_l"] = tr["extras"]
+            x["getting"] = tr.get("getting")
+            x["story"] = tr.get("story", [])
         else:
             x["path_slug"] = h["slug"]
             x["extras_l"] = h["extras"]
+            x["getting"] = hunt_stories.GETTING.get(h["slug"])
+            x["story"] = hunt_stories.STORIES.get(h["slug"], [])
         hunts.append(x)
     L.HUNTS = hunts
     L.BY = {h["slug"]: h for h in hunts}
@@ -75,6 +82,8 @@ HUNT_SEO_EN = {
     "himalayan-ibex": ("Himalayan Ibex Hunting in Pakistan from US$26,800 | HVS", "Himalayan ibex hunt in Upper Hunza, Pakistan, from US$26,800 with the trophy permit included. 10–12 days, best mid Nov–mid Feb. Itinerary and inclusions.", "Himalayan ibex hunt"),
     "blue-sheep": ("Blue Sheep Hunting in Pakistan from US$57,400 | Shimshal | HVS", "Blue sheep (bharal) hunt in Shimshal, Hunza, from US$57,400 with the permit included. 15–16 days at 3,200–4,500 m, best Nov, Mar and Apr.", "Blue sheep hunt in Shimshal Valley"),
     "blanford-urial-sindh-ibex": ("Sindh Ibex & Blanford Urial Hunting in Pakistan from US$54,000 | HVS", "Sindh ibex and Blanford urial combination hunt in Dureji, Sindh–Balochistan, from US$54,000 with both permits. 9 days Karachi to Karachi, best Dec–Jan.", "Blanford urial and Sindh ibex combination hunt"),
+    "kashmir-markhor": ("Kashmir Markhor Hunting in Chitral, Pakistan: Price & Permit | HVS", "Kashmir markhor hunting in Toshi Shasha and Gehrait, Lower Chitral, with licensed hunting experts since 1996. 2026–27 permits sold for $260,000–$335,600. Season, itinerary, inclusions.", "Kashmir markhor hunt in Chitral"),
+    "sulaiman-markhor": ("Sulaiman Markhor Hunting in Balochistan, Pakistan | HVS", "Sulaiman (straight-horned) markhor hunting in the Torghar hills of Balochistan. Four licences a year; a 2023–24 permit sold for $245,000. Itinerary, inclusions, quote on request.", "Sulaiman markhor hunt in Balochistan"),
     "punjab-urial": ("Punjab Urial Hunting in Pakistan: Kala Bagh, Jhelum, Padri | HVS", "Punjab urial hunt of up to five hunting days in Kala Bagh, Jhelum and Padri. Best December to March. Itinerary and rates on request.", "Punjab urial hunt"),
 }
 for h in EN.HUNTS:
@@ -165,6 +174,9 @@ def page_hunt(L, h):
         secs.append(section(heading(None, U["h_terrain"], hid="terr-h") + C.elevation(L, h), label="terr-h"))
     elif h.get("terrain"):
         secs.append(section(f'<div class="narrow">{heading(None, U["h_terrain"], hid="terr-h")}<p class="big">{E(h["alt_text"])}</p><p>{E(h["terrain"])}</p></div>', label="terr-h"))
+    if h.get("story"):
+        story = "".join(f'<h2 class="h2">{E(t)}</h2>{md(x)}' for t, x in h["story"])
+        secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
     if h.get("extras_l"):
         secs.append(section(heading(None, U["h_included"], hid="inc-h") + C.inclusions(L, h, L.INCLUDED, L.NOT_INCLUDED, h["extras_l"]), cls="band-deep", label="inc-h"))
         secs.append(section(heading(None, U["h_rates"], hid="rate-h") + C.rates(L, h, L.PERMIT_NOTE, enquire), label="rate-h"))
@@ -173,7 +185,7 @@ def page_hunt(L, h):
             secs.append(section(C.auction_signup(L), cls="band-tight", label="signup-h"))
     else:
         secs.append(section(f'<div class="narrow">{heading(None, U["h_rates"], hid="rate-h")}<p>{E(U["punjab_note"])}</p><p><a class="hvs-btn hvs-btn-primary" href="{enquire}">{E(U["enquire_hunt"])}</a></p></div>', cls="band-deep", label="rate-h"))
-    getting = U["getting_north"] if h["group"] == "north" else (U["getting_south"] if h.get("route") else U["getting_punjab"])
+    getting = h.get("getting") or (U["getting_north"] if h["group"] == "north" else (U["getting_south"] if h.get("route") else U["getting_punjab"]))
     gal = ""
     if h["gallery"]:
         figs = "".join(f'<figure>{picture(n, a, "(max-width: 760px) 100vw, 33vw")}<figcaption>{E(a)}</figcaption></figure>' for n, a in h["gallery"])
@@ -442,8 +454,11 @@ ABOUT_REGIONS = [
      [("Astore Markhor", "astore-markhor", "Nagar, Skardu, Astore, Gilgit, Bunji, Kargah"),
       ("Himalayan Ibex", "himalayan-ibex", "Upper Hunza"),
       ("Blue Sheep", "blue-sheep", "Shimshal Valley")]),
+    ("Khyber Pakhtunkhwa", "The Hindu Kush valleys of Chitral",
+     [("Kashmir Markhor", "kashmir-markhor", "Toshi Shasha and Gehrait, Lower Chitral")]),
     ("Sindh–Balochistan", "The desert ranges of Dureji",
-     [("Blanford Urial & Sindh Ibex", "blanford-urial-sindh-ibex", "Dureji")]),
+     [("Blanford Urial & Sindh Ibex", "blanford-urial-sindh-ibex", "Dureji"),
+      ("Sulaiman Markhor", "sulaiman-markhor", "Torghar, Balochistan")]),
     ("Punjab", "The hills of northern Punjab",
      [("Punjab Urial", "punjab-urial", "Kala Bagh, Jhelum, Padri")]),
 ]
@@ -523,7 +538,7 @@ def page_about():
         + "</ul></article>" for r, sub, hs in ABOUT_REGIONS)
     where = section(f'''<div class="about-intro">
   <span class="hvs-eyebrow">Where we hunt</span>
-  <h2 id="where-h">Three regions, five hunts</h2>
+  <h2 id="where-h">Four regions, seven hunts</h2>
 </div><div class="region-grid">{reg}</div>
 <p class="region-more"><a class="hvs-btn hvs-btn-secondary" href="{L.PATHS["hunts"]}">All hunts for season 2027–28</a></p>''', label="where-h")
 
@@ -556,8 +571,121 @@ def page_about():
                           body=body, current="about", ld=ld, og_image="/assets/img/about-hero-1600.jpg"), "en")
 
 
+def _md_html(body):
+    h = md(body)
+    h = re.sub(r'<table>', '<div class="table-wrap"><table>', h).replace("</table>", "</table></div>")
+    return re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', h)
+
+
+def _faq_ld(body):
+    m = re.search(r"^## Frequently asked questions\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    if not m:
+        return []
+    qas = re.findall(r"^### (.+?)\n\n(.+?)(?=\n\n### |\n*\Z)", m.group(1).strip() + "\n", re.S | re.M)
+    strip = lambda t: re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t).replace("*", "").strip()
+    return [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qas]}] if qas else []
+
+
+def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_html="", extra_ld=None, eyebrow=None):
+    """Markdown page with optional hero image, byline, related hunt cards and FAQ schema."""
+    U = EN.UI
+    img = meta.get("image")
+    media = f'<div class="wrap page-media">{picture(img, meta.get("image_alt", ""), "(max-width: 1200px) 100vw, 1200px")}</div>' if img else ""
+    related = [s.strip() for s in meta.get("related_hunts", "").split(",") if s.strip() in EN.BY]
+    rel = "".join(C.hunt_card(EN, EN.BY[s]) for s in related[:3])
+    by = f'<p class="updated">{byline}</p>' if byline else ""
+    html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading(eyebrow, meta["h1"], meta.get("lede"), level=1)}{by}</div>{media}
+<section class="band band-tight"><div class="wrap"><div class="prose">{_md_html(body)}</div></div></section>
+{extra_html}
+{section(heading(None, "Hunts in this article" if ld_type == "NewsArticle" else "Hunts here", hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
+{cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
+    ld = [breadcrumb_ld(crumbs)]
+    if ld_type:
+        art = {"@context": "https://schema.org", "@type": ld_type, "headline": meta["h1"], "description": meta.get("description", ""),
+               "url": SITE + path, "inLanguage": "en-GB", "publisher": {"@id": C.ORG_ID}, "about": {"@id": C.ORG_ID}}
+        if ld_type in ("Article", "NewsArticle"):
+            art["author"] = {"@id": C.person_id(TEAM[0])}
+            if img:
+                art["image"] = SITE + f"/assets/img/{img}-960.jpg" if os.path.exists(os.path.join(ROOT, "assets", "img", f"{img}-960.jpg")) else SITE + "/assets/img/about-hero-960.jpg"
+        if meta.get("date"):
+            art["datePublished"] = art["dateModified"] = meta["date"]
+        ld.append(art)
+    ld += _faq_ld(body) + (extra_ld or [])
+    og = f"/assets/img/{img}-960.jpg" if img and os.path.exists(os.path.join(ROOT, "assets", "img", f"{img}-960.jpg")) else None
+    write(path, page(EN, path=path, title=meta["title"], description=meta.get("description", ""), body=html, ld=ld,
+                     **({"og_image": og} if og else {})), "en")
+
+
+def pages_content():
+    cdir = os.path.join(ROOT, "content")
+    home = (EN.UI["home_crumb"], "/")
+    # credentials
+    meta, body = parse_front(open(os.path.join(cdir, "pages", "credentials.md")).read())
+    rich_page("/credentials/", meta, body, [home, ("Licences and credentials", None)], ld_type="WebPage",
+              extra_ld=[C.org_ld()])
+    # regions
+    hub = ("Hunting in Pakistan", "/hunting-in-pakistan/")
+    regions = []
+    for f in sorted(glob.glob(os.path.join(cdir, "regions", "*.md"))):
+        meta, body = parse_front(open(f).read())
+        path = f"/{meta['slug']}/"
+        regions.append((path, meta))
+        rich_page(path, meta, body, [home, hub, (meta["h1"], None)], eyebrow="Hunting regions",
+                  byline='By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, professional hunter · Hunt Venture Safaris, hunting experts in Pakistan since 1996')
+    # news
+    news = []
+    for f in glob.glob(os.path.join(cdir, "news", "*.md")):
+        meta, body = parse_front(open(f).read())
+        news.append((meta, body))
+    news.sort(key=lambda x: x[0].get("date", ""), reverse=True)
+    ncrumb = ("News", "/news/")
+    for meta, body in news:
+        d = datetime.date.fromisoformat(meta["date"]).strftime("%-d %B %Y")
+        rich_page(f"/news/{meta['slug']}/", meta, body, [home, ncrumb, (meta["h1"], None)], ld_type="NewsArticle", eyebrow="News",
+                  byline=f'By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, Hunt Venture Safaris · Published {d}')
+    items = "".join(
+        f'<li><a class="guide-link" href="/news/{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{datetime.date.fromisoformat(m["date"]).strftime("%-d %B %Y")} · {E(m.get("description", ""))}</small></span>{icon("arrow")}</a></li>'
+        for m, _ in news)
+    crumbs = [home, ("News", None)]
+    html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading(None, "News from Hunt Venture Safaris", "Permit auction results, season dates and news from hunting in Pakistan.", level=1)}</div>
+<section class="band band-tight"><div class="wrap narrow"><ul class="guide-list news-list">{items}</ul></div></section>
+{section(C.auction_signup(EN), cls="band-tight", label="signup-h")}
+{cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
+    write("/news/", page(EN, path="/news/", title="News: Hunting in Pakistan, Permit Auctions & Seasons | HVS",
+                         description="News from Hunt Venture Safaris: markhor and ibex permit auction results, season dates and updates on trophy hunting in Pakistan.",
+                         body=html, ld=[breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "/news/", "name": "News", "publisher": {"@id": C.ORG_ID}}]), "en")
+    # planning guide (PDF behind an email sign-up)
+    pdf = "/assets/downloads/hvs-pakistan-hunt-planning-guide-2027-28.pdf"
+    S = {"eyebrow": "Free PDF guide", "h": "Get the Pakistan Hunt Planning Guide",
+         "text": "Leave your email and download the guide straight away. We will also send you the next markhor auction results.",
+         "email": "Email address", "name": "Name", "country": "Country", "button": "Download the guide",
+         "note": "No newsletters. One email per auction at most; unsubscribe any time by replying.", "privacy": "Privacy",
+         "error": "Please enter a valid email address.", "done_h": "Thank you", "done": "Your guide is ready to download."}
+    dl = f'<p><a class="hvs-btn hvs-btn-primary" href="{pdf}" download>{icon("arrow")} Download the PDF (9 pages)</a></p>'
+    box = C.auction_signup(EN, S=S, box_id="guide-signup", hid="guide-h", done_extra=dl)
+    meta = {"title": "Free Pakistan Hunt Planning Guide 2027–28 (PDF) | HVS",
+            "description": "Free 9-page PDF: hunts, seasons, 2027–28 prices, markhor auction results, permits, CITES, firearms, travel, kit list and booking timeline for hunting in Pakistan.",
+            "h1": "Pakistan Hunt Planning Guide 2027–28", "image": "hero-karakoram", "image_alt": "Snow-covered Karakoram peaks at dusk",
+            "lede": "Everything you need to plan a hunt in Pakistan in one free, 9-page PDF, written by our professional hunters in Gilgit."}
+    body = """## What is inside
+
+- **The hunts:** seven species in four regions, with areas, best months and hunt lengths
+- **Seasons:** legal and recommended periods for 2027–28, weather and how far ahead to book
+- **Prices:** our 2027–28 rates and exactly what is and is not included
+- **Markhor auctions:** results from Gilgit-Baltistan and Chitral, and our outlook for 2027–28
+- **Permits, CITES and trophy export**, and **bringing your rifle**
+- **Travel, fitness and a kit checklist**
+- **Booking terms and a month-by-month planning timeline**
+"""
+    rich_page("/pakistan-hunt-planning-guide/", meta, body, [home, hub, ("Planning guide (PDF)", None)], ld_type="WebPage",
+              extra_html=section(box, cls="band-tight", label="guide-h"))
+    return regions
+
+
 def pages_en_only():
     page_about()
+    pages_content()
     prose_page("/conservation/", "Conservation and Community Hunting Areas | HVS",
                "How regulated trophy hunting works in community-controlled areas of Gilgit-Baltistan, and how hunts contribute to wildlife and local communities.",
                "Conservation and community hunting areas", "Trophy hunting in Gilgit-Baltistan is regulated, limited and run with the communities who live alongside the wildlife.",
@@ -772,7 +900,7 @@ def write_meta():
 
 def copy_assets():
     dst = os.path.join(OUT, "assets")
-    for sub in ("css", "js", "img", "brand"):
+    for sub in ("css", "js", "img", "brand", "downloads"):
         s = os.path.join(ROOT, "assets", sub)
         if os.path.isdir(s):
             shutil.copytree(s, os.path.join(dst, sub), ignore=shutil.ignore_patterns("_*.json"))

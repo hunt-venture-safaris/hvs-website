@@ -17,6 +17,8 @@ related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-
 | [Astore Markhor](/hunts/astore-markhor/) | 15 Oct – 30 Apr | Mid Nov – mid Feb | 2,500–4,700 m | 20 days · 15 hunting days | Islamabad–Islamabad |
 | [Himalayan Ibex](/hunts/himalayan-ibex/) | 1 Nov – 26 Apr | Mid Nov – mid Feb | 2,500–4,700 m | 10–12 days | Islamabad–Islamabad |
 | [Blue Sheep](/hunts/blue-sheep/) | 1 Nov – 30 Apr | Nov, Mar and Apr | 3,200–4,500 m | 15–16 days | Islamabad–Islamabad |
+| [Kashmir Markhor](/hunts/kashmir-markhor/) | Per KP notification | Dec – Feb | 1,500–3,500 m | about 12 days | Islamabad–Islamabad |
+| [Sulaiman Markhor](/hunts/sulaiman-markhor/) | Per Balochistan notification | Dec – Feb | On request | about 10 days | Islamabad–Islamabad |
 | [Blanford Urial & Sindh Ibex](/hunts/blanford-urial-sindh-ibex/) | 1 Nov – 30 Apr | Dec – Jan | approx. 150–915 m (500–3,000 ft), flat terrain | 9 days · 5 hunting days | Karachi–Karachi |
 | [Punjab Urial](/hunts/punjab-urial/) | On request | Dec – Mar | On request | 5 hunting days max | On request |
 
