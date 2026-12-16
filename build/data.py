@@ -228,7 +228,7 @@ HUNTS = [
             ("Is Kashmir markhor hunting legal?", "Yes, under Pakistan's CITES-approved community trophy hunting programme, with an exportable permit bought through a licensed outfitter such as Hunt Venture Safaris (licence ID-2087)."),
             ("Can I take the trophy home?", "Yes. We buy exportable permits only and help with the CITES export permit. Trophy shipping from Pakistan is not included."),
             ("How do I get from Islamabad to Chitral?", "By the domestic flight from Islamabad to Chitral, weather permitting, or by road through the Lowari Tunnel in our own 4x4. A private helicopter from Islamabad to Chitral and back is available on request."),
-            ("Is there a helicopter from Islamabad to Chitral?", "Yes. On request, we arrange a private helicopter charter from Islamabad to Chitral and back, for example when the scheduled flight is cancelled by weather or your time is short. The helicopter is quoted separately and depends on the weather and flight permissions. Otherwise we fly you on the domestic flight or drive you through the Lowari Tunnel in our own 4x4."),
+            ("Is there a helicopter from Islamabad to Chitral?", "Yes. On request, we arrange a private helicopter charter from Islamabad to Chitral and back, for example when the scheduled flight is cancelled by weather or your time is short. The helicopter is charged separately and depends on the weather and flight permissions. Otherwise we fly you on the domestic flight or drive you through the Lowari Tunnel in our own 4x4."),
         ],
         "related": ["astore-markhor", "sulaiman-markhor"],
     },

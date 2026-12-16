@@ -22,13 +22,13 @@ We quote the full hunt once the season's permit is secured. Read more about the 
 
 ## Getting there
 
-The hunt starts and finishes in Islamabad. We fly you to Chitral, weather permitting, or drive you through the Lowari Tunnel in our own 4x4 transport, then on to the conservancy. A private helicopter from Islamabad to Chitral and back is available on request, quoted separately, for when winter weather cancels the flight or your time is short.
+The hunt starts and finishes in Islamabad. We fly you to Chitral, weather permitting, or drive you through the Lowari Tunnel in our own 4x4 transport, then on to the conservancy. A private helicopter from Islamabad to Chitral and back is available on request, charged separately, for when winter weather cancels the flight or your time is short.
 
 ## Frequently asked questions
 
 ### Is there a helicopter from Islamabad to Chitral?
 
-Yes, on request. We arrange a private helicopter charter from Islamabad to Chitral and back, quoted separately and subject to weather and flight permissions. The usual routes are the domestic flight or the road through the Lowari Tunnel.
+Yes, on request. We arrange a private helicopter charter from Islamabad to Chitral and back, charged separately and subject to weather and flight permissions. The usual routes are the domestic flight or the road through the Lowari Tunnel.
 
 ### Is Chitral the same as Gilgit-Baltistan?
 
