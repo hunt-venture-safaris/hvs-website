@@ -4,8 +4,8 @@ title: "Hunting in Chitral, Khyber Pakhtunkhwa: Kashmir Markhor | HVS"
 description: "Kashmir markhor hunting in Chitral, Khyber Pakhtunkhwa: Toshi Shasha and Gehrait conservancies, 2026–27 permit prices, season and how to get there."
 h1: Hunting in Chitral
 lede: "Chitral, in Khyber Pakhtunkhwa, is home to the flare-horned Kashmir markhor and some of the largest markhor trophies taken anywhere."
-image: gallery-07
-image_alt: Markhor country in the mountains of northern Pakistan
+image: markhor-heritage
+image_alt: Naeem Ud Din with a hunter and a Kashmir markhor in Chitral
 related_hunts: kashmir-markhor, astore-markhor, sulaiman-markhor
 ---
 Chitral lies in the Hindu Kush in the far north of Khyber Pakhtunkhwa province, west of Gilgit-Baltistan. Its community conservancies hold the Kashmir markhor (*Capra falconeri cashmiriensis*), the flare-horned markhor with tightly twisted horns.
