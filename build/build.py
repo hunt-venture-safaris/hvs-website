@@ -176,6 +176,9 @@ def page_hunt(L, h):
         secs.append(section(f'<div class="narrow">{heading(None, U["h_terrain"], hid="terr-h")}<p class="big">{E(h["alt_text"])}</p><p>{E(h["terrain"])}</p></div>', label="terr-h"))
     if h.get("story"):
         story = "".join(f'<h2 class="h2">{E(t)}</h2>{md(x)}' for t, x in h["story"])
+        g = HUNT_GUIDES.get(h["slug"])
+        if g and L.LANG == "en":
+            story += f'<p class="guide-callout"><strong>Read the full guide:</strong> <a href="/news/{g[0]}/">{E(g[1])}</a></p>'
         secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
     if h.get("extras_l"):
         secs.append(section(heading(None, U["h_included"], hid="inc-h") + C.inclusions(L, h, L.INCLUDED, L.NOT_INCLUDED, h["extras_l"]), cls="band-deep", label="inc-h"))
@@ -681,6 +684,17 @@ def pages_content():
     rich_page("/pakistan-hunt-planning-guide/", meta, body, [home, hub, ("Planning guide (PDF)", None)], ld_type="WebPage",
               extra_html=section(box, cls="band-tight", label="guide-h"))
     return regions
+
+
+HUNT_GUIDES = {
+    "astore-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
+    "kashmir-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
+    "sulaiman-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
+    "himalayan-ibex": ("himalayan-ibex-hunting-pakistan-ultimate-guide", "Himalayan ibex hunting in Pakistan: the ultimate guide"),
+    "blue-sheep": ("blue-sheep-hunting-pakistan-ultimate-guide", "Blue sheep hunting in Pakistan: the ultimate guide"),
+    "blanford-urial-sindh-ibex": ("sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide", "Sindh ibex and Blanford urial hunting in Pakistan: the ultimate guide"),
+    "punjab-urial": ("punjab-urial-hunting-pakistan-ultimate-guide", "Punjab urial hunting in Pakistan: the ultimate guide"),
+}
 
 
 def pages_en_only():

@@ -353,3 +353,4 @@ td { min-width: 140px; }
 
 /* Let wide tables scroll inside guide articles instead of widening the page */
 .guide-grid > * { min-width: 0; }
+.guide-callout{margin-top:1.75rem;padding:1rem 1.25rem;border-left:3px solid var(--brass);background:rgba(201,164,92,.10);border-radius:2px}

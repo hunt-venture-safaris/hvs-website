@@ -5,7 +5,7 @@ description: "Everything about licensed markhor hunting in Pakistan: Astore, Kas
 h1: "Licensed markhor hunting in Pakistan: the ultimate guide"
 lede: "Pakistan is the only country where you can hunt all three markhor. This guide covers every step of a licensed markhor hunt: which markhor, where, when, what it costs, the permits and paperwork, and how to book."
 date: 2026-12-17
-pin: "3"
+pin: "5"
 image: markhor-heritage
 image_alt: A Kashmir markhor hunt in Chitral, Pakistan
 related_hunts: astore-markhor, kashmir-markhor, sulaiman-markhor
