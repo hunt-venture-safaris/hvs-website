@@ -15,6 +15,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "n"
+        }
+      ],
+      "destination": "/gone/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -41,16 +52,6 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "query",
-          "key": "n"
-        }
-      ],
-      "destination": "/__gone-parked-page"
-    },
     {
       "source": "/lander",
       "destination": "/__gone-parked-page"
