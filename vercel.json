@@ -3,14 +3,65 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "headers": [
-    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
   ],
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/lander", "destination": "/", "permanent": true },
-    { "source": "/request-a-quote", "destination": "/plan-your-hunt/", "permanent": true },
-    { "source": "/request-a-quote/", "destination": "/plan-your-hunt/", "permanent": true },
-    { "source": "/contact-us", "destination": "/contact/", "permanent": true },
-    { "source": "/contact-us/", "destination": "/contact/", "permanent": true }
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/request-a-quote",
+      "destination": "/plan-your-hunt/",
+      "permanent": true
+    },
+    {
+      "source": "/request-a-quote/",
+      "destination": "/plan-your-hunt/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "n"
+        }
+      ],
+      "destination": "/__gone-parked-page"
+    },
+    {
+      "source": "/lander",
+      "destination": "/__gone-parked-page"
+    },
+    {
+      "source": "/lander/",
+      "destination": "/__gone-parked-page"
+    },
+    {
+      "source": "/zfv/:path*",
+      "destination": "/__gone-parked-page"
+    }
   ]
 }
