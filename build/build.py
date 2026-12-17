@@ -923,11 +923,21 @@ def copy_assets():
         sub = "css" if f.endswith(".css") else "js"
         os.makedirs(os.path.join(dst, sub), exist_ok=True)
         shutil.copy(f, os.path.join(dst, sub, os.path.basename(f)))
-    # strip font @import (fonts are linked in <head>)
-    for f in ("tokens.css", "components.css"):
-        p = os.path.join(dst, "css", f)
-        t = open(p).read()
-        open(p, "w").write(re.sub(r'@import url\([^)]*\);\s*', '', t))
+    # self-hosted fonts (latin subsets from Fontsource, OFL)
+    shutil.copytree(os.path.join(ROOT, "assets", "fonts"), os.path.join(dst, "fonts"))
+    fontface = ("@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/public-sans-var.woff2) format('woff2')}"
+                "@font-face{font-family:'Public Sans';font-style:italic;font-weight:100 900;font-display:swap;src:url(/assets/fonts/public-sans-var-italic.woff2) format('woff2')}"
+                "@font-face{font-family:'Libre Caslon Display';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/libre-caslon-display.woff2) format('woff2')}")
+    # one combined, minified stylesheet: fewer render-blocking requests
+    parts = [fontface]
+    for f in ("tokens.css", "components.css", "site.css"):
+        t = open(os.path.join(dst, "css", f)).read()
+        parts.append(re.sub(r'@import url\([^)]*\);\s*', '', t))
+    css = "\n".join(parts)
+    css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
+    css = re.sub(r'\s+', ' ', css)
+    css = re.sub(r'\s*([{}:;,>])\s*', r'\1', css).replace(';}', '}')
+    open(os.path.join(dst, "css", "hvs.css"), "w").write(css)
     shutil.copy(os.path.join(ROOT, "assets", "brand", "favicon-32.png"), os.path.join(OUT, "favicon.ico"))
 
 

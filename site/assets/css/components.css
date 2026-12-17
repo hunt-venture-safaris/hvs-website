@@ -1,4 +1,6 @@
 /* Hunt Venture Safaris — component styles (prefix hvs-). Values come only from the token custom properties. */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Public+Sans:ital,wght@0,400..700;1,400..700&display=swap");
+
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--field); color: var(--ink); font-family: var(--font-sans); font-size: 17px; line-height: 28px; -webkit-font-smoothing: antialiased; }
 .hvs-pad { padding: var(--space-5); }

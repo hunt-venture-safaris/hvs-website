@@ -1,6 +1,8 @@
 /* Hunt Venture Safaris — design tokens for huntventuresafaris.com
    Mirrors the design system's tokens.json. Dark (brand) theme is the default;
    light (bone) applies via [data-theme="light"] or the OS preference. */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Public+Sans:ital,wght@0,400..700;1,400..700&display=swap");
+
 :root, [data-theme="dark"] {
   color-scheme: dark;
   --field: #1B211E;

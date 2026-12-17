@@ -91,7 +91,7 @@ def footer(L, hunts):
         <p><a href="tel:+923111667829">+92 311 166 7829</a> <span class="muted">· WhatsApp</span><br><a href="tel:+923009893205">+92 300 989 3205</a><br><a href="mailto:{COMPANY["email"]}">{COMPANY["email"]}</a></p>
         <p>{"<br>".join(E(x) for x in COMPANY["address_lines"])}</p>
       </address>
-      <p class="footer-social"><a class="social-link" href="{COMPANY["social"][0]}" rel="noopener me" target="_blank" aria-label="{E(U["instagram_label"])}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg><span>@hvs.pak</span></a></p>
+      <p class="footer-social"><a class="social-link" href="{COMPANY["social"][0]}" rel="noopener me" target="_blank" aria-label="@hvs.pak – {E(U["instagram_label"])}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg><span>@hvs.pak</span></a></p>
     </div>
     <div><h2>{E(U["footer_hunts"])}</h2><ul>{hunt_links}</ul></div>
     <div><h2>{E(U["footer_company"])}</h2><ul>{comp}</ul></div>
@@ -187,12 +187,9 @@ def page(L, *, path, title, description, body, current=None, alt_path=None, alte
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Public+Sans:ital,wght@0,400..700;1,400..700&display=swap">
-<link rel="stylesheet" href="/assets/css/tokens.css">
-<link rel="stylesheet" href="/assets/css/components.css">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="preload" href="/assets/fonts/public-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/libre-caslon-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/hvs.css">
 {lds}
 </head>
 <body class="{"has-sticky" if sticky else ""}">
