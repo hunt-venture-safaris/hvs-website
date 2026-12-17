@@ -415,7 +415,7 @@ def prose_page(path, title, description, h1, lede, html_body, crumbs_label, curr
 
 
 def md(text):
-    return markdown.markdown(text, extensions=["tables", "sane_lists"])
+    return markdown.markdown(text, extensions=["tables", "sane_lists", "toc"])
 
 
 def team_html():
@@ -638,22 +638,22 @@ def pages_content():
     for f in glob.glob(os.path.join(cdir, "news", "*.md")):
         meta, body = parse_front(open(f).read())
         news.append((meta, body))
-    news.sort(key=lambda x: x[0].get("date", ""), reverse=True)
-    ncrumb = ("News", "/news/")
+    news.sort(key=lambda x: (x[0].get("date", ""), x[0].get("pin", "0")), reverse=True)
+    ncrumb = ("Blog", "/news/")
     for meta, body in news:
         d = datetime.date.fromisoformat(meta["date"]).strftime("%-d %B %Y")
-        rich_page(f"/news/{meta['slug']}/", meta, body, [home, ncrumb, (meta["h1"], None)], ld_type="NewsArticle", eyebrow="News",
+        rich_page(f"/news/{meta['slug']}/", meta, body, [home, ncrumb, (meta["h1"], None)], ld_type="NewsArticle", eyebrow="Blog",
                   byline=f'By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, Hunt Venture Safaris · Published {d}')
     items = "".join(
         f'<li><a class="guide-link" href="/news/{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{datetime.date.fromisoformat(m["date"]).strftime("%-d %B %Y")} · {E(m.get("description", ""))}</small></span>{icon("arrow")}</a></li>'
         for m, _ in news)
-    crumbs = [home, ("News", None)]
-    html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading(None, "News from Hunt Venture Safaris", "Permit auction results, season dates and news from hunting in Pakistan.", level=1)}</div>
+    crumbs = [home, ("Blog", None)]
+    html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading(None, "Hunting in Pakistan blog", "Guides, permit auction results and news from licensed hunting experts in Gilgit since 1996.", level=1)}</div>
 <section class="band band-tight"><div class="wrap narrow"><ul class="guide-list news-list">{items}</ul></div></section>
 {section(C.auction_signup(EN), cls="band-tight", label="signup-h")}
 {cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
-    write("/news/", page(EN, path="/news/", title="News: Hunting in Pakistan, Permit Auctions & Seasons | HVS",
-                         description="News from Hunt Venture Safaris: markhor and ibex permit auction results, season dates and updates on trophy hunting in Pakistan.",
+    write("/news/", page(EN, path="/news/", title="Hunting in Pakistan Blog: Guides, Auctions & News | HVS",
+                         description="Hunting in Pakistan blog by licensed hunting experts since 1996: ultimate guides to markhor and ibex hunting, permit auction results, packing lists and conservation.",
                          body=html, ld=[breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "/news/", "name": "News", "publisher": {"@id": C.ORG_ID}}]), "en")
     # planning guide (PDF behind an email sign-up)
     pdf = "/assets/downloads/hvs-pakistan-hunt-planning-guide-2027-28.pdf"
