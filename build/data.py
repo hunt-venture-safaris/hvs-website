@@ -119,7 +119,7 @@ PRICE_FROM = {
     "sulaiman-markhor": None,
     "himalayan-ibex": 26800,
     "blue-sheep": 57400,
-    "blanford-urial-sindh-ibex": 54000,
+    "blanford-urial-sindh-ibex": 61000,
     "punjab-urial": None,
 }
 COMPANION_PRICE = 5000
@@ -354,7 +354,7 @@ HUNTS = [
             ("When is the best time for the Dureji combination hunt?", "The legal hunting period is 1 November to 30 April. We recommend December and January."),
             ("Where does the hunt start?", "In Karachi. The hunt runs nine days, Karachi to Karachi, with accommodation in Karachi and at the hunting camp."),
             ("Are both permits included?", "Yes. Trophy hunting permits for Blanford urial and Sindh ibex are included, with the provincial shooting licence fee."),
-            ("How much does the Sindh ibex and Blanford urial hunt cost?", "The combination hunt is from US$54,000 for one hunter, with both permits included. On their own, Sindh ibex is from US$42,000 (5 days) and Blanford urial from US$49,000 (7 days)."),
+            ("How much does the Sindh ibex and Blanford urial hunt cost?", "The combination hunt is from US$61,000 for one hunter, with both permits included. On their own, Sindh ibex is from US$42,000 (5 days) and Blanford urial from US$49,000 (7 days)."),
             ("Is it legal to hunt Sindh ibex and urial in Pakistan?", "Yes, in designated community hunting areas with a government permit for each animal, bought through a licensed outfitter. We arrange both permits and the firearm licence."),
         ],
         "related": ["punjab-urial", "astore-markhor"],

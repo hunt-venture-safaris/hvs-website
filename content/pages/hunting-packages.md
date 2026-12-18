@@ -31,7 +31,7 @@ Combining species saves on international flights, firearm papers and travel days
 
 | Combination | Why it works | Price |
 |---|---|---|
-| [Sindh ibex + Blandford urial](/hunts/blanford-urial-sindh-ibex/) | Two classic trophies in one 9-day hunt from Karachi | from US$54,000 |
+| [Sindh ibex + Blandford urial](/hunts/blanford-urial-sindh-ibex/) | Two classic trophies in one 9-day hunt from Karachi | from US$61,000 |
 | Himalayan ibex + blue sheep | The Hunza double: Upper Hunza and Shimshal are neighbours | on request |
 | Astore markhor + Himalayan ibex | Pakistan's two great Karakoram trophies in one trip | on request |
 | Himalayan ibex + Sindh ibex | Two ibex species, north and south, in one season | on request |
@@ -73,7 +73,7 @@ Licensed packages cover Astore, Kashmir and Sulaiman markhor, Himalayan ibex, bl
 
 ### How much does a hunting package in Pakistan cost?
 
-Our 2027–28 packages start at US$26,800 for Himalayan ibex, US$42,000 for Sindh ibex, US$54,000 for the Sindh ibex and Blandford urial combination and US$57,400 for blue sheep. Markhor packages are quoted after the government permit auction.
+Our 2027–28 packages start at US$26,800 for Himalayan ibex, US$42,000 for Sindh ibex, US$61,000 for the Sindh ibex and Blandford urial combination and US$57,400 for blue sheep. Markhor packages are quoted after the government permit auction.
 
 ### Are the trophy permits included in the package price?
 

@@ -1,7 +1,7 @@
 ---
 slug: sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide
 title: "Sindh Ibex & Blandford Urial Hunting in Pakistan: The Ultimate Guide | HVS"
-description: "Everything about Sindh ibex and Blandford (Blanford) urial hunting in Pakistan: Dureji and the Kirthar hills, permits, season, the 9-day combination hunt from US$54,000, single-species prices and booking."
+description: "Everything about Sindh ibex and Blandford (Blanford) urial hunting in Pakistan: Dureji and the Kirthar hills, permits, season, the 9-day combination hunt from US$61,000, single-species prices and booking."
 h1: "Sindh ibex and Blandford urial hunting in Pakistan: the ultimate guide"
 lede: "Two classic trophies in one short, comfortable hunt from Karachi. This guide covers both species, where they are hunted, permits, the best season, prices and what to expect."
 date: 2026-12-17
@@ -10,7 +10,7 @@ image: sindh-ibex-hunter
 image_alt: A hunter with a Sindh ibex trophy in the hills of southern Pakistan
 related_hunts: blanford-urial-sindh-ibex, sulaiman-markhor, punjab-urial
 ---
-> **In short:** Sindh ibex and Blanford urial are hunted legally in the dry hills of southern Pakistan with a government permit for each animal. Our 9-day combination hunt in Dureji, Karachi to Karachi, costs from **US$54,000** with both permits; single species from US$42,000 (Sindh ibex) or US$49,000 (Blanford urial). The best months are December and January.
+> **In short:** Sindh ibex and Blanford urial are hunted legally in the dry hills of southern Pakistan with a government permit for each animal. Our 9-day combination hunt in Dureji, Karachi to Karachi, costs from **US$61,000** with both permits; single species from US$42,000 (Sindh ibex) or US$49,000 (Blanford urial). The best months are December and January.
 
 ## Contents
 
@@ -58,7 +58,7 @@ We arrange both permits, the provincial shooting licence and your firearm papers
 
 | Hunt | Days | Price per hunter (2027–28) |
 |---|---|---|
-| Sindh ibex + Blanford urial combination | 9 days | from US$54,000 |
+| Sindh ibex + Blanford urial combination | 9 days | from US$61,000 |
 | Sindh ibex only | 5 days | from US$42,000 |
 | Blanford urial only | 7 days | from US$49,000 |
 
@@ -101,7 +101,7 @@ Many hunters add Sindh ibex and Blanford urial to a mountain hunt in the north, 
 
 ### How much does a Sindh ibex hunt cost in Pakistan?
 
-Our Sindh ibex hunt costs from US$42,000 for 5 days, or from US$54,000 combined with Blanford urial over 9 days, with permits included.
+Our Sindh ibex hunt costs from US$42,000 for 5 days, or from US$61,000 combined with Blanford urial over 9 days, with permits included.
 
 ### Where can I hunt Sindh ibex in Pakistan?
 

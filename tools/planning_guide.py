@@ -202,7 +202,7 @@ def build():
           table([["Hunt", "Price per hunter"],
                  ["Himalayan ibex", "from US$26,800"],
                  ["Blue sheep", "from US$57,400"],
-                 ["Sindh ibex + Blanford urial (combination)", "from US$54,000"],
+                 ["Sindh ibex + Blanford urial (combination)", "from US$61,000"],
                  ["Sindh ibex only / Blanford urial only", "from US$42,000 / US$49,000"],
                  ["Astore, Kashmir and Sulaiman markhor", "On request, after the government permit auction"],
                  ["Punjab urial", "On request"],

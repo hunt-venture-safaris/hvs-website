@@ -68,7 +68,7 @@ Yes. Foreign hunters take part in Pakistan's government trophy hunting programme
 
 ### How much does hunting in Pakistan cost?
 
-With Hunt Venture Safaris, trophy hunts start from US$26,800 for a Himalayan ibex, US$54,000 for the Sindh ibex and Blanford urial combination and US$57,400 for blue sheep, with the permit included. Astore markhor is quoted after the permit auction; 2026–27 permits sold for US$294,000 to US$356,000.
+With Hunt Venture Safaris, trophy hunts start from US$26,800 for a Himalayan ibex, US$61,000 for the Sindh ibex and Blanford urial combination and US$57,400 for blue sheep, with the permit included. Astore markhor is quoted after the permit auction; 2026–27 permits sold for US$294,000 to US$356,000.
 
 ### How do I choose a hunting outfitter in Pakistan?
 

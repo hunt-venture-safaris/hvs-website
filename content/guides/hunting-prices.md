@@ -8,7 +8,7 @@ updated: 2026-12-16
 related_hunts: himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex
 ---
 
-> **In short:** Trophy hunts in Pakistan with Hunt Venture Safaris start **from US$26,800** for a Himalayan ibex. Blue sheep is from US$57,400, the Sindh ibex and Blanford urial combination from US$54,000, and the Astore markhor is quoted after the government permit auction, where 2026–27 permits sold for US$294,000 to US$356,000. Every price includes the trophy permit and provincial licence.
+> **In short:** Trophy hunts in Pakistan with Hunt Venture Safaris start **from US$26,800** for a Himalayan ibex. Blue sheep is from US$57,400, the Sindh ibex and Blanford urial combination from US$61,000, and the Astore markhor is quoted after the government permit auction, where 2026–27 permits sold for US$294,000 to US$356,000. Every price includes the trophy permit and provincial licence.
 
 ## Price list, 2027–28
 
@@ -16,7 +16,7 @@ related_hunts: himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex
 |---|---|---|---|
 | [Himalayan ibex](/hunts/himalayan-ibex/) | Upper Hunza, Gilgit-Baltistan | 10–12 days | from US$26,800 |
 | [Blue sheep](/hunts/blue-sheep/) | Shimshal Valley, Hunza | 15–16 days | from US$57,400 |
-| [Blanford urial + Sindh ibex](/hunts/blanford-urial-sindh-ibex/) | Dureji, Sindh–Balochistan | 9 days | from US$54,000 |
+| [Blanford urial + Sindh ibex](/hunts/blanford-urial-sindh-ibex/) | Dureji, Sindh–Balochistan | 9 days | from US$61,000 |
 | Sindh ibex only | Dureji | 5 days | from US$42,000 |
 | Blanford urial only | Dureji | 7 days | from US$49,000 |
 | [Astore markhor](/hunts/astore-markhor/) | Nagar, Skardu, Astore, Gilgit, Bunji, Kargah | 20 days | on request, after the permit auction |
@@ -59,7 +59,7 @@ Around 80% of the permit fee goes to the local community of the valley where the
 
 ### How much does trophy hunting cost in Pakistan?
 
-With Hunt Venture Safaris, trophy hunts start from US$26,800 for a Himalayan ibex, US$54,000 for the Sindh ibex and Blanford urial combination and US$57,400 for blue sheep, each for one hunter with the permit included. Astore markhor permits alone sold for US$294,000 to US$356,000 in 2026–27.
+With Hunt Venture Safaris, trophy hunts start from US$26,800 for a Himalayan ibex, US$61,000 for the Sindh ibex and Blanford urial combination and US$57,400 for blue sheep, each for one hunter with the permit included. Astore markhor permits alone sold for US$294,000 to US$356,000 in 2026–27.
 
 ### What is the cheapest hunt in Pakistan?
 
