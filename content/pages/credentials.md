@@ -20,10 +20,12 @@ Hunt Venture Safaris (Pvt) Limited has organised licensed hunts in Pakistan sinc
 
 ## Where you can verify us
 
-- **Directorate of Tourism Services, Gilgit-Baltistan:** listed in the [official tour operator directory](https://dtsgb.gog.pk/directory/tour-operators).
+- **Directorate of Tourism Services, Gilgit-Baltistan:** listed in the [official tour operator directory](https://dtsgb.gog.pk/directory/tour-operators/1899).
 - **Gilgit-Baltistan Tourism Department:** listed among the [registered tour operators](https://e-tourism.visitgilgitbaltistan.gov.pk/plan-trip).
+- **Department of Tourist Services (Pakistan):** listed among [travel agencies in Gilgit-Baltistan](http://dts.gov.pk/Detail/MjBjYjJlZDMtNTYyNS00MzU5LTllZDQtZmFlZGFlZWJlMTYz) with licence ID-2087.
 - **Google:** verified Business Profile at our Gilgit office. [Read our Google reviews](https://g.page/r/CSLRamArxy9lEAE).
 - **BookYourHunt:** our [outfitter listing](https://www.bookyourhunt.com/en/outfitters/hunt-venture-safaris), with verified hunter reviews.
+- **Social:** [Instagram](https://www.instagram.com/hvs.pak/), [Facebook](https://www.facebook.com/hvs.pak/) and [LinkedIn](https://www.linkedin.com/company/hvs-pk).
 
 ## How permits work with us
 

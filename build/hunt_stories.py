@@ -8,7 +8,7 @@ VALUE = ("Some agency listings for Pakistan advertise lower headline prices. Bef
 STORIES = {
     "astore-markhor": [
         ("About the Astore markhor",
-         "The Astore markhor (*Capra falconeri falconeri*) is the flare-horned markhor of Gilgit-Baltistan and one of the most "
+         "The Astore markhor (*Capra falconeri falconeri*), often spelled **Astor markhor**, is the flare-horned markhor of Gilgit-Baltistan and one of the most "
          "prized mountain trophies in the world. Mature males carry long, open corkscrew horns, a heavy beard and a flowing mane "
          "on the chest and neck that is at its fullest in winter. They live on steep cliffs and broken slopes above the Indus, "
          "Gilgit and Astore rivers, usually lower than ibex and often close to the forest edge.\n\n"
@@ -74,7 +74,7 @@ STORIES = {
     ],
     "blanford-urial-sindh-ibex": [
         ("About the two species",
-         "The **Blanford urial** is a wild sheep of the dry hills of southern Pakistan, with heavy horns that curl back around the "
+         "The **Blanford urial**, often spelled **Blandford urial**, is a wild sheep of the dry hills of southern Pakistan, with heavy horns that curl back around the "
          "face and a white ruff in winter. The **Sindh ibex** is a wild goat of the same hills, with tall, scimitar-shaped horns. "
          "Both are hunted in community areas of the Dureji hills on the border of Sindh and Balochistan."),
         ("The hunting area: Dureji",
@@ -127,7 +127,7 @@ STORIES = {
     ],
     "sulaiman-markhor": [
         ("About the Sulaiman markhor",
-         "The Sulaiman markhor (*Capra falconeri jerdoni*) is the straight-horned markhor of Balochistan. Instead of the open "
+         "The Sulaiman markhor (*Capra falconeri jerdoni*), also written Suleiman or Sulemani markhor, is the straight-horned markhor of Balochistan. Instead of the open "
          "flare of the northern markhor, its horns form a tight, straight corkscrew. It was close to extinction, and recovered "
          "thanks to community conservation in the Torghar hills, now home to around 3,500 Sulaiman markhor "
          "([Dawn](https://www.dawn.com/news/amp/1845012))."),

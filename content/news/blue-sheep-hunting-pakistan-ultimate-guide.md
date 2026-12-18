@@ -28,7 +28,7 @@ related_hunts: blue-sheep, himalayan-ibex, astore-markhor
 
 ## About the blue sheep
 
-The blue sheep, or bharal (*Pseudois nayaur*), is a wild caprid of the high Himalaya and Karakoram that is neither fully sheep nor goat. Mature rams are slate blue-grey with black markings on the chest and legs, and thick horns that curve out, back and down. They live on open, grassy slopes high above the tree line, often close to cliffs they use for escape.
+The blue sheep, also called bharal or Himalayan blue sheep (*Pseudois nayaur*), is a wild caprid of the high Himalaya and Karakoram that is neither fully sheep nor goat. Mature rams are slate blue-grey with black markings on the chest and legs, and thick horns that curve out, back and down. They live on open, grassy slopes high above the tree line, often close to cliffs they use for escape.
 
 In Pakistan, blue sheep are found only in the far north, close to the Chinese border, which makes them one of the rarest and most sought-after trophies in the country.
 

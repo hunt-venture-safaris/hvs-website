@@ -32,9 +32,9 @@ The markhor is Pakistan's national animal and the most sought-after wild goat in
 
 | Markhor | Horns | Where in Pakistan | Our hunt |
 |---|---|---|---|
-| **Astore markhor** (flare-horned) | Wide, open spirals that flare outwards | Gilgit-Baltistan: Nagar, Skardu, Astore, Gilgit, Bunji, Kargah | [Astore markhor hunt](/hunts/astore-markhor/) |
+| **Astore markhor** (also spelled Astor; flare-horned) | Wide, open spirals that flare outwards | Gilgit-Baltistan: Nagar, Skardu, Astore, Gilgit, Bunji, Kargah | [Astore markhor hunt](/hunts/astore-markhor/) |
 | **Kashmir markhor** (flare-horned) | Tighter spirals, also flaring | Khyber Pakhtunkhwa: Toshi Shasha and Gehrait, Lower Chitral | [Kashmir markhor hunt](/hunts/kashmir-markhor/) |
-| **Sulaiman markhor** (straight-horned) | Straight, tight corkscrew | Balochistan: Torghar and the Sulaiman Range | [Sulaiman markhor hunt](/hunts/sulaiman-markhor/) |
+| **Sulaiman markhor** (also Suleiman or Sulemani; straight-horned) | Straight, tight corkscrew | Balochistan: Torghar and the Sulaiman Range | [Sulaiman markhor hunt](/hunts/sulaiman-markhor/) |
 
 All three can be hunted only as old, mature males. Many serious mountain hunters aim to take all three, and Pakistan is the one country where that is possible.
 
@@ -87,7 +87,7 @@ Plan for snow, cancelled mountain flights and cold nights (down to around −20�
 
 ## Where to hunt each markhor
 
-### Astore markhor: Gilgit-Baltistan
+### Astore (Astor) markhor: Gilgit-Baltistan
 
 The classic markhor hunt, in community conservancies around Gilgit, Astore, Bunji, Nagar, Skardu and Kargah, at 2,500–4,700 m. Our home base is Gilgit. Allow about **20 days** including travel and spare days. Read about [hunting in Gilgit-Baltistan](/hunting-in-gilgit-baltistan/).
 

@@ -322,7 +322,7 @@ HUNTS = [
     },
     {
         "slug": "blanford-urial-sindh-ibex", "es_slug": "urial-de-blanford-e-ibice-de-sind",
-        "name": "Blanford Urial & Sindh Ibex", "short": "Urial & Sindh ibex",
+        "name": "Blandford Urial & Sindh Ibex", "short": "Urial & Sindh ibex",
         "sci": None,
         "region": "Sindh – Balochistan", "group": "south",
         "area": "Dureji, Sindh – Balochistan",

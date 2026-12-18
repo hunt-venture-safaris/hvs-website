@@ -122,8 +122,8 @@ UI = {
 }
 
 HOME = {
-    "title": "Hunting in Pakistan: Licensed Trophy Hunting Experts Since 1996 | HVS",
-    "description": "Hunt Venture Safaris are trophy hunting experts in Pakistan since 1996: government-licensed (ID-2087) in Gilgit. Markhor, ibex, blue sheep and urial hunts from US$26,800.",
+    "title": "Hunting in Pakistan: Licensed Outfitter & Trophy Hunting Packages Since 1996 | HVS",
+    "description": "Licensed hunting outfitter in Pakistan since 1996 (ID-2087), based in Gilgit. All-inclusive markhor, ibex, blue sheep and urial hunting packages and tours from US$26,800, permit included.",
     "eyebrow": "Gilgit-Baltistan · Pakistan · Season 2027–28",
     "h1": "Licensed trophy hunting in Pakistan since 1996",
     "lede": "Hunt Venture Safaris are hunting experts in Pakistan: a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
@@ -154,6 +154,7 @@ HOME = {
         ["Travel to Gilgit and Karachi", "/hunting-in-pakistan/travel-and-logistics/"],
         ["Season dates 2027–28", "/hunting-in-pakistan/hunting-seasons/"],
         ["Hunting prices 2027–28", "/hunting-in-pakistan/hunting-prices/"],
+        ["Hunting packages and combinations", "/hunting-packages/"],
         ["Is hunting legal in Pakistan?", "/hunting-in-pakistan/is-hunting-legal-in-pakistan/"],
     ],
     "beyond_eyebrow": "Beyond hunting",
@@ -165,7 +166,7 @@ HOME = {
 }
 
 HUNTS_INDEX = {
-    "title": "Hunts in Pakistan: Markhor, Ibex, Blue Sheep, Urial | HVS",
+    "title": "Hunting Trips in Pakistan: Markhor, Ibex, Blue Sheep & Urial Hunts | HVS",
     "description": "Seven guided hunts in Gilgit-Baltistan, Chitral, Balochistan, Sindh and Punjab, including Astore, Kashmir and Sulaiman markhor: season dates, altitude, duration and itineraries for 2027–28. Hunts from US$26,800, permit included.",
     "h1": "Hunts in Pakistan",
     "lede": "Seven hunts for season 2027–28, each with the trophy permit, licence fee, guides, camp, meals and transport included. Prices start from US$26,800 per hunter. Trophy permit fees are set by government auction each season, so we confirm your exact rate when you enquire.",

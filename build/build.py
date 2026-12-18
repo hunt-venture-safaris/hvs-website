@@ -78,12 +78,12 @@ def alt_of(L, alts):
 
 
 HUNT_SEO_EN = {
-    "astore-markhor": ("Astore Markhor Hunting in Pakistan: Price, Permit & Season | HVS", "Astore markhor hunting in Gilgit-Baltistan with licensed hunting experts since 1996: 20 days, 15 hunting days. 2026–27 permits sold for $294,000–$356,000. Itinerary and inclusions.", "Astore markhor hunt"),
+    "astore-markhor": ("Astor Markhor Hunting in Pakistan (Astore): Price, Permit & Season | HVS", "Astor (Astore) markhor hunting in Gilgit-Baltistan with licensed hunting experts since 1996: 20 days, 15 hunting days. 2026–27 permits sold for $294,000–$356,000. Itinerary and inclusions.", "Astore (Astor) markhor hunt"),
     "himalayan-ibex": ("Himalayan Ibex Hunting in Pakistan from US$26,800 | HVS", "Himalayan ibex hunt in Upper Hunza, Pakistan, from US$26,800 with the trophy permit included. 10–12 days, best mid Nov–mid Feb. Itinerary and inclusions.", "Himalayan ibex hunt"),
-    "blue-sheep": ("Blue Sheep Hunting in Pakistan from US$57,400 | Shimshal | HVS", "Blue sheep (bharal) hunt in Shimshal, Hunza, from US$57,400 with the permit included. 15–16 days at 3,200–4,500 m, best Nov, Mar and Apr.", "Blue sheep hunt in Shimshal Valley"),
-    "blanford-urial-sindh-ibex": ("Sindh Ibex & Blanford Urial Hunting in Pakistan from US$54,000 | HVS", "Sindh ibex and Blanford urial combination hunt in Dureji, Sindh–Balochistan, from US$54,000 with both permits. 9 days Karachi to Karachi, best Dec–Jan.", "Blanford urial and Sindh ibex combination hunt"),
-    "kashmir-markhor": ("Kashmir Markhor Hunting in Chitral, Pakistan: Price & Permit | HVS", "Kashmir markhor hunting in Toshi Shasha and Gehrait, Lower Chitral, with licensed hunting experts since 1996. 2026–27 permits sold for $260,000–$335,600. Private helicopter from Islamabad on request.", "Kashmir markhor hunt in Chitral"),
-    "sulaiman-markhor": ("Sulaiman Markhor Hunting in Balochistan, Pakistan | HVS", "Sulaiman (straight-horned) markhor hunting in the Torghar hills of Balochistan. Four licences a year; a 2023–24 permit sold for $245,000. Itinerary, inclusions, quote on request.", "Sulaiman markhor hunt in Balochistan"),
+    "blue-sheep": ("Blue Sheep (Bharal) Hunting in Pakistan from US$57,400 | Shimshal | HVS", "Blue sheep (bharal) hunt in Shimshal, Hunza, from US$57,400 with the permit included. 15–16 days at 3,200–4,500 m, best Nov, Mar and Apr.", "Blue sheep hunt in Shimshal Valley"),
+    "blanford-urial-sindh-ibex": ("Sindh Ibex & Blandford Urial Hunting in Pakistan from US$54,000 | HVS", "Sindh ibex and Blandford (Blanford) urial combination hunt in Dureji, Sindh–Balochistan, from US$54,000 with both permits. 9 days Karachi to Karachi, best Dec–Jan.", "Blandford urial and Sindh ibex combination hunt"),
+    "kashmir-markhor": ("Kashmir Markhor Hunting in Chitral, Pakistan: Price & Permit | HVS", "Kashmir (flare-horned) markhor hunting in Toshi Shasha and Gehrait, Lower Chitral, with licensed hunting experts since 1996. 2026–27 permits sold for $260,000–$335,600. Private helicopter from Islamabad on request.", "Kashmir markhor hunt in Chitral"),
+    "sulaiman-markhor": ("Sulaiman (Suleiman) Markhor Hunting in Balochistan, Pakistan | HVS", "Sulaiman (Suleiman, straight-horned) markhor hunting in the Torghar hills of Balochistan. Four licences a year; a 2023–24 permit sold for $245,000. Itinerary, inclusions, quote on request.", "Sulaiman markhor hunt in Balochistan"),
     "punjab-urial": ("Punjab Urial Hunting in Pakistan: Kala Bagh, Jhelum, Padri | HVS", "Punjab urial hunt of up to five hunting days in Kala Bagh, Jhelum and Padri. Best December to March. Itinerary and rates on request.", "Punjab urial hunt"),
 }
 for h in EN.HUNTS:
@@ -151,6 +151,7 @@ def page_hunts(L):
 {section(heading(None, P["south_h2"], P["south_text"], hid="south-h") + f'<div class="card-grid card-grid-2">{south}</div>', label="south-h")}
 {section(heading(None, P["compare_h2"], hid="cmp-h") + table, cls="band-deep", label="cmp-h")}
 {section(f'<div class="narrow">{heading(None, P["permits_h2"], hid="perm-h")}<p>{E(P["permits_text"])}</p><p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/permits-and-cites/">{E(P["permits_link"])} {icon("arrow")}</a></p></div>', label="perm-h")}
+{section('<div class="narrow"><h2 class="h2" id="more-h">Packages and species guides</h2><p>Combine two species in one trip, or read our in-depth guide to each animal before you book.</p><ul class="guide-list"><li><a class="guide-link" href="/hunting-packages/"><span>Hunting packages and combinations</span>' + icon("arrow") + '</a></li>' + "".join(f'<li><a class="guide-link" href="/news/{g}/"><span>{E(t)}</span>' + icon("arrow") + '</a></li>' for g, t in dict.fromkeys(HUNT_GUIDES.values())) + '</ul></div>', label="more-h") if L.LANG == "en" else ""}
 {cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])}'''
     alts = twin("hunts")
     ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
@@ -460,7 +461,7 @@ ABOUT_REGIONS = [
     ("Khyber Pakhtunkhwa", "The Hindu Kush valleys of Chitral",
      [("Kashmir Markhor", "kashmir-markhor", "Toshi Shasha and Gehrait, Lower Chitral")]),
     ("Sindh–Balochistan", "The desert ranges of Dureji",
-     [("Blanford Urial & Sindh Ibex", "blanford-urial-sindh-ibex", "Dureji"),
+     [("Blandford Urial & Sindh Ibex", "blanford-urial-sindh-ibex", "Dureji"),
       ("Sulaiman Markhor", "sulaiman-markhor", "Torghar, Balochistan")]),
     ("Punjab", "The hills of northern Punjab",
      [("Punjab Urial", "punjab-urial", "Kala Bagh, Jhelum, Padri")]),
@@ -627,6 +628,11 @@ def pages_content():
     meta, body = parse_front(open(os.path.join(cdir, "pages", "credentials.md")).read())
     rich_page("/credentials/", meta, body, [home, ("Licences and credentials", None)], ld_type="WebPage",
               extra_ld=[C.org_ld()])
+    # hunting packages
+    meta, body = parse_front(open(os.path.join(cdir, "pages", "hunting-packages.md")).read())
+    pk_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Hunting packages in Pakistan",
+             "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"/hunts/{h['slug']}/", "name": h["name"]} for i, h in enumerate(EN.HUNTS)]}
+    rich_page("/hunting-packages/", meta, body, [home, ("Hunts", "/hunts/"), ("Hunting packages", None)], ld_type="WebPage", extra_ld=[pk_ld])
     # regions
     hub = ("Hunting in Pakistan", "/hunting-in-pakistan/")
     regions = []
@@ -692,7 +698,7 @@ HUNT_GUIDES = {
     "sulaiman-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
     "himalayan-ibex": ("himalayan-ibex-hunting-pakistan-ultimate-guide", "Himalayan ibex hunting in Pakistan: the ultimate guide"),
     "blue-sheep": ("blue-sheep-hunting-pakistan-ultimate-guide", "Blue sheep hunting in Pakistan: the ultimate guide"),
-    "blanford-urial-sindh-ibex": ("sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide", "Sindh ibex and Blanford urial hunting in Pakistan: the ultimate guide"),
+    "blanford-urial-sindh-ibex": ("sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide", "Sindh ibex and Blandford urial hunting in Pakistan: the ultimate guide"),
     "punjab-urial": ("punjab-urial-hunting-pakistan-ultimate-guide", "Punjab urial hunting in Pakistan: the ultimate guide"),
 }
 
@@ -755,7 +761,7 @@ AGENTS_MD = """
 | [Astore Markhor](/hunts/astore-markhor/) | Nagar, Skardu, Astore, Gilgit, Bunji, Kargah | Mid Nov – mid Feb | 20 days (15 hunting) |
 | [Himalayan Ibex](/hunts/himalayan-ibex/) | Upper Hunza | Mid Nov – mid Feb | 10 – 12 days |
 | [Blue Sheep](/hunts/blue-sheep/) | Shimshal Valley | Nov, Mar, Apr | 15 – 16 days |
-| [Blanford Urial & Sindh Ibex](/hunts/blanford-urial-sindh-ibex/) | Dureji | Dec – Jan | 9 days (5 hunting) |
+| [Blandford Urial & Sindh Ibex](/hunts/blanford-urial-sindh-ibex/) | Dureji | Dec – Jan | 9 days (5 hunting) |
 | [Punjab Urial](/hunts/punjab-urial/) | Kala Bagh, Jhelum, Padri | Dec – Mar | Up to 5 hunting days |
 
 ## Ask for the agent pack

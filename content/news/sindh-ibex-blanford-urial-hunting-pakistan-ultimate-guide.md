@@ -1,8 +1,8 @@
 ---
 slug: sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide
-title: "Sindh Ibex & Blanford Urial Hunting in Pakistan: The Ultimate Guide | HVS"
-description: "Everything about Sindh ibex and Blanford urial hunting in Pakistan: Dureji and the Kirthar hills, permits, season, the 9-day combination hunt from US$54,000, single-species prices and booking."
-h1: "Sindh ibex and Blanford urial hunting in Pakistan: the ultimate guide"
+title: "Sindh Ibex & Blandford Urial Hunting in Pakistan: The Ultimate Guide | HVS"
+description: "Everything about Sindh ibex and Blandford (Blanford) urial hunting in Pakistan: Dureji and the Kirthar hills, permits, season, the 9-day combination hunt from US$54,000, single-species prices and booking."
+h1: "Sindh ibex and Blandford urial hunting in Pakistan: the ultimate guide"
 lede: "Two classic trophies in one short, comfortable hunt from Karachi. This guide covers both species, where they are hunted, permits, the best season, prices and what to expect."
 date: 2026-12-17
 pin: "4"
@@ -34,7 +34,7 @@ related_hunts: blanford-urial-sindh-ibex, sulaiman-markhor, punjab-urial
 | Winter coat | Grey-brown, males with a dark beard | Reddish-brown with a white ruff on the throat |
 | Habitat | Steep, rocky cliffs | Lower ridges and broken hills |
 
-The **Sindh ibex** (*Capra aegagrus blythi*) is a wild goat of the Kirthar range. The **Blanford urial** is a wild sheep of the same dry hills of Sindh and Balochistan. Both live in the same areas, which is why they are hunted together.
+The **Sindh ibex** (*Capra aegagrus blythi*) is a wild goat of the Kirthar range. The **Blanford urial**, usually spelled **Blandford urial** by hunters, is a wild sheep of the same dry hills of Sindh and Balochistan. Both live in the same areas, which is why they are hunted together.
 
 ## Is it legal to hunt Sindh ibex and urial?
 

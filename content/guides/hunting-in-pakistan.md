@@ -12,7 +12,7 @@ related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-
 
 Hunts take place in four regions: [Gilgit-Baltistan](/hunting-in-gilgit-baltistan/) for [Astore Markhor](/hunts/astore-markhor/), [Himalayan Ibex](/hunts/himalayan-ibex/) and [Blue Sheep](/hunts/blue-sheep/); [Chitral in Khyber Pakhtunkhwa](/hunting-in-chitral/) for [Kashmir Markhor](/hunts/kashmir-markhor/); [Balochistan and Sindh](/hunting-in-balochistan-and-sindh/) for [Sulaiman Markhor](/hunts/sulaiman-markhor/) and the [Blanford Urial and Sindh Ibex combination](/hunts/blanford-urial-sindh-ibex/); and Punjab for [Punjab Urial](/hunts/punjab-urial/).
 
-Species guides: [markhor](/news/licensed-markhor-hunting-pakistan-ultimate-guide/), [Himalayan ibex](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/), [blue sheep](/news/blue-sheep-hunting-pakistan-ultimate-guide/), [Sindh ibex and Blanford urial](/news/sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide/) and [Punjab urial](/news/punjab-urial-hunting-pakistan-ultimate-guide/).
+Compare all our [hunting packages and combinations](/hunting-packages/). Species guides: [markhor](/news/licensed-markhor-hunting-pakistan-ultimate-guide/), [Himalayan ibex](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/), [blue sheep](/news/blue-sheep-hunting-pakistan-ultimate-guide/), [Sindh ibex and Blanford urial](/news/sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide/) and [Punjab urial](/news/punjab-urial-hunting-pakistan-ultimate-guide/).
 
 Want it all in one place? Download our free [Pakistan Hunt Planning Guide 2027–28](/pakistan-hunt-planning-guide/) (PDF). Before you book any outfitter, [check their licence](/credentials/): ours is ID-2087.
 

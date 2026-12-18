@@ -78,7 +78,7 @@ def footer(L, hunts):
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
-               (U.get("footer_credentials", "Licences & credentials"), "/credentials/"), (U.get("footer_news", "Blog"), "/news/"),
+               (U.get("footer_packages", "Hunting packages"), "/hunting-packages/"), (U.get("footer_credentials", "Licences & credentials"), "/credentials/"), (U.get("footer_news", "Blog"), "/news/"),
                (U.get("footer_guide", "Free planning guide (PDF)"), "/pakistan-hunt-planning-guide/"),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)
@@ -127,6 +127,8 @@ def person_ld(m, full=False):
     if full:
         p["description"] = " ".join(m["bio"])
         p["url"] = SITE + "/about/"
+    if m["name"] == "Naeem Ud Din":
+        p["sameAs"] = ["https://pk.linkedin.com/in/naeem-ud-din-281ab35b"]
     return p
 
 
@@ -141,7 +143,7 @@ def org_ld():
         "description": "Trophy hunting experts in Pakistan: government-licensed hunting outfitter in Gilgit since " + COMPANY["founded"]
                        + ": Astore markhor, Himalayan ibex, blue sheep and urial hunts with permits, guides, camp and transport included.",
         "priceRange": f"From US${min(prices):,}",
-        "sameAs": COMPANY["social"],
+        "sameAs": COMPANY["social"] + ["https://www.facebook.com/hvs.pak/", "https://www.linkedin.com/company/hvs-pk", "https://www.bookyourhunt.com/en/outfitters/hunt-venture-safaris", "https://dtsgb.gog.pk/directory/tour-operators/1899"],
         "employee": [person_ld(m) for m in TEAM],
         "foundingDate": COMPANY["founded"], "email": COMPANY["email"], "telephone": COMPANY["phones"][0],
         "identifier": {"@type": "PropertyValue", "name": "Government licence number", "value": COMPANY["licence_no"]},
