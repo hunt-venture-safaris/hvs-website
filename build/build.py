@@ -394,7 +394,7 @@ def cine_more(L):
     if L.LANG == "es":
         h, txt = "Antes de decidir", "Compare precios y combinaciones, lea la guía de cada especie y compruebe nuestra licencia."
         items = [("Paquetes y combinaciones de caza 2027–28", L.PATHS["packages"]), ("Guías de caza por especie", L.PATHS["guides"]),
-                 ("Compruebe nuestra licencia (ID-2087)", L.PATHS["credentials"])]
+                 ("Compruebe nuestra licencia (ID-2087)", L.PATHS["credentials"]), ("Guía gratuita en PDF para planificar su cacería", L.PATHS["planguide"])]
     else:
         h, txt = "Before you decide", "Compare prices and combinations, read the guide to each species and check our licence."
         items = [("Hunting packages and combinations 2027–28", L.PATHS["packages"]), ("Species guides", L.PATHS["guides"]),
@@ -722,6 +722,7 @@ def pages_content():
 - **Booking terms and a month-by-month planning timeline**
 """
     rich_page("/pakistan-hunt-planning-guide/", meta, body, [home, hub, ("Planning guide (PDF)", None)], ld_type="WebPage",
+              alternates={"en": "/pakistan-hunt-planning-guide/", "es": "/es/guia-de-planificacion/"} if ES else None,
               extra_html=section(box, cls="band-tight", label="guide-h"))
     return regions
 
@@ -765,6 +766,32 @@ def pages_content_es():
         f'<li><a class="guide-link" href="{ES.PATHS["guides"]}{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("description", ""))}</small></span>{icon("arrow")}</a></li>'
         for m, _ in guides)
     items += f'<li><a class="guide-link" href="/es/paquetes-de-caza/"><span><b>Paquetes y combinaciones de caza en Pakistán</b><br><small>Precios 2027–28 por especie y combinaciones en un solo viaje.</small></span>{icon("arrow")}</a></li>'
+    # planning guide PDF (Spanish edition) behind the same email sign-up
+    pdf = "/assets/downloads/hvs-guia-caza-pakistan-2027-28.pdf"
+    S = {"eyebrow": "Guía gratuita en PDF", "h": "Descargue la guía para planificar su cacería",
+         "text": "Déjenos su correo y descargue la guía al momento. También le enviaremos los próximos resultados de las subastas de markhor.",
+         "email": "Correo electrónico", "name": "Nombre", "country": "País", "button": "Descargar la guía",
+         "note": "Sin boletines. Como mucho un correo por subasta; puede darse de baja respondiendo.", "privacy": "Privacidad",
+         "error": "Introduzca un correo electrónico válido.", "done_h": "Gracias", "done": "Su guía está lista para descargar."}
+    dl = f'<p><a class="hvs-btn hvs-btn-primary" href="{pdf}" download>{icon("arrow")} Descargar el PDF (9 páginas)</a></p>'
+    box = C.auction_signup(ES, S=S, box_id="guide-signup", hid="guide-h", done_extra=dl)
+    meta = {"title": "Guía gratuita para cazar en Pakistán 2027–28 (PDF) | HVS",
+            "description": "PDF gratuito de 9 páginas: cacerías, temporadas, precios 2027–28, subastas de markhor, permisos, CITES, rifle, viaje, lista de equipo y calendario de reserva para cazar en Pakistán.",
+            "h1": "Guía para planificar su cacería en Pakistán 2027–28", "image": "hero-karakoram", "image_alt": "Cumbres nevadas del Karakórum al anochecer",
+            "lede": "Todo lo necesario para planificar una cacería en Pakistán en un PDF gratuito de 9 páginas, escrito por nuestros cazadores profesionales en Gilgit."}
+    body = """## Qué contiene
+
+- **Las cacerías:** siete especies en cuatro regiones, con zonas, mejores meses y duración
+- **Temporadas:** periodos legales y recomendados para 2027–28, el tiempo y con cuánta antelación reservar
+- **Precios:** nuestras tarifas 2027–28 y qué incluyen exactamente
+- **Subastas de markhor:** resultados de Gilgit-Baltistán y Chitral, y nuestra previsión para 2027–28
+- **Permisos, CITES y exportación del trofeo**, y **viajar con su rifle**
+- **Viaje, forma física y lista de equipo**
+- **Condiciones de reserva y calendario de planificación mes a mes**
+"""
+    rich_page(ES.PATHS["planguide"], meta, body, [home, ("Guía de planificación (PDF)", None)], ld_type="WebPage", L=ES,
+              alternates={"en": EN.PATHS["planguide"], "es": ES.PATHS["planguide"]}, extra_html=section(box, cls="band-tight", label="guide-h"))
+
     crumbs = [home, ("Guías de caza", None)]
     alts = {"en": "/news/", "es": ES.PATHS["guides"]}
     html = f'''<div class="wrap page-head">{breadcrumb(ES, crumbs)}{heading(None, "Guías de caza en Pakistán", "Guías completas por especie, escritas por nuestros cazadores profesionales en Gilgit: zonas, permisos, temporadas, precios y cómo reservar.", level=1)}</div>

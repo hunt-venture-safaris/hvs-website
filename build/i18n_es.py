@@ -17,6 +17,7 @@ PATHS = {
     "packages": "/es/paquetes-de-caza/",
     "credentials": "/es/licencias/",
     "guides": "/es/guias/",
+    "planguide": "/es/guia-de-planificacion/",
 }
 
 UI = {
@@ -60,7 +61,7 @@ UI = {
     "footer_planning": "Cazar en Pakistán",
     "footer_tours": "Viajes y expediciones",
     "footer_agents": "Para agencias",
-    "footer_packages": "Paquetes de caza", "footer_credentials": "Licencias y credenciales", "footer_news": "Guías de caza", "footer_guide": "Guía gratuita en PDF (EN)",
+    "footer_packages": "Paquetes de caza", "footer_credentials": "Licencias y credenciales", "footer_news": "Guías de caza", "footer_guide": "Guía gratuita en PDF",
     "footer_privacy": "Privacidad",
     "footer_tagline": "Organizador de caza de trofeos con licencia gubernamental en Gilgit-Baltistán desde 1996. Caza, viajes y trekking, safaris en todoterreno y montañismo en el Karakórum, el Himalaya y el Hindu Kush.",
     "rights": "© {year} Hunt Venture Safaris (Pvt) Limited · Licencia gubernamental ID-2087",

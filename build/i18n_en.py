@@ -17,6 +17,7 @@ PATHS = {
     "packages": "/hunting-packages/",
     "credentials": "/credentials/",
     "guides": "/news/",
+    "planguide": "/pakistan-hunt-planning-guide/",
 }
 
 UI = {
