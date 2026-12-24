@@ -14,6 +14,9 @@ PATHS = {
     "contact": "/contact/",
     "cinegetica": "/cinegetica/",
     "gallery": "/gallery/",
+    "packages": "/hunting-packages/",
+    "credentials": "/credentials/",
+    "guides": "/news/",
 }
 
 UI = {

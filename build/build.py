@@ -151,7 +151,7 @@ def page_hunts(L):
 {section(heading(None, P["south_h2"], P["south_text"], hid="south-h") + f'<div class="card-grid card-grid-2">{south}</div>', label="south-h")}
 {section(heading(None, P["compare_h2"], hid="cmp-h") + table, cls="band-deep", label="cmp-h")}
 {section(f'<div class="narrow">{heading(None, P["permits_h2"], hid="perm-h")}<p>{E(P["permits_text"])}</p><p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/permits-and-cites/">{E(P["permits_link"])} {icon("arrow")}</a></p></div>', label="perm-h")}
-{section('<div class="narrow"><h2 class="h2" id="more-h">Packages and species guides</h2><p>Combine two species in one trip, or read our in-depth guide to each animal before you book.</p><ul class="guide-list"><li><a class="guide-link" href="/hunting-packages/"><span>Hunting packages and combinations</span>' + icon("arrow") + '</a></li>' + "".join(f'<li><a class="guide-link" href="/news/{g}/"><span>{E(t)}</span>' + icon("arrow") + '</a></li>' for g, t in dict.fromkeys(HUNT_GUIDES.values())) + '</ul></div>', label="more-h") if L.LANG == "en" else ""}
+{section('<div class="narrow"><h2 class="h2" id="more-h">Packages and species guides</h2><p>Combine two species in one trip, or read our in-depth guide to each animal before you book.</p><ul class="guide-list"><li><a class="guide-link" href="/hunting-packages/"><span>Hunting packages and combinations</span>' + icon("arrow") + '</a></li>' + "".join(f'<li><a class="guide-link" href="/news/{g}/"><span>{E(t)}</span>' + icon("arrow") + '</a></li>' for g, t in dict.fromkeys(HUNT_GUIDES.values())) + '</ul></div>', label="more-h") if L.LANG == "en" else section('<div class="narrow"><h2 class="h2" id="more-h">Paquetes y guías por especie</h2><p>Combine dos especies en un mismo viaje, o lea nuestra guía completa de cada animal antes de reservar.</p><ul class="guide-list"><li><a class="guide-link" href="/es/paquetes-de-caza/"><span>Paquetes y combinaciones de caza</span>' + icon("arrow") + '</a></li>' + "".join(f'<li><a class="guide-link" href="/es/guias/{g}/"><span>{E(t)}</span>' + icon("arrow") + '</a></li>' for g, t in dict.fromkeys(HUNT_GUIDES_ES.values())) + '</ul></div>', label="more-h")}
 {cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])}'''
     alts = twin("hunts")
     ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
@@ -177,9 +177,10 @@ def page_hunt(L, h):
         secs.append(section(f'<div class="narrow">{heading(None, U["h_terrain"], hid="terr-h")}<p class="big">{E(h["alt_text"])}</p><p>{E(h["terrain"])}</p></div>', label="terr-h"))
     if h.get("story"):
         story = "".join(f'<h2 class="h2">{E(t)}</h2>{md(x)}' for t, x in h["story"])
-        g = HUNT_GUIDES.get(h["slug"])
-        if g and L.LANG == "en":
-            story += f'<p class="guide-callout"><strong>Read the full guide:</strong> <a href="/news/{g[0]}/">{E(g[1])}</a></p>'
+        g = (HUNT_GUIDES if L.LANG == "en" else HUNT_GUIDES_ES).get(h["slug"])
+        if g:
+            lbl = "Read the full guide:" if L.LANG == "en" else "Lea la guía completa:"
+            story += f'<p class="guide-callout"><strong>{lbl}</strong> <a href="{L.PATHS["guides"]}{g[0]}/">{E(g[1])}</a></p>'
         secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
     if h.get("extras_l"):
         secs.append(section(heading(None, U["h_included"], hid="inc-h") + C.inclusions(L, h, L.INCLUDED, L.NOT_INCLUDED, h["extras_l"]), cls="band-deep", label="inc-h"))
@@ -388,12 +389,27 @@ def page_gallery(L):
                                    og_image=f'/assets/img/{GALLERY[8][0]}-{C.IMAGES[GALLERY[8][0]]["sizes"][-1]}.jpg'), L.LANG, alts)
 
 
+def cine_more(L):
+    """Links for fair visitors: packages, species guides and how to verify our licence."""
+    if L.LANG == "es":
+        h, txt = "Antes de decidir", "Compare precios y combinaciones, lea la guía de cada especie y compruebe nuestra licencia."
+        items = [("Paquetes y combinaciones de caza 2027–28", L.PATHS["packages"]), ("Guías de caza por especie", L.PATHS["guides"]),
+                 ("Compruebe nuestra licencia (ID-2087)", L.PATHS["credentials"])]
+    else:
+        h, txt = "Before you decide", "Compare prices and combinations, read the guide to each species and check our licence."
+        items = [("Hunting packages and combinations 2027–28", L.PATHS["packages"]), ("Species guides", L.PATHS["guides"]),
+                 ("Check our licence (ID-2087)", L.PATHS["credentials"]), ("Free planning guide (PDF)", "/pakistan-hunt-planning-guide/")]
+    lis = "".join(f'<li><a class="guide-link" href="{u}"><span>{E(t)}</span>{icon("arrow")}</a></li>' for t, u in items)
+    return f'<div class="narrow"><h2 class="h2" id="more-h">{E(h)}</h2><p>{E(txt)}</p><ul class="guide-list">{lis}</ul></div>'
+
+
 def page_cinegetica(L):
     P = L.CINEGETICA
     cards = "".join(C.hunt_card(L, h) for h in L.HUNTS)
     body = f'''<div class="wrap page-head">{heading(P["eyebrow"], P["h1"], P["lede"], level=1)}
 <p><a class="hvs-btn hvs-btn-primary hvs-btn-lg" href="{L.PATHS["plan"]}?source=cinegetica">{E(P["cta"])}</a> <a class="hvs-btn hvs-btn-secondary hvs-btn-lg" href="{wa_link()}" rel="noopener">{icon("chat")} WhatsApp</a></p></div>
 {section(f'<div class="card-grid card-grid-5">{cards}</div>')}
+{section(cine_more(L), cls="band-tight", label="more-h")}
 {C.trust(L)}'''
     alts = twin("cinegetica")
     write(L.PATHS["cinegetica"], page(L, path=L.PATHS["cinegetica"], title=P["title"], description=P["description"], body=body,
@@ -582,7 +598,7 @@ def _md_html(body):
 
 
 def _faq_ld(body):
-    m = re.search(r"^## Frequently asked questions\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    m = re.search(r"^## (?:Frequently asked questions|Preguntas frecuentes)\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     if not m:
         return []
     qas = re.findall(r"^### (.+?)\n\n(.+?)(?=\n\n### |\n*\Z)", m.group(1).strip() + "\n", re.S | re.M)
@@ -591,23 +607,39 @@ def _faq_ld(body):
         {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qas]}] if qas else []
 
 
-def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_html="", extra_ld=None, eyebrow=None):
-    """Markdown page with optional hero image, byline, related hunt cards and FAQ schema."""
-    U = EN.UI
+def _es_twins():
+    """EN path <-> ES path pairs, from the `en:` front-matter key of Spanish content files."""
+    tw = {}
+    for f in glob.glob(os.path.join(ROOT, "content", "es", "*", "*.md")):
+        meta, _ = parse_front(open(f).read())
+        es = (ES.PATHS["guides"] + meta["slug"] + "/") if "/guias/" in f else f"/es/{meta['slug']}/"
+        pair = {"en": meta["en"], "es": es}
+        tw[meta["en"]] = tw[es] = pair
+    return tw
+
+
+TWINS = {}
+
+
+def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_html="", extra_ld=None, eyebrow=None, L=None, alternates=None):
+    """Markdown page with optional hero image, byline, related hunt cards and FAQ schema. L = language (EN default)."""
+    L = L or EN
+    alternates = alternates or TWINS.get(path)
+    U = L.UI
     img = meta.get("image")
     media = f'<div class="wrap page-media">{picture(img, meta.get("image_alt", ""), "(max-width: 1200px) 100vw, 1200px")}</div>' if img else ""
-    related = [s.strip() for s in meta.get("related_hunts", "").split(",") if s.strip() in EN.BY]
-    rel = "".join(C.hunt_card(EN, EN.BY[s]) for s in related[:3])
+    related = [s.strip() for s in meta.get("related_hunts", "").split(",") if s.strip() in L.BY]
+    rel = "".join(C.hunt_card(L, L.BY[s]) for s in related[:3])
     by = f'<p class="updated">{byline}</p>' if byline else ""
-    html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading(eyebrow, meta["h1"], meta.get("lede"), level=1)}{by}</div>{media}
+    html = f'''<div class="wrap page-head">{breadcrumb(L, crumbs)}{heading(eyebrow, meta["h1"], meta.get("lede"), level=1)}{by}</div>{media}
 <section class="band band-tight"><div class="wrap"><div class="prose">{_md_html(body)}</div></div></section>
 {extra_html}
-{section(heading(None, "Hunts in this article" if ld_type == "NewsArticle" else "Hunts here", hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
-{cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
+{section(heading(None, (("Cacerías de este artículo" if ld_type == "NewsArticle" else "Cacerías") if L.LANG == "es" else ("Hunts in this article" if ld_type == "NewsArticle" else "Hunts here")), hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
+{cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])}'''
     ld = [breadcrumb_ld(crumbs)]
     if ld_type:
         art = {"@context": "https://schema.org", "@type": ld_type, "headline": meta["h1"], "description": meta.get("description", ""),
-               "url": SITE + path, "inLanguage": "en-GB", "publisher": {"@id": C.ORG_ID}, "about": {"@id": C.ORG_ID}}
+               "url": SITE + path, "inLanguage": "es-ES" if L.LANG == "es" else "en-GB", "publisher": {"@id": C.ORG_ID}, "about": {"@id": C.ORG_ID}}
         if ld_type in ("Article", "NewsArticle"):
             art["author"] = {"@id": C.person_id(TEAM[0])}
             if img:
@@ -617,8 +649,9 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
         ld.append(art)
     ld += _faq_ld(body) + (extra_ld or [])
     og = f"/assets/img/{img}-960.jpg" if img and os.path.exists(os.path.join(ROOT, "assets", "img", f"{img}-960.jpg")) else None
-    write(path, page(EN, path=path, title=meta["title"], description=meta.get("description", ""), body=html, ld=ld,
-                     **({"og_image": og} if og else {})), "en")
+    write(path, page(L, path=path, title=meta["title"], description=meta.get("description", ""), body=html, ld=ld,
+                     alt_path=alt_of(L, alternates), alternates=alternates,
+                     **({"og_image": og} if og else {})), L.LANG, alternates)
 
 
 def pages_content():
@@ -663,7 +696,8 @@ def pages_content():
 {cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
     write("/news/", page(EN, path="/news/", title="Hunting in Pakistan Blog: Guides, Auctions & News | HVS",
                          description="Hunting in Pakistan blog by licensed hunting experts since 1996: ultimate guides to markhor and ibex hunting, permit auction results, packing lists and conservation.",
-                         body=html, ld=[breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "/news/", "name": "News", "publisher": {"@id": C.ORG_ID}}]), "en")
+                         body=html, alt_path="/es/guias/" if ES else None, alternates={"en": "/news/", "es": "/es/guias/"} if ES else None,
+                         ld=[breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "/news/", "name": "News", "publisher": {"@id": C.ORG_ID}}]), "en", {"en": "/news/", "es": "/es/guias/"} if ES else None)
     # planning guide (PDF behind an email sign-up)
     pdf = "/assets/downloads/hvs-pakistan-hunt-planning-guide-2027-28.pdf"
     S = {"eyebrow": "Free PDF guide", "h": "Get the Pakistan Hunt Planning Guide",
@@ -690,6 +724,67 @@ def pages_content():
     rich_page("/pakistan-hunt-planning-guide/", meta, body, [home, hub, ("Planning guide (PDF)", None)], ld_type="WebPage",
               extra_html=section(box, cls="band-tight", label="guide-h"))
     return regions
+
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def fecha_es(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def pages_content_es():
+    """Spanish versions of the packages, credentials and species-guide pages (content/es/)."""
+    if not ES:
+        return
+    cdir = os.path.join(ROOT, "content", "es")
+    home = (ES.UI["home_crumb"], "/es/")
+    for f in sorted(glob.glob(os.path.join(cdir, "pages", "*.md"))):
+        meta, body = parse_front(open(f).read())
+        path = f"/es/{meta['slug']}/"
+        extra = [C.org_ld()]
+        if meta["slug"] == "paquetes-de-caza":
+            extra = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Paquetes de caza en Pakistán", "inLanguage": "es-ES",
+                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + ES.PATHS["hunt"].format(slug=h["path_slug"]), "name": h["name"]}
+                                          for i, h in enumerate(ES.HUNTS)]}]
+            crumbs = [home, (ES.UI.get("nav_hunts", "Cacerías"), ES.PATHS["hunts"]), (meta["h1"], None)]
+        else:
+            crumbs = [home, (meta["h1"], None)]
+        rich_page(path, meta, body, crumbs, ld_type="WebPage", extra_ld=extra, L=ES)
+    guides = []
+    for f in glob.glob(os.path.join(cdir, "guias", "*.md")):
+        meta, body = parse_front(open(f).read())
+        guides.append((meta, body))
+    guides.sort(key=lambda x: (x[0].get("pin", "0"), x[0].get("date", "")), reverse=True)
+    gcrumb = ("Guías de caza", ES.PATHS["guides"])
+    for meta, body in guides:
+        rich_page(f"{ES.PATHS['guides']}{meta['slug']}/", meta, body, [home, gcrumb, (meta["h1"], None)], ld_type="NewsArticle", eyebrow="Guías de caza", L=ES,
+                  byline=f'Por <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, Hunt Venture Safaris · Publicado el {fecha_es(meta["date"])}')
+    items = "".join(
+        f'<li><a class="guide-link" href="{ES.PATHS["guides"]}{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("description", ""))}</small></span>{icon("arrow")}</a></li>'
+        for m, _ in guides)
+    items += f'<li><a class="guide-link" href="/es/paquetes-de-caza/"><span><b>Paquetes y combinaciones de caza en Pakistán</b><br><small>Precios 2027–28 por especie y combinaciones en un solo viaje.</small></span>{icon("arrow")}</a></li>'
+    crumbs = [home, ("Guías de caza", None)]
+    alts = {"en": "/news/", "es": ES.PATHS["guides"]}
+    html = f'''<div class="wrap page-head">{breadcrumb(ES, crumbs)}{heading(None, "Guías de caza en Pakistán", "Guías completas por especie, escritas por nuestros cazadores profesionales en Gilgit: zonas, permisos, temporadas, precios y cómo reservar.", level=1)}</div>
+<section class="band band-tight"><div class="wrap narrow"><ul class="guide-list news-list">{items}</ul></div></section>
+{cta_band(ES, ES.HOME["cta_h2"], ES.HOME["cta_text"])}'''
+    write(ES.PATHS["guides"], page(ES, path=ES.PATHS["guides"], title="Guías de caza en Pakistán: markhor, íbice, carnero azul y urial | HVS",
+                                   description="Guías completas para cazar en Pakistán con un outfitter con licencia desde 1996: markhor, íbice del Himalaya, carnero azul, íbice de Sind y urial. Permisos, temporadas y precios.",
+                                   body=html, alt_path="/news/", alternates=alts,
+                                   ld=[breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + ES.PATHS["guides"], "name": "Guías de caza en Pakistán", "inLanguage": "es-ES", "publisher": {"@id": C.ORG_ID}}]), "es", alts)
+
+
+HUNT_GUIDES_ES = {
+    "astore-markhor": ("caza-markhor-pakistan-guia-completa", "Caza legal del markhor en Pakistán: la guía completa"),
+    "kashmir-markhor": ("caza-markhor-pakistan-guia-completa", "Caza legal del markhor en Pakistán: la guía completa"),
+    "sulaiman-markhor": ("caza-markhor-pakistan-guia-completa", "Caza legal del markhor en Pakistán: la guía completa"),
+    "himalayan-ibex": ("caza-ibice-himalaya-pakistan-guia-completa", "Caza del íbice del Himalaya en Pakistán: la guía completa"),
+    "blue-sheep": ("caza-carnero-azul-pakistan-guia-completa", "Caza del carnero azul en Pakistán: la guía completa"),
+    "blanford-urial-sindh-ibex": ("caza-ibice-sind-urial-blanford-pakistan-guia-completa", "Caza del íbice de Sind y el urial de Blandford en Pakistán: la guía completa"),
+    "punjab-urial": ("caza-urial-punjab-pakistan-guia-completa", "Caza del urial del Punjab en Pakistán: la guía completa"),
+}
 
 
 HUNT_GUIDES = {
@@ -880,7 +975,7 @@ def pages_guides():
               "headline": meta.get("h1", slug), "description": meta.get("description", ""), "url": SITE + path,
               "inLanguage": "en-GB", "author": {"@id": C.person_id(TEAM[0])}, "publisher": {"@id": C.ORG_ID},
               **({"dateModified": upd} if upd else {})}]
-        faq_m = re.search(r"^## Frequently asked questions\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+        faq_m = re.search(r"^## (?:Frequently asked questions|Preguntas frecuentes)\n(.*?)(?=^## |\Z)", body, re.S | re.M)
         if faq_m:
             qas = re.findall(r"^### (.+?)\n\n(.+?)(?=\n\n### |\n*\Z)", faq_m.group(1).strip() + "\n", re.S | re.M)
             if qas:
@@ -993,12 +1088,15 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     copy_assets()
+    if ES:
+        TWINS.update(_es_twins())
     for L in LANGS:
         page_home(L); page_hunts(L)
         for h in L.HUNTS:
             page_hunt(L, h)
         page_plan(L); page_thanks(L); page_contact(L); page_cinegetica(L); page_gallery(L)
     pages_en_only()
+    pages_content_es()
     g = pages_guides()
     page_404()
     write_meta()

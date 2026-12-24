@@ -55,7 +55,7 @@ def nav(L, current, alt_href):
     U = L.UI
     es = L.LANG == "es"
     items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"]), ("gallery", U["nav_gallery"], L.PATHS["gallery"])] +
-             ([("planning", U["nav_planning"], "/hunting-in-pakistan/")]) +
+             ([("planning", U["nav_planning"], "/hunting-in-pakistan/" if L.LANG == "en" else L.PATHS["guides"])]) +
              ([] if es else [("conservation", U["nav_conservation"], "/conservation/"), ("about", U["nav_about"], "/about/")]) +
              [("contact", U["nav_contact"], L.PATHS["contact"])])
     lis = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{E(t)}</a></li>' for k, t, h in items)
@@ -78,7 +78,7 @@ def footer(L, hunts):
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
-               (U.get("footer_packages", "Hunting packages"), "/hunting-packages/"), (U.get("footer_credentials", "Licences & credentials"), "/credentials/"), (U.get("footer_news", "Blog"), "/news/"),
+               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
                (U.get("footer_guide", "Free planning guide (PDF)"), "/pakistan-hunt-planning-guide/"),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)
