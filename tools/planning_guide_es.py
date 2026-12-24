@@ -11,17 +11,33 @@ from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Spacer, Nex
 
 OUT = os.path.join(G.ROOT, "assets", "downloads", "hvs-guia-caza-pakistan-2027-28.pdf")
 TITLE = "Guía para planificar su cacería en Pakistán 2027–28"
+COVER_IMG = "gallery-06-1200.jpg"   # cover photo (cropped to fill the top of the page)
+HUNTS_IMG = "gallery-10-800.jpg"    # photo on page 3
+
+
+def cover_crop(name, ratio):
+    """Centre-crop a photo to the cover box's width/height ratio, so it fills the box with no bands."""
+    from PIL import Image as PI
+    im = PI.open(IMG(name)).convert("RGB")
+    w, h = im.size
+    if w / h > ratio:
+        nw = int(h * ratio); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+    else:
+        nh = int(w / ratio); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    # smooth fade of the bottom quarter into the page colour (baked into the photo: no banding)
+    w, h = im.size; fade = int(h * 0.28)
+    grad = PI.linear_gradient("L").resize((w, fade))          # 0 at top → 255 at bottom
+    solid = PI.new("RGB", (w, fade), (0x1B, 0x21, 0x1E))
+    im.paste(solid, (0, h - fade), grad)
+    out = "/tmp/hvs-cover-es.jpg"; im.save(out, quality=92)
+    return out
 
 
 def cover(c, doc):
     c.saveState()
     c.setFillColor(G.FIELD); c.rect(0, 0, W, H, fill=1, stroke=0)
     ih = H * 0.56
-    c.drawImage(IMG("hero-karakoram-1600.jpg"), 0, H - ih, width=W, height=ih, preserveAspectRatio=True, anchor="c", mask=None)
-    for i in range(40):
-        c.setFillColor(G.FIELD); c.setFillAlpha(i / 40)
-        c.rect(0, H - ih + (40 - i) * 2.2 * mm / 2, W, 1.2 * mm, fill=1, stroke=0)
-    c.setFillAlpha(1)
+    c.drawImage(cover_crop(COVER_IMG, W / ih), 0, H - ih, width=W, height=ih, mask=None)
     c.setFillColor(G.FIELD); c.rect(0, 0, W, H - ih, fill=1, stroke=0)
     y = H - ih - 20 * mm
     c.setFillColor(G.BRASS); c.setFont("Sans-Bold", 9); c.drawString(M, y, "GUÍA GRATUITA  ·  TEMPORADA 2027–28")
@@ -106,7 +122,7 @@ def build():
             "sacacorchos. Dureji, en la frontera entre Sind y Baluchistán, ofrece el <b>íbice de Sind</b> y el <b>urial de Blanford</b> en "
             "un solo viaje, y el <b>urial del Punjab</b> se caza en la Salt Range."),
           Spacer(1, 2 * mm),
-          Image(IMG("ibex-hunza-960.jpg"), width=CW, height=CW * 0.42, kind="proportional")]
+          Image(IMG(HUNTS_IMG), width=CW, height=CW * 0.42, kind="proportional")]
 
     # 3. Temporadas
     s += [PageBreak(), P("2. TEMPORADAS", "eyebrow"), P("Cuándo ir", "h1"),
