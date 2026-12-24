@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /thank-you/
 Disallow: /es/gracias/
+Disallow: /go/
 
 Sitemap: https://www.huntventuresafaris.com/sitemap.xml

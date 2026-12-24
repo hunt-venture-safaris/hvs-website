@@ -915,7 +915,34 @@ def write_meta():
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "\n".join(urls) + "\n</urlset>\n")
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
-    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /thank-you/\nDisallow: /es/gracias/\n\nSitemap: {SITE}/sitemap.xml\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /thank-you/\nDisallow: /es/gracias/\nDisallow: /go/\n\nSitemap: {SITE}/sitemap.xml\n")
+    write_whatsapp_hop()
+
+
+def write_whatsapp_hop():
+    """/go/whatsapp/: counts a WhatsApp tap as a Vercel page view (tagged with the page it came from in utm_content),
+    then forwards to our own WhatsApp number only. Works on the Hobby plan, which has no custom events."""
+    digits = COMPANY["whatsapp_digits"]
+    html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Opening WhatsApp | Hunt Venture Safaris</title>
+<style>body{{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#222}}a{{color:#1f6b3a}}</style>
+<script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
+<script defer src="/_vercel/insights/script.js" id="va-script"></script></head>
+<body><p>Opening WhatsApp… <a id="wa" href="https://wa.me/{digits}">Tap here if it does not open</a>.</p>
+<script>(function () {{
+  var t = (new URLSearchParams(location.search).get("t") || "").slice(0, 500);
+  var u = "https://wa.me/{digits}" + (t ? "?text=" + encodeURIComponent(t) : "");
+  document.getElementById("wa").href = u;
+  var done = false, go = function () {{ if (!done) {{ done = true; location.replace(u); }} }};
+  var s = document.getElementById("va-script");
+  s.addEventListener("load", function () {{ setTimeout(go, 500); }});
+  s.addEventListener("error", go);
+  setTimeout(go, 2000);
+}})();</script></body></html>
+'''
+    d = os.path.join(OUT, "go", "whatsapp")
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(html)
 
 
 def copy_assets():

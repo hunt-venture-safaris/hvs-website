@@ -220,3 +220,17 @@
     });
   });
 })();
+
+/* WhatsApp taps: route through /go/whatsapp/ so Vercel Analytics counts them (utm_content = page). */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
+    if (!a || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var t = '';
+    try { t = new URL(a.href).searchParams.get('text') || ''; } catch (x) {}
+    var q = new URLSearchParams({ utm_source: 'whatsapp', utm_medium: 'click', utm_content: location.pathname });
+    if (t) q.set('t', t);
+    e.preventDefault();
+    location.href = '/go/whatsapp/?' + q.toString();
+  });
+})();
