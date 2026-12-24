@@ -78,16 +78,30 @@ def callout(text):
     return t
 
 
+COVER_IMG = "gallery-06-1200.jpg"   # cover photo (cropped to fill the top of the page)
+HUNTS_IMG = "gallery-10-800.jpg"    # photo on page 3
+
+
+def cover_crop(name, ratio):
+    """Centre-crop a photo to the cover box's ratio and fade its bottom into the page colour (baked in: no banding)."""
+    from PIL import Image as PI
+    im = PI.open(IMG(name)).convert("RGB")
+    w, h = im.size
+    if w / h > ratio:
+        nw = int(h * ratio); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+    else:
+        nh = int(w / ratio); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    w, h = im.size; fade = int(h * 0.28)
+    im.paste(PI.new("RGB", (w, fade), (0x1B, 0x21, 0x1E)), (0, h - fade), PI.linear_gradient("L").resize((w, fade)))
+    out = "/tmp/hvs-cover-en.jpg"; im.save(out, quality=92)
+    return out
+
+
 def cover(c, doc):
     c.saveState()
     c.setFillColor(FIELD); c.rect(0, 0, W, H, fill=1, stroke=0)
     ih = H * 0.56
-    c.drawImage(IMG("hero-karakoram-1600.jpg"), 0, H - ih, width=W, height=ih, preserveAspectRatio=True, anchor="c", mask=None)
-    # darken the bottom of the photo into the field colour
-    for i in range(40):
-        c.setFillColor(FIELD); c.setFillAlpha(i / 40)
-        c.rect(0, H - ih + (40 - i) * 2.2 * mm / 2, W, 1.2 * mm, fill=1, stroke=0)
-    c.setFillAlpha(1)
+    c.drawImage(cover_crop(COVER_IMG, W / ih), 0, H - ih, width=W, height=ih, mask=None)
     c.setFillColor(FIELD); c.rect(0, 0, W, H - ih, fill=1, stroke=0)
     y = H - ih - 20 * mm
     c.setFillColor(BRASS); c.setFont("Sans-Bold", 9); c.drawString(M, y, "FREE GUIDE  ·  SEASON 2027–28")
@@ -173,7 +187,7 @@ def build():
             "horns. Dureji, on the Sindh–Balochistan border, offers <b>Sindh ibex</b> and <b>Blanford urial</b> in one trip, and "
             "<b>Punjab urial</b> is hunted in the Salt Range."),
           Spacer(1, 2 * mm),
-          Image(IMG("ibex-hunza-960.jpg"), width=CW, height=CW * 0.42, kind="proportional")]
+          Image(IMG(HUNTS_IMG), width=CW, height=CW * 0.42, kind="proportional")]
 
     # 3. Seasons
     s += [PageBreak(), P("2. SEASONS", "eyebrow"), P("When to go", "h1"),
