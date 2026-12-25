@@ -1065,6 +1065,17 @@ def write_whatsapp_hop():
     d = os.path.join(OUT, "go", "whatsapp")
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(html)
+    # one copy per site page (/go/whatsapp/<page path>/), so Vercel Analytics shows which page each tap came from
+    # (the Hobby plan reports paths, not UTM tags)
+    targets = {"home"}
+    for root, dirs, files in os.walk(OUT):
+        rel = os.path.relpath(root, OUT)
+        if "index.html" in files and rel != "." and not rel.startswith(("go", "assets", "gone", "thank-you", "es/gracias")):
+            targets.add(rel.replace(os.sep, "/"))
+    for t in targets:
+        td = os.path.join(d, *t.split("/"))
+        os.makedirs(td, exist_ok=True)
+        open(os.path.join(td, "index.html"), "w").write(html)
 
 
 def copy_assets():
