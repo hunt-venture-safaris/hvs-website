@@ -221,16 +221,16 @@
   });
 })();
 
-/* WhatsApp taps: route through /go/whatsapp/ so Vercel Analytics counts them (utm_content = page). */
+/* WhatsApp taps: route through /go/whatsapp/<page>/ so Vercel Analytics counts them per page. */
 (function () {
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
     if (!a || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     var t = '';
     try { t = new URL(a.href).searchParams.get('text') || ''; } catch (x) {}
-    var q = new URLSearchParams({ utm_source: 'whatsapp', utm_medium: 'click', utm_content: location.pathname });
-    if (t) q.set('t', t);
+    /* the page the tap came from goes in the path (/go/whatsapp/hunts/himalayan-ibex/), which the Hobby plan reports */
+    var from = location.pathname.replace(/^\/+|\/+$/g, '') || 'home';
     e.preventDefault();
-    location.href = '/go/whatsapp/?' + q.toString();
+    location.href = '/go/whatsapp/' + from + '/' + (t ? '?t=' + encodeURIComponent(t) : '');
   });
 })();
