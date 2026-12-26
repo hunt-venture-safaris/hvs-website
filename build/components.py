@@ -470,6 +470,17 @@ def trophy_wall(L):
     lede = ("Cazadores de Austria, Alemania, España, Italia, Líbano, Estados Unidos y Pakistán han cazado con nosotros markhor, íbice y carnero azul."
             if es else "Hunters from Austria, Germany, Spain, Italy, Lebanon, the USA and Pakistan have hunted markhor, ibex and blue sheep with us.")
     more = "Ver la galería completa" if es else "See the full gallery"
+    pro = L.PATHS.get("credentials", "#")
+    intro = ('<div class="tw-intro"><p>Todas las cacerías que se muestran abajo las dirigió personalmente Naeem como cazador profesional (PH), '
+             'en Gilgit-Baltistán y Chitral, al norte de Pakistán. Con un 99 % de éxito en Gilgit-Baltistán, conoce el terreno de alta montaña '
+             'del Karakórum, el comportamiento y los movimientos estacionales de la fauna y los cotos más remotos.</p>'
+             '<p>Se ha especializado en el íbice del Himalaya, el markhor de Astore y el markhor de Cachemira, y cada trofeo refleja '
+             'una caza ética, legal y bien organizada para cazadores internacionales.</p></div>') if es else (
+             '<div class="tw-intro"><p>Every hunt shown below was guided personally by Naeem as professional hunter (PH), '
+             'in Gilgit-Baltistan and Chitral in northern Pakistan. With a 99% success rate in Gilgit-Baltistan, he knows the '
+             'high Karakoram terrain, how mountain game moves with the seasons, and the remote hunting areas where the best trophies live.</p>'
+             '<p>He specialises in Himalayan ibex, Astore markhor and Kashmir markhor, and every trophy below reflects an ethical, '
+             'legal and well-run hunt for international hunters.</p></div>')
     figs = []
     for img, who, c_en, c_es, s_en, s_es, place in TROPHY_WALL:
         sp, co = (s_es, c_es) if es else (s_en, c_en)
@@ -481,7 +492,7 @@ def trophy_wall(L):
             alt = f"{sp} hunted by " + ("an American hunter" if who == "American hunter" else f"{who} from {co}") + f" in {place}"
         figs.append(f'<figure class="tw-item">{picture(img, alt, "(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw")}'
                     f'<figcaption><b>{E(sp)}</b><span>{E(who)} · {E(co)}</span><span class="tw-place">{E(place)}</span></figcaption></figure>')
-    return section(heading("Trofeos" if es else "Trophies", h2, lede, hid="tw-h") + f'<div class="tw-grid">{"".join(figs)}</div>'
+    return section(heading("Trofeos" if es else "Trophies", h2, lede, hid="tw-h") + intro + f'<div class="tw-grid">{"".join(figs)}</div>'
                    + f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">{E(more)} {icon("arrow")}</a></p>', label="tw-h")
 
 
