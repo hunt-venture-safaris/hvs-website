@@ -426,3 +426,18 @@ td { min-width: 140px; }
 
 .hvs-nav-cta { white-space: nowrap; }
 @media (max-width: 1180px) { .hvs-nav-links { gap: .1rem; } .hvs-nav-links a { padding-left: .5rem; padding-right: .5rem; } }
+
+/* Packages banner */
+.pk-banner { position: relative; border-radius: var(--radius, 8px); overflow: hidden; color: #fff; isolation: isolate; }
+.pk-banner-bg, .pk-banner-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.pk-banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(18,16,13,.55) 0%, rgba(18,16,13,.78) 55%, rgba(18,16,13,.92) 100%); }
+.pk-banner-in { padding: clamp(1.75rem, 5vw, 3.5rem); }
+.pk-banner .hvs-eyebrow { color: #e3c27f; }
+.pk-banner-h { font-family: var(--font-display, Georgia, serif); font-size: clamp(1.9rem, 4.2vw, 3.2rem); line-height: 1.1; margin: .4rem 0 .6rem; }
+.pk-banner-sub { max-width: 46rem; font-size: 1.05rem; opacity: .92; margin: 0 0 2rem; }
+.pk-icons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 1rem .5rem; }
+.pk-icons li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .5rem; color: #e3c27f; }
+.pk-icons svg { width: 100%; max-width: 92px; height: auto; }
+.pk-icons span { color: #fff; font-size: .85rem; font-weight: 600; line-height: 1.25; }
+@media (max-width: 900px) { .pk-icons { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 420px) { .pk-icons span { font-size: .75rem; } }

@@ -652,6 +652,8 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
     U = L.UI
     img = meta.get("image")
     media = f'<div class="wrap page-media">{picture(img, meta.get("image_alt", ""), "(max-width: 1200px) 100vw, 1200px")}</div>' if img else ""
+    if meta.get("banner") == "packages":
+        media = C.packages_banner(L)
     related = [s.strip() for s in meta.get("related_hunts", "").split(",") if s.strip() in L.BY]
     rel = "".join(C.hunt_card(L, L.BY[s]) for s in related[:3])
     by = f'<p class="updated">{byline}</p>' if byline else ""

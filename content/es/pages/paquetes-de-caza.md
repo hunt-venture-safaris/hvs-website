@@ -5,8 +5,7 @@ title: "Paquetes de caza en Pakistán 2027–28: cacerías de trofeo todo inclui
 description: "Paquetes de caza todo incluido en Pakistán para 2027–28: markhor, íbice del Himalaya, carnero azul, íbice de Sind y urial, por especie o combinados, con precios, días y lo que incluye."
 h1: Paquetes de caza en Pakistán
 lede: "Cacerías de trofeo todo incluido desde Islamabad o Karachi: permiso del gobierno, licencia, guías, campamentos, comidas y transporte interior incluidos. Elija una sola especie o combine dos o más en un mismo viaje."
-image: ibex-group
-image_alt: Cazadores y guías locales bajo las cumbres de Hunza, Gilgit-Baltistán
+banner: packages
 related_hunts: himalayan-ibex, astore-markhor, blanford-urial-sindh-ibex
 ---
 > **En resumen:** Todos los paquetes de Hunt Venture Safaris son todo incluido dentro de Pakistán: permiso de trofeo, licencia provincial, cazador profesional, guías, campamentos, comidas, vuelos interiores o traslados por carretera, documentación del rifle y preparación del trofeo. Los precios empiezan en **26.800 USD** para el íbice del Himalaya. Los paquetes de markhor se cotizan después de la subasta oficial de permisos.

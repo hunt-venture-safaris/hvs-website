@@ -502,3 +502,26 @@ def combos_band(L, label="combos-h", h2=None, eyebrow=True):
     eb = ("Paquetes" if es else "Packages") if eyebrow else None
     return section(heading(eb, h2, lede, hid=label) + f'<div class="combo-grid">{"".join(cards)}</div>', cls="band-deep", label=label)
 
+
+
+# ---------------------------------------------------------------- packages banner: the eight trophies as horn icons
+
+def packages_banner(L):
+    import horn_icons as H
+    es = L.LANG == "es"
+    names_es = {"astore": "Markhor de Astore", "kashmir": "Markhor de Cachemira", "sulaiman": "Markhor de Suleiman", "hibex": "Íbice del Himalaya",
+                "bluesheep": "Carnero azul", "blandford": "Urial de Blanford", "sindh": "Íbice de Sind", "punjab": "Urial del Punjab"}
+    eb = "Paquetes de caza en Pakistán" if es else "Hunting packages in Pakistan"
+    h = "Ocho trofeos. Un solo organizador." if es else "Eight trophies. One outfitter."
+    sub = ("Tres markhor, dos íbices, carnero azul y dos uriales, del Karakórum a las colinas del sur. Cace uno, o combínelos en un Big 2, Big 3, Big 5 o Big 8."
+           if es else "Three markhor, two ibex, blue sheep and two urial, from the Karakoram to the southern hills. Hunt one, or combine them in a Big 2, Big 3, Big 5 or Big 8.")
+    icons = "".join(f'<li><svg viewBox="2 -6 96 90" aria-hidden="true" focusable="false"><g fill="currentColor">{H.icon2(k)}</g></svg><span>{E(names_es[k] if es else n)}</span></li>' for k, n in H.KINDS)
+    return f'''<div class="wrap page-media"><div class="pk-banner">
+  {picture("hero-karakoram", "", "(max-width: 1200px) 100vw, 1200px", eager=True, cls="pk-banner-bg")}
+  <div class="pk-banner-in">
+    <span class="hvs-eyebrow">{E(eb)}</span>
+    <p class="pk-banner-h">{E(h)}</p>
+    <p class="pk-banner-sub">{E(sub)}</p>
+    <ul class="pk-icons" aria-label="{E("Trofeos" if es else "Trophies")}">{icons}</ul>
+  </div>
+</div></div>'''
