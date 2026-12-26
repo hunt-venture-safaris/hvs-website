@@ -7,11 +7,11 @@ lede: "Brown trout in the Ghizer River and the high lakes of Ghizer and Astore, 
 image: trout-catch
 image_alt: A morning's catch of brown trout beside a mountain river in Gilgit-Baltistan
 ---
-> **In short:** Gilgit-Baltistan has some of the best wild brown trout fishing in Asia. We fish the **Ghizer Valley**, along the whole Ghizer River and its lakes from Langar and Phander to Shandur, and the lakes and streams of the **Astore Valley**, such as Rama Lake, Dirley Lake and Kala Pani. Your fishing permit, transport, guide and camp or guesthouse are arranged from Gilgit. The best months are spring and autumn. Prices are on request.
+> **In short:** Gilgit-Baltistan has some of the best wild brown trout fishing in Asia, and its best-known waters are the ones we fish: the **Ghizer Valley**, along the whole Ghizer River and its lakes from Langar and Phander to Shandur, and the lakes and streams of the **Astore Valley**, such as Rama Lake, Dirley Lake and Kala Pani. Your fishing permit, transport, guide and camp or guesthouse are arranged from Gilgit. The best months are spring and autumn. Prices are on request.
 
 ## Where we fish
 
-Brown trout were brought to the rivers of northern Pakistan more than a century ago and now breed wild across Gilgit-Baltistan. We fish two valleys within reach of our base in Gilgit.
+Brown trout were brought to the rivers of northern Pakistan more than a century ago and now breed wild across Gilgit-Baltistan. We fish two valleys within reach of our base in Gilgit, and every place below is known for some of the best trout fishing in Pakistan.
 
 ### Ghizer Valley
 
