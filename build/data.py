@@ -26,6 +26,20 @@ COMPANY = {
     "youtube": "https://www.youtube.com/@HuntVentureSafaris",
 }
 
+# Signature combination packages: (key, badge, name EN, name ES, species EN, species ES, path, image, price)
+COMBOS = [
+    ("big2", "Big 2", "Sindh Ibex & Blandford Urial Combo", "Combinado íbice de Sind y urial de Blanford",
+     "Blandford urial · Sindh ibex", "Urial de Blanford · íbice de Sind", "/hunts/blanford-urial-sindh-ibex/", "sindh-ibex-hunter", "from US$61,000"),
+    ("big3", "Big 3", "Pakistan Markhor Slam", "Slam de markhor de Pakistán",
+     "Astore · Kashmir · Sulaiman markhor", "Markhor de Astore · de Cachemira · de Suleiman", "/pakistan-markhor-slam/", "gallery-06", "on request"),
+    ("big5", "Big 5", "Pakistan Big 5 Combo", "Big 5 de Pakistán",
+     "Astore markhor · Himalayan ibex · blue sheep · Blandford urial · Sindh ibex", "Markhor de Astore · íbice del Himalaya · carnero azul · urial de Blanford · íbice de Sind",
+     "/pakistan-big-5-combo/", "ibex-snowpeaks", "on request"),
+    ("big8", "Big 8", "Pakistan Big 8 Combo", "Big 8 de Pakistán",
+     "All three markhor · Himalayan & Sindh ibex · blue sheep · Blandford & Punjab urial", "Los tres markhor · íbice del Himalaya y de Sind · carnero azul · urial de Blanford y del Punjab",
+     "/pakistan-big-8-combo/", "astore-markhor-bunji", "on request"),
+]
+
 # Home page trophy wall: (image, hunter, country EN, country ES, species EN, species ES, place)
 TROPHY_WALL = [
     ("astore-markhor-bunji", "Peter & Mathias Kaindl", "Austria", "Austria", "Astore markhor", "Markhor de Astore", "Bunji"),

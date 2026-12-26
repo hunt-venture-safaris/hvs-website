@@ -1,6 +1,6 @@
 """Layout and components for huntventuresafaris.com, using the HVS design system classes."""
 import html, json, datetime
-from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES, MEMBERSHIPS, REGISTRATIONS, TROPHY_WALL
+from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES, MEMBERSHIPS, REGISTRATIONS, TROPHY_WALL, COMBOS
 
 E = html.escape
 YEAR = datetime.date.today().year
@@ -54,7 +54,7 @@ def wa_link(text=""):
 def nav(L, current, alt_href):
     U = L.UI
     es = L.LANG == "es"
-    items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"]), ("gallery", U["nav_gallery"], L.PATHS["gallery"])] +
+    items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"]), ("packages", "Paquetes" if es else "Packages", L.PATHS["packages"]), ("gallery", U["nav_gallery"], L.PATHS["gallery"])] +
              ([("planning", U["nav_planning"], "/hunting-in-pakistan/" if L.LANG == "en" else L.PATHS["guides"])]) +
              ([] if es else [("conservation", U["nav_conservation"], "/conservation/"), ("about", U["nav_about"], "/about/")]) +
              [("contact", U["nav_contact"], L.PATHS["contact"])])
@@ -75,7 +75,7 @@ def nav(L, current, alt_href):
 def footer(L, hunts):
     U = L.UI
     hp = lambda h: L.PATHS["hunt"].format(slug=h["path_slug"])
-    hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts) + '<li><a href="/pakistan-big-8-combo/">Big 8 Combo</a></li>'
+    hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts) + "".join(f'<li><a href="{c[6]}">{E(c[1])}: {E(c[3] if L.LANG == "es" else c[2])}</a></li>' for c in COMBOS[1:])
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
                (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
@@ -485,15 +485,20 @@ def trophy_wall(L):
                    + f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">{E(more)} {icon("arrow")}</a></p>', label="tw-h")
 
 
-def big8_banner(L):
+def combos_band(L, label="combos-h", h2=None, eyebrow=True):
     es = L.LANG == "es"
-    h = "Pakistan Big 8 Combo" 
-    t = ("Los ocho grandes trofeos de montaña de Pakistán con un solo organizador: markhor de Astore, de Cachemira y de Suleiman, íbice del Himalaya, carnero azul, urial de Blanford, íbice de Sind y urial del Punjab."
-         if es else "All eight of Pakistan's great mountain trophies with one licensed outfitter: Astore, Kashmir and Sulaiman markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex and Punjab urial.")
-    eb = "Paquete combinado (EN)" if es else "Combination hunt"
-    cta = "Ver el Big 8 Combo" if es else "See the Big 8 Combo"
-    return section(f'''<div class="big8">
-  <div><span class="hvs-eyebrow">{E(eb)}</span><h2 class="h2" id="big8-h">{E(h)}</h2><p>{E(t)}</p>
-  <p><a class="hvs-btn hvs-btn-primary" href="/pakistan-big-8-combo/">{E(cta)} {icon("arrow")}</a></p></div>
-  <ol class="big8-list">{"".join(f"<li>{E(x)}</li>" for x in (["Markhor de Astore", "Markhor de Cachemira", "Markhor de Suleiman", "Íbice del Himalaya", "Carnero azul", "Urial de Blanford", "Íbice de Sind", "Urial del Punjab"] if es else ["Astore markhor", "Kashmir markhor", "Sulaiman markhor", "Himalayan ibex", "Blue sheep", "Blandford urial", "Sindh ibex", "Punjab urial"]))}</ol>
-</div>''', cls="band-deep", label="big8-h")
+    h2 = h2 or ("Paquetes combinados de caza en Pakistán" if es else "Combination hunting packages")
+    lede = ("Big 2, Big 3, Big 5 y Big 8: varias especies en un solo viaje, con un único organizador, un solo juego de papeles del rifle y una sola exportación de trofeos."
+            if es else "Big 2, Big 3, Big 5 and Big 8: several species in one trip, with one outfitter, one set of firearm papers and one trophy export.")
+    cards = []
+    for k, badge, n_en, n_es, s_en, s_es, href, img, price in COMBOS:
+        name, sp = (n_es, s_es) if es else (n_en, s_en)
+        if href.startswith("/hunts/"):
+            href = L.PATHS["hunt"].format(slug=L.BY[href.split("/")[2]]["path_slug"])
+        pr = (price.replace("from", "desde").replace("on request", "a consultar")) if es else price
+        more = "Ver el paquete" + ("" if href.startswith("/hunts/") else " (EN)") if es else "See the package"
+        cards.append(f'''<article class="combo-card"><a class="combo-link" href="{href}">{picture(img, name, "(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 25vw")}
+<div class="combo-body"><span class="combo-badge">{E(badge)}</span><h3>{E(name)}</h3><p>{E(sp)}</p><p class="combo-price">{E(pr)}</p><span class="combo-more">{E(more)} {icon("arrow")}</span></div></a></article>''')
+    eb = ("Paquetes" if es else "Packages") if eyebrow else None
+    return section(heading(eb, h2, lede, hid=label) + f'<div class="combo-grid">{"".join(cards)}</div>', cls="band-deep", label=label)
+

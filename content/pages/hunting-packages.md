@@ -3,7 +3,7 @@ slug: hunting-packages
 title: "Hunting Packages in Pakistan 2027–28: All-Inclusive Trophy Hunts | HVS"
 description: "All-inclusive hunting packages in Pakistan for 2027–28: markhor, Himalayan ibex, blue sheep, Sindh ibex and urial, single-species and combination hunts, with prices, days and what is included."
 h1: Hunting packages in Pakistan
-lede: "All-inclusive trophy hunting packages from Islamabad or Karachi, with the government permit, licence, guides, camps, meals and domestic travel included. Choose a single species or combine two or more in one trip."
+lede: "All-inclusive trophy hunting packages from Islamabad or Karachi, with the government permit, licence, guides, camps, meals and domestic travel included. Choose a single species, or a Big 2, Big 3, Big 5 or Big 8 combination."
 image: ibex-group
 image_alt: Hunters and local guides beneath the peaks of Hunza, Gilgit-Baltistan
 related_hunts: himalayan-ibex, astore-markhor, blanford-urial-sindh-ibex
@@ -25,19 +25,25 @@ related_hunts: himalayan-ibex, astore-markhor, blanford-urial-sindh-ibex
 
 A non-hunting companion joins any package for US$5,000.
 
-## Combination hunting packages
+## Combination hunting packages: Big 2, Big 3, Big 5 and Big 8
 
-Combining species saves on international flights, firearm papers and travel days. Popular combinations:
+Combining species saves on international flights, firearm papers and travel days. Our four signature combos:
+
+| Package | Trophies | Season | Price |
+|---|---|---|---|
+| **[Big 2: Sindh ibex & Blandford urial combo](/hunts/blanford-urial-sindh-ibex/)** | Blandford urial, Sindh ibex | Dec – Jan, 9 days from Karachi | from US$61,000 |
+| **[Big 3: Pakistan Markhor Slam](/pakistan-markhor-slam/)** | Astore, Kashmir and Sulaiman markhor | Dec – Feb, about 6 weeks | on request |
+| **[Big 5 Combo](/pakistan-big-5-combo/)** | Astore markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex | Nov – Jan, about 6 weeks | on request |
+| **[Big 8 Combo](/pakistan-big-8-combo/)** | All three markhor, Himalayan and Sindh ibex, blue sheep, Blandford and Punjab urial | Nov – Feb, in two parts | on request |
+
+Other popular pairs:
 
 | Combination | Why it works | Price |
 |---|---|---|
-| [Sindh ibex + Blandford urial](/hunts/blanford-urial-sindh-ibex/) | Two classic trophies in one 9-day hunt from Karachi | from US$61,000 |
 | Himalayan ibex + blue sheep | The Hunza double: Upper Hunza and Shimshal are neighbours | on request |
 | Astore markhor + Himalayan ibex | Pakistan's two great Karakoram trophies in one trip | on request |
 | Himalayan ibex + Sindh ibex | Two ibex species, north and south, in one season | on request |
 | Any markhor + Punjab urial | The Salt Range is a short drive from Islamabad | on request |
-| All three markhor | Astore, Kashmir and Sulaiman markhor across one or two seasons | on request |
-| **[Pakistan Big 8 Combo](/pakistan-big-8-combo/)** | All eight trophies: three markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex and Punjab urial | on request |
 
 Tell us which species and months you have in mind, and we send a combined itinerary and price.
 
