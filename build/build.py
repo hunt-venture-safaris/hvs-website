@@ -118,6 +118,7 @@ def page_home(L):
 </section>
 {C.trust(L)}
 {section(heading(P["hunts_eyebrow"], P["hunts_h2"], P["hunts_lede"], hid="hunts-h") + f'<div class="card-grid card-grid-5">{cards}</div>', label="hunts-h")}
+{C.big8_banner(L)}
 {C.pro_section(L)}
 {C.trophy_wall(L)}
 {section(f'<div class="split">{heading(P["alt_eyebrow"], P["alt_h2"], P["alt_lede"], hid="alt-h")}<div><div class="hvs-elev-compare">{cols}</div><p class="south-note">{south_txt}</p></div></div>', cls="band-deep", label="alt-h")}
@@ -151,6 +152,7 @@ def page_hunts(L):
 <div class="wrap page-head">{breadcrumb(L, crumbs)}{heading(None, P["h1"], P["lede"], level=1)}{filt}</div>
 {section(heading(None, P["north_h2"], P["north_text"], hid="north-h") + f'<div class="card-grid">{north}</div>', label="north-h")}
 {section(heading(None, P["south_h2"], P["south_text"], hid="south-h") + f'<div class="card-grid card-grid-2">{south}</div>', label="south-h")}
+{C.big8_banner(L)}
 {section(heading(None, P["compare_h2"], hid="cmp-h") + table, cls="band-deep", label="cmp-h")}
 {section(f'<div class="narrow">{heading(None, P["permits_h2"], hid="perm-h")}<p>{E(P["permits_text"])}</p><p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/permits-and-cites/">{E(P["permits_link"])} {icon("arrow")}</a></p></div>', label="perm-h")}
 {section('<div class="narrow"><h2 class="h2" id="more-h">Packages and species guides</h2><p>Combine two species in one trip, or read our in-depth guide to each animal before you book.</p><ul class="guide-list"><li><a class="guide-link" href="/hunting-packages/"><span>Hunting packages and combinations</span>' + icon("arrow") + '</a></li>' + "".join(f'<li><a class="guide-link" href="/news/{g}/"><span>{E(t)}</span>' + icon("arrow") + '</a></li>' for g, t in dict.fromkeys(HUNT_GUIDES.values())) + '</ul></div>', label="more-h") if L.LANG == "en" else section('<div class="narrow"><h2 class="h2" id="more-h">Paquetes y guías por especie</h2><p>Combine dos especies en un mismo viaje, o lea nuestra guía completa de cada animal antes de reservar.</p><ul class="guide-list"><li><a class="guide-link" href="/es/paquetes-de-caza/"><span>Paquetes y combinaciones de caza</span>' + icon("arrow") + '</a></li>' + "".join(f'<li><a class="guide-link" href="/es/guias/{g}/"><span>{E(t)}</span>' + icon("arrow") + '</a></li>' for g, t in dict.fromkeys(HUNT_GUIDES_ES.values())) + '</ul></div>', label="more-h")}
@@ -736,6 +738,17 @@ def pages_content():
             "description": meta["description"], "touristType": "Anglers", "provider": {"@id": C.ORG_ID},
             "itinerary": {"@type": "Place", "name": "Gilgit-Baltistan, Pakistan"}}
     rich_page("/trout-fishing/", meta, body, [home, ("Trout fishing", None)], ld_type="WebPage", extra_ld=[trip], extra_html=row)
+    # Big 8 Combo
+    meta, body = parse_front(open(os.path.join(cdir, "pages", "pakistan-big-8-combo.md")).read())
+    legs = [("Blue sheep", "Shimshal Valley, Hunza"), ("Himalayan ibex", "Upper Hunza"), ("Astore markhor", "Gilgit-Baltistan"),
+            ("Kashmir markhor", "Chitral"), ("Sulaiman markhor", "Torghar, Balochistan"), ("Blandford urial", "Dureji"),
+            ("Sindh ibex", "Dureji"), ("Punjab urial", "Salt Range, Punjab")]
+    big8 = {"@context": "https://schema.org", "@type": "TouristTrip", "@id": SITE + "/pakistan-big-8-combo/#trip",
+            "name": "Pakistan Big 8 Combo hunt", "description": meta["description"], "touristType": "Trophy hunters",
+            "provider": {"@id": C.ORG_ID}, "image": SITE + f'/assets/img/astore-markhor-bunji-{C.IMAGES["astore-markhor-bunji"]["sizes"][-1]}.jpg',
+            "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{a}, {b}"} for i, (a, b) in enumerate(legs)]},
+            "offers": {"@type": "Offer", "description": "Price on request (markhor permits are allocated at government auction each season)", "url": SITE + "/pakistan-big-8-combo/", "seller": {"@id": C.ORG_ID}}}
+    rich_page("/pakistan-big-8-combo/", meta, body, [home, ("Hunts", "/hunts/"), ("Big 8 Combo", None)], ld_type="WebPage", extra_ld=[big8])
     # hunting videos
     page_videos(home)
     # regions

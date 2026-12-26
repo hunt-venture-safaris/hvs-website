@@ -75,7 +75,7 @@ def nav(L, current, alt_href):
 def footer(L, hunts):
     U = L.UI
     hp = lambda h: L.PATHS["hunt"].format(slug=h["path_slug"])
-    hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
+    hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts) + '<li><a href="/pakistan-big-8-combo/">Big 8 Combo</a></li>'
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
                (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
@@ -483,3 +483,17 @@ def trophy_wall(L):
                     f'<figcaption><b>{E(sp)}</b><span>{E(who)} · {E(co)}</span><span class="tw-place">{E(place)}</span></figcaption></figure>')
     return section(heading("Trofeos" if es else "Trophies", h2, lede, hid="tw-h") + f'<div class="tw-grid">{"".join(figs)}</div>'
                    + f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">{E(more)} {icon("arrow")}</a></p>', label="tw-h")
+
+
+def big8_banner(L):
+    es = L.LANG == "es"
+    h = "Pakistan Big 8 Combo" 
+    t = ("Los ocho grandes trofeos de montaña de Pakistán con un solo organizador: markhor de Astore, de Cachemira y de Suleiman, íbice del Himalaya, carnero azul, urial de Blanford, íbice de Sind y urial del Punjab."
+         if es else "All eight of Pakistan's great mountain trophies with one licensed outfitter: Astore, Kashmir and Sulaiman markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex and Punjab urial.")
+    eb = "Paquete combinado (EN)" if es else "Combination hunt"
+    cta = "Ver el Big 8 Combo" if es else "See the Big 8 Combo"
+    return section(f'''<div class="big8">
+  <div><span class="hvs-eyebrow">{E(eb)}</span><h2 class="h2" id="big8-h">{E(h)}</h2><p>{E(t)}</p>
+  <p><a class="hvs-btn hvs-btn-primary" href="/pakistan-big-8-combo/">{E(cta)} {icon("arrow")}</a></p></div>
+  <ol class="big8-list">{"".join(f"<li>{E(x)}</li>" for x in (["Markhor de Astore", "Markhor de Cachemira", "Markhor de Suleiman", "Íbice del Himalaya", "Carnero azul", "Urial de Blanford", "Íbice de Sind", "Urial del Punjab"] if es else ["Astore markhor", "Kashmir markhor", "Sulaiman markhor", "Himalayan ibex", "Blue sheep", "Blandford urial", "Sindh ibex", "Punjab urial"]))}</ol>
+</div>''', cls="band-deep", label="big8-h")

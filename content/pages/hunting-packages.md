@@ -37,6 +37,7 @@ Combining species saves on international flights, firearm papers and travel days
 | Himalayan ibex + Sindh ibex | Two ibex species, north and south, in one season | on request |
 | Any markhor + Punjab urial | The Salt Range is a short drive from Islamabad | on request |
 | All three markhor | Astore, Kashmir and Sulaiman markhor across one or two seasons | on request |
+| **[Pakistan Big 8 Combo](/pakistan-big-8-combo/)** | All eight trophies: three markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex and Punjab urial | on request |
 
 Tell us which species and months you have in mind, and we send a combined itinerary and price.
 

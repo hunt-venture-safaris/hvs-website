@@ -401,3 +401,10 @@ td { min-width: 140px; }
 .tw-more { text-align: center; margin-top: var(--space-5, 2rem); }
 @media (max-width: 1000px) { .tw-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 600px) { .tw-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-3, .75rem); } .tw-item span { font-size: .8rem; } }
+
+/* Big 8 Combo banner */
+.big8 { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-8, 3rem); align-items: center; }
+.big8-list { list-style: none; counter-reset: b8; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2, .5rem) var(--space-4, 1.25rem); }
+.big8-list li { counter-increment: b8; display: flex; gap: .6rem; align-items: baseline; font-weight: 600; padding: .5rem 0; border-bottom: 1px solid rgba(128,128,128,.25); }
+.big8-list li::before { content: counter(b8); color: var(--brass); font-weight: 700; min-width: 1.2rem; }
+@media (max-width: 860px) { .big8 { grid-template-columns: 1fr; } }
