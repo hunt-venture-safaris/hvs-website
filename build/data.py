@@ -499,7 +499,7 @@ GALLERY = [
     ('bluesheep-team', 'bluesheep', 'An American hunter and our Shimshal team with a blue sheep', 'Un cazador estadounidense y nuestro equipo de Shimshal con un carnero azul'),
     ('glassing-kkh', 'field', 'Glassing for Himalayan ibex with an Italian hunter', 'Oteando íbices del Himalaya con un cazador italiano'),
     ('ibex-team', 'ibex', 'A Pakistani hunter and the team with a Himalayan ibex in Karambar', 'Un cazador paquistaní y el equipo con un íbice del Himalaya en Karambar'),
-    ('hunza-snow-camp', 'field', 'An American doctor and our team on a winter hunt in the snow, Hunza', 'Un médico estadounidense y nuestro equipo en una cacería de invierno en la nieve, Hunza'),
+    ('hunza-snow-camp', 'field', 'Dr Corry from the USA and our team on a winter hunt in the snow, Hunza', 'El Dr. Corry, de EE. UU., y nuestro equipo en una cacería de invierno en la nieve, Hunza'),
     ('ibex-valley', 'ibex', 'Richard Haykel from Lebanon with his Himalayan ibex in Khyber, Upper Hunza', 'Richard Haykel, de Líbano, con su íbice del Himalaya en Khyber, Alto Hunza'),
     ('team-landcruiser', 'field', 'Preparing for an ibex hunt in Karambar with Mr Umer Kiyani', 'Preparando una cacería de íbice en Karambar con el Sr. Umer Kiyani'),
     ('ibex-scree', 'ibex', 'Mr Deiter from Europe with his Himalayan ibex', 'El Sr. Deiter, de Europa, con su íbice del Himalaya'),
