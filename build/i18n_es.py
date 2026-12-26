@@ -426,7 +426,7 @@ HUNTS_ES = {
         "gallery": [
             ["ibex-hunza-snow", "Un cazador italiano con su íbice del Himalaya en Ghulkin, Alto Hunza"],
             ["ibex-rifle", "El Sr. Aneed Jatoi con su íbice del Himalaya en el coto de KVO, Hunza"],
-            ["ibex-team", "Un cazador paquistaní y el equipo con un íbice del Himalaya en Kurumber"],
+            ["ibex-team", "Un cazador paquistaní y el equipo con un íbice del Himalaya en Karambar"],
             ["ibex-valley", "Richard Haykel, de Líbano, con su íbice del Himalaya en Khyber, Alto Hunza"],
             ["ibex-group", "Cazadores y guías con un íbice del Himalaya bajo las cumbres de Hunza"],
             ["ibex-dark", "Un íbice del Himalaya adulto con su oscuro pelaje de invierno"],
