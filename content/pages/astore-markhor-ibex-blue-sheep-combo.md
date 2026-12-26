@@ -9,8 +9,9 @@ image_alt: American hunters with a blue sheep in the Shimshal Valley
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep
 cta_h2: Ask for your Karakoram Slam plan
 cta_text: "Tell us your dates. We reply with the itinerary, the markhor permit we can secure and the price, usually within 15 minutes on WhatsApp."
-cta_href: /plan-your-hunt/?hunt=astore-markhor
+cta_href: "/plan-your-hunt/?hunt=astore-markhor,himalayan-ibex,blue-sheep&combo=Karakoram%20Slam%20%28Big%203%20North%29"
 cta_label: Enquire about the Karakoram Slam
+book_name: "Karakoram Slam (Big 3 North)"
 ---
 > **In short:** The Karakoram Slam (Big 3 North) puts the three great trophies of Gilgit-Baltistan into one season: **blue sheep** in the Shimshal Valley, **Himalayan ibex** in Upper Hunza and **Astore markhor** in the cliffs of the Indus and Astore valleys. About **five weeks** from Islamabad, starting in November. Priced on request, because the markhor permit is sold at government auction each season.
 

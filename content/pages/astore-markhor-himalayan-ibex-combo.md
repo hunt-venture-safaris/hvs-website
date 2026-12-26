@@ -9,8 +9,9 @@ image_alt: A hunter with a mature Astore markhor in the snow, Gilgit-Baltistan
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep
 cta_h2: Ask for your Big 2 North plan
 cta_text: "Tell us your dates. We reply with the markhor permit we can secure, the itinerary and the price, usually within 15 minutes on WhatsApp."
-cta_href: /plan-your-hunt/?hunt=astore-markhor
+cta_href: "/plan-your-hunt/?hunt=astore-markhor,himalayan-ibex&combo=Big%202%20North%3A%20Astore%20markhor%20and%20Himalayan%20ibex%20combo"
 cta_label: Enquire about the Big 2 North
+book_name: "Big 2 North: Astore markhor and Himalayan ibex combo"
 ---
 > **In short:** The Big 2 North combines the **Astore markhor** and the **Himalayan ibex**, the two signature trophies of the Karakoram, in **one trip of about four weeks** from Islamabad. Both are hunted in Gilgit-Baltistan between mid-November and mid-February, with Gilgit as the base for both. Priced on request, because the markhor permit is sold at government auction each season.
 

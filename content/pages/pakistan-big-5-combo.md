@@ -9,8 +9,9 @@ image_alt: Mr Marwan from Lebanon and our guide with a mature Himalayan ibex in 
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep
 cta_h2: Ask for your Big 5 plan
 cta_text: "Tell us your season and how much time you have. We reply with the itinerary, the permits and the price, usually within 15 minutes on WhatsApp."
-cta_href: /plan-your-hunt/?hunt=not-sure
+cta_href: "/plan-your-hunt/?hunt=astore-markhor,himalayan-ibex,blue-sheep,blanford-urial-sindh-ibex&combo=Pakistan%20Big%205%20Combo"
 cta_label: Enquire about the Big 5 Combo
+book_name: "Pakistan Big 5 Combo"
 ---
 > **In short:** The Big 5 Combo puts Pakistan's best-known trophies into one season: the **Astore markhor**, **Himalayan ibex** and **blue sheep** of the Karakoram, and the **Blandford urial** and **Sindh ibex** of the southern hills. Two ibex (Himalayan and Sindh), a markhor, a wild sheep and the blue sheep, from November to January, with one outfitter and one set of firearm papers.
 

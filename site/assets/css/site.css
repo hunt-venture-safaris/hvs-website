@@ -446,3 +446,5 @@ td { min-width: 140px; }
 .page-media .pk-banner > picture.pk-banner-bg img { max-height: none; border-radius: 0; }
 
 .page-media img[src*="/trophy-"], .page-media img[src*="/banner-"] { max-height: none; aspect-ratio: 12 / 5; }
+
+.page-actions { margin-top: var(--space-5, 1.5rem); display: flex; flex-wrap: wrap; gap: var(--space-3, .75rem); }

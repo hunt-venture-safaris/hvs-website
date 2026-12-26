@@ -9,8 +9,9 @@ image_alt: Jose Madrazo from Spain with his Astore markhor in SKB, Skardu
 related_hunts: astore-markhor, kashmir-markhor, sulaiman-markhor
 cta_h2: Ask for your Markhor Slam plan
 cta_text: "Tell us your season. We reply with the permits we can secure for each markhor, the itinerary and the price, usually within 15 minutes on WhatsApp."
-cta_href: /plan-your-hunt/?hunt=astore-markhor
+cta_href: "/plan-your-hunt/?hunt=astore-markhor,kashmir-markhor,sulaiman-markhor&combo=Pakistan%20Markhor%20Slam%20%28Big%203%20Markhor%29"
 cta_label: Enquire about the Markhor Slam
+book_name: "Pakistan Markhor Slam (Big 3 Markhor)"
 ---
 > **In short:** The Big 3 is a **markhor slam**: the three markhor of Pakistan, Pakistan's national animal, in one plan. **Astore markhor** in Gilgit-Baltistan, **Kashmir markhor** in Chitral and **Sulaiman markhor** in Balochistan, hunted between December and February. Markhor permits are few and are sold at government auction every season, so the Big 3 is priced on request and is often taken over two seasons.
 

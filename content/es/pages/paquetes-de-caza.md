@@ -8,6 +8,10 @@ lede: "Cacerías de trofeo todo incluido desde Islamabad o Karachi: permiso del 
 image: trophy-combinadas
 image_alt: "Cacerías combinadas en Pakistán, Big 2, Big 3, Big 5 y Big 8: markhor de Astore, íbice del Himalaya, íbice de Sind, carnero azul y urial"
 related_hunts: himalayan-ibex, astore-markhor, blanford-urial-sindh-ibex
+book_name: "paquetes"
+book_href: "/es/planificar-caceria/"
+book_label: "Reservar"
+wa_text: "Hola Hunt Venture Safaris, me interesa reservar un paquete de caza."
 ---
 > **En resumen:** Todos los paquetes de Hunt Venture Safaris son todo incluido dentro de Pakistán: permiso de trofeo, licencia provincial, cazador profesional, guías, campamentos, comidas, vuelos interiores o traslados por carretera, documentación del rifle y preparación del trofeo. Los precios empiezan en **26.800 USD** para el íbice del Himalaya. Los paquetes de markhor se cotizan después de la subasta oficial de permisos.
 

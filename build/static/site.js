@@ -49,8 +49,11 @@
   var T = {};
   try { T = JSON.parse(document.getElementById('form-i18n').textContent); } catch (e) {}
   var params = new URLSearchParams(location.search);
-  var pre = params.get('hunt') || params.get('species');
-  if (pre) form.querySelectorAll('input[name="hunt"]').forEach(function (c) { if (c.value === pre) c.checked = true; });
+  var pre = (params.get('hunt') || params.get('species') || '').split(',');
+  form.querySelectorAll('input[name="hunt"]').forEach(function (c) { if (pre.indexOf(c.value) > -1) c.checked = true; });
+  var combo = params.get('combo');
+  var msg = form.querySelector('#message');
+  if (combo && msg && !msg.value) msg.value = (document.documentElement.lang.indexOf('es') === 0 ? 'Me interesa el paquete ' : 'I would like to book the ') + combo.slice(0, 80) + '.';
   var src = params.get('source') || params.get('utm_source');
   if (src) form.querySelector('#source').value = src.slice(0, 40);
 

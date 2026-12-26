@@ -9,8 +9,9 @@ image_alt: "Pakistan Big 8 Combo: markhor, Himalayan ibex, Sindh ibex, blue shee
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep
 cta_h2: Ask for your Big 8 Combo plan
 cta_text: "Tell us your season and how much time you have. We reply with a full itinerary, the permits we can secure and the price, usually within 15 minutes on WhatsApp."
-cta_href: /plan-your-hunt/?hunt=not-sure
+cta_href: "/plan-your-hunt/?hunt=astore-markhor,kashmir-markhor,sulaiman-markhor,himalayan-ibex,blue-sheep,blanford-urial-sindh-ibex,punjab-urial&combo=Pakistan%20Big%208%20Combo"
 cta_label: Enquire about the Big 8 Combo
+book_name: "Pakistan Big 8 Combo"
 ---
 > **In short:** The Big 8 Combo takes you after every mountain trophy Pakistan offers to foreign hunters: **all three markhor** (Astore, Kashmir and Sulaiman), **Himalayan ibex**, **blue sheep**, **Blandford urial**, **Sindh ibex** and **Punjab urial**. One outfitter, one set of firearm papers and one trophy export, planned by Hunt Venture Safaris, licensed in Pakistan since 1996. The price is quoted on request, because markhor permits are allocated at government auction each season.
 

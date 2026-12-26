@@ -657,7 +657,19 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
     related = [s.strip() for s in meta.get("related_hunts", "").split(",") if s.strip() in L.BY]
     rel = "".join(C.hunt_card(L, L.BY[s]) for s in related[:3])
     by = f'<p class="updated">{byline}</p>' if byline else ""
-    html = f'''<div class="wrap page-head">{breadcrumb(L, crumbs)}{heading(eyebrow, meta["h1"], meta.get("lede"), level=1)}{by}</div>{media}
+    book = ""
+    sticky = None
+    if meta.get("book_name"):
+        es = L.code == "es" if hasattr(L, "code") else path.startswith("/es/")
+        bhref = E(meta.get("book_href") or meta["cta_href"])
+        blabel = meta.get("book_label") or "Book this combo"
+        wa = wa_link(meta.get("wa_text") or f"Hello Hunt Venture Safaris, I would like to book the {meta['book_name']}.")
+        walabel = "Pregunte por WhatsApp" if path.startswith("/es/") else "Ask on WhatsApp"
+        book = (f'<div class="hero-actions page-actions"><a class="hvs-btn hvs-btn-primary hvs-btn-lg" href="{bhref}">{E(blabel)}</a>'
+                f'<a class="hvs-btn hvs-btn-secondary hvs-btn-lg" href="{wa}" rel="noopener">{icon("chat")} {walabel}</a></div>')
+        sticky = (f'<div class="sticky-bar"><a class="hvs-btn hvs-btn-primary" href="{bhref}">{E(blabel)}</a>'
+                  f'<a class="hvs-btn hvs-btn-secondary" href="{wa}" rel="noopener">{icon("chat")} WhatsApp</a></div>')
+    html = f'''<div class="wrap page-head">{breadcrumb(L, crumbs)}{heading(eyebrow, meta["h1"], meta.get("lede"), level=1)}{by}{book}</div>{media}
 <section class="band band-tight"><div class="wrap"><div class="prose">{_md_html(body)}</div></div></section>
 {extra_html}
 {section(heading(None, (("Cacerías de este artículo" if ld_type == "NewsArticle" else "Cacerías") if L.LANG == "es" else ("Hunts in this article" if ld_type == "NewsArticle" else "Hunts here")), hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
@@ -675,7 +687,7 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
         ld.append(art)
     ld += _faq_ld(body) + (extra_ld or [])
     og = f"/assets/img/{img}-960.jpg" if img and os.path.exists(os.path.join(ROOT, "assets", "img", f"{img}-960.jpg")) else None
-    write(path, page(L, path=path, title=meta["title"], description=meta.get("description", ""), body=html, ld=ld,
+    write(path, page(L, path=path, title=meta["title"], description=meta.get("description", ""), body=html, ld=ld, sticky=sticky,
                      alt_path=alt_of(L, alternates), alternates=alternates,
                      **({"og_image": og} if og else {})), L.LANG, alternates)
 
