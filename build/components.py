@@ -467,8 +467,7 @@ def pro_section(L):
 def trophy_wall(L):
     es = L.LANG == "es"
     h2 = "Nuestros cazadores y sus trofeos" if es else "Our hunters and their trophies"
-    lede = ("Cazadores de Austria, Alemania, España, Italia, Líbano, Estados Unidos y Pakistán han cazado con nosotros markhor, íbice y carnero azul."
-            if es else "Hunters from Austria, Germany, Spain, Italy, Lebanon, the USA and Pakistan have hunted markhor, ibex and blue sheep with us.")
+    lede = None
     more = "Ver la galería completa" if es else "See the full gallery"
     pro = L.PATHS.get("credentials", "#")
     intro = ('<div class="tw-intro"><p>Todas las cacerías que se muestran abajo las dirigió personalmente Naeem como cazador profesional (PH), '
