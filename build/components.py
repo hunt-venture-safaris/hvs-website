@@ -78,7 +78,7 @@ def footer(L, hunts):
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
-               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
+               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
                (U.get("footer_guide", "Free planning guide (PDF)"), L.PATHS["planguide"]),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)

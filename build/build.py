@@ -646,7 +646,7 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
 <section class="band band-tight"><div class="wrap"><div class="prose">{_md_html(body)}</div></div></section>
 {extra_html}
 {section(heading(None, (("Cacerías de este artículo" if ld_type == "NewsArticle" else "Cacerías") if L.LANG == "es" else ("Hunts in this article" if ld_type == "NewsArticle" else "Hunts here")), hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
-{cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])}'''
+{cta_band(L, meta["cta_h2"], meta["cta_text"], meta.get("cta_href"), meta.get("cta_label")) if meta.get("cta_h2") else cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])}'''
     ld = [breadcrumb_ld(crumbs)]
     if ld_type:
         art = {"@context": "https://schema.org", "@type": ld_type, "headline": meta["h1"], "description": meta.get("description", ""),
