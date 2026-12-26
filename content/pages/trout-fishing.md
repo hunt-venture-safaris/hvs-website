@@ -1,21 +1,37 @@
 ---
 slug: trout-fishing
 title: "Trout Fishing in Gilgit-Baltistan, Pakistan: Guided Fishing Trips | HVS"
-description: "Guided brown trout fishing in Gilgit-Baltistan, Pakistan: rivers and high mountain lakes around Gilgit, Ghizer and Hunza, best seasons, fishing permits and trips that combine with a hunt."
+description: "Guided brown trout fishing in Gilgit-Baltistan, Pakistan: the Ghizer River, Phander, Khukush, Handrap and Khalti lakes, Shandur, and Rama Lake and Kala Pani in Astore. Seasons, permits and trips."
 h1: Trout fishing in Gilgit-Baltistan
-lede: "Brown trout in clear mountain rivers and high lakes below the Karakoram and Hindu Kush. A guided fishing trip on its own, or a few days added to your hunt."
+lede: "Brown trout in the Ghizer River and the high lakes of Ghizer and Astore, from Phander and Handrap to Rama Lake. A guided fishing trip on its own, or a few days added to your hunt."
 image: trout-catch
 image_alt: A morning's catch of brown trout beside a mountain river in Gilgit-Baltistan
 ---
-> **In short:** Gilgit-Baltistan has some of the best wild brown trout fishing in Asia, in snow-fed rivers and high mountain lakes. We organise guided fishing trips from Gilgit, with your fishing permit, transport, guide and camp or guesthouse arranged. The best months are spring and autumn. Prices are on request.
+> **In short:** Gilgit-Baltistan has some of the best wild brown trout fishing in Asia. We fish the **Ghizer Valley**, along the whole Ghizer River and its lakes from Langar and Phander to Shandur, and the lakes and streams of the **Astore Valley**, such as Rama Lake, Dirley Lake and Kala Pani. Your fishing permit, transport, guide and camp or guesthouse are arranged from Gilgit. The best months are spring and autumn. Prices are on request.
 
 ## Where we fish
 
-Brown trout were brought to the rivers of northern Pakistan more than a century ago and now breed wild across Gilgit-Baltistan. We fish the rivers and lakes within reach of our base in Gilgit:
+Brown trout were brought to the rivers of northern Pakistan more than a century ago and now breed wild across Gilgit-Baltistan. We fish two valleys within reach of our base in Gilgit.
 
-- **The Gilgit and Ghizer rivers** and their side streams west of Gilgit, towards the Shandur Pass
-- **High mountain lakes** in the side valleys, where trout feed close to the shore in clear water
-- **Streams in Hunza and Nagar**, easy to combine with a Himalayan ibex hunt in Upper Hunza
+### Ghizer Valley
+
+West of Gilgit, towards the Shandur Pass, the Ghizer River and its lakes are the heart of trout fishing in Pakistan. We fish the river along its whole length, especially:
+
+- **Langar**, high in the valley below Shandur
+- **Phander** and Phander Lake
+- **Khukush Lake**
+- **Handrap Lake**
+- **Khalti Lake** (also spelt Khalte)
+- **Shandur** (Shandoor) and the streams of the pass
+
+### Astore Valley
+
+South of Gilgit, the Astore Valley has many lakes and streams, often with few other anglers:
+
+- **Rama Lake**, below Nanga Parbat
+- **Dirley Lake**
+- **Kala Pani**
+- and more side streams and lakes, chosen for the month and the water
 
 The exact water depends on the month, the snowmelt and how the rivers are running. We choose it a few days before you arrive.
 
@@ -37,13 +53,17 @@ The fishing season is set by the Gilgit-Baltistan Fisheries Department. We check
 
 ## Combine fishing with a hunt
 
-Many hunters bring a rod. A day or two on a trout river fits well before or after a hunt, and companions who don't hunt can fish while you are in the mountains. It works especially well with our [Himalayan ibex hunt](/hunts/himalayan-ibex/) in Hunza and with hunts based in Gilgit. See all our [hunting packages](/hunting-packages/).
+Many hunters bring a rod. A day or two on a trout river fits well before or after a hunt, and companions who don't hunt can fish while you are in the mountains. The Astore Valley lakes sit close to our [Astore markhor hunt](/hunts/astore-markhor/), and the Ghizer Valley is a short drive from Gilgit, the base for our [Himalayan ibex](/hunts/himalayan-ibex/) and [blue sheep](/hunts/blue-sheep/) hunts. See all our [hunting packages](/hunting-packages/).
 
 ## Frequently asked questions
 
 ### Is there trout fishing in Pakistan?
 
 Yes. Gilgit-Baltistan in northern Pakistan has wild brown trout in its rivers and mountain lakes, and smaller numbers of trout are found in Chitral and the valleys of Khyber Pakhtunkhwa.
+
+### Where is the best trout fishing in Pakistan?
+
+The Ghizer Valley in Gilgit-Baltistan, along the Ghizer River and its lakes at Langar, Phander, Khukush, Handrap and Khalti, up to Shandur. The Astore Valley, with Rama Lake, Dirley Lake and Kala Pani, is quieter and just as beautiful.
 
 ### Do I need a licence to fish in Gilgit-Baltistan?
 
