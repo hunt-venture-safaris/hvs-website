@@ -728,7 +728,7 @@ def pages_content():
     pk_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Hunting packages in Pakistan",
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"/hunts/{h['slug']}/", "name": h["name"]} for i, h in enumerate(EN.HUNTS)]}
     rich_page("/hunting-packages/", meta, body, [home, ("Hunts", "/hunts/"), ("Hunting packages", None)], ld_type="WebPage", extra_ld=[pk_ld],
-              extra_html=C.combos_band(EN, label="combos-pk-h", h2="Big 2, Big 3, Big 5 and Big 8"))
+              extra_html=C.combos_band(EN, label="combos-pk-h", h2="Big 2, Big 3, Big 5 and Big 8 hunting packages"))
     # trout fishing
     meta, body = parse_front(open(os.path.join(cdir, "pages", "trout-fishing.md")).read())
     pics = [("trout-drying", "Brown trout drying on a line beside a mountain lake, Gilgit-Baltistan"),
@@ -751,6 +751,8 @@ def pages_content():
             "offers": {"@type": "Offer", "description": "Price on request (markhor permits are allocated at government auction each season)", "url": SITE + "/pakistan-big-8-combo/", "seller": {"@id": C.ORG_ID}}}
     rich_page("/pakistan-big-8-combo/", meta, body, [home, ("Packages", "/hunting-packages/"), ("Big 8 Combo", None)], ld_type="WebPage", extra_ld=[big8])
     for slug, crumb, legs, img in [
+        ("astore-markhor-himalayan-ibex-combo", "Big 2 North", [("Himalayan ibex", "Upper Hunza"), ("Astore markhor", "Gilgit-Baltistan")], "markhor-snow"),
+        ("astore-markhor-ibex-blue-sheep-combo", "Big 3 North: Karakoram Slam", [("Blue sheep", "Shimshal Valley, Hunza"), ("Himalayan ibex", "Upper Hunza"), ("Astore markhor", "Gilgit-Baltistan")], "bluesheep-shimshal"),
         ("pakistan-markhor-slam", "Big 3: Markhor Slam", [("Astore markhor", "Gilgit-Baltistan"), ("Kashmir markhor", "Chitral"), ("Sulaiman markhor", "Torghar, Balochistan")], "gallery-06"),
         ("pakistan-big-5-combo", "Big 5 Combo", [("Blue sheep", "Shimshal Valley, Hunza"), ("Himalayan ibex", "Upper Hunza"), ("Astore markhor", "Gilgit-Baltistan"), ("Blandford urial", "Dureji"), ("Sindh ibex", "Dureji")], "ibex-snowpeaks")]:
         meta, body = parse_front(open(os.path.join(cdir, "pages", f"{slug}.md")).read())
@@ -848,7 +850,7 @@ def pages_content_es():
         else:
             crumbs = [home, (meta["h1"], None)]
         rich_page(path, meta, body, crumbs, ld_type="WebPage", extra_ld=extra, L=ES,
-                  extra_html=C.combos_band(ES, label="combos-pk-h", h2="Big 2, Big 3, Big 5 y Big 8") if meta["slug"] == "paquetes-de-caza" else "")
+                  extra_html=C.combos_band(ES, label="combos-pk-h", h2="Paquetes Big 2, Big 3, Big 5 y Big 8") if meta["slug"] == "paquetes-de-caza" else "")
     guides = []
     for f in glob.glob(os.path.join(cdir, "guias", "*.md")):
         meta, body = parse_front(open(f).read())

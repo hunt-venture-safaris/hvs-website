@@ -2,7 +2,7 @@
 slug: pakistan-markhor-slam
 title: "Pakistan Markhor Slam (Big 3): Astore, Kashmir & Sulaiman Hunt"
 description: "The Big 3 Markhor Slam: hunt all three markhor of Pakistan, Astore (flare-horned), Kashmir and Sulaiman (straight-horned), with one licensed outfitter. Seasons, permits and itinerary."
-h1: "Big 3: the Pakistan Markhor Slam"
+h1: "Big 3 Markhor: the Pakistan Markhor Slam"
 lede: "All three markhor of Pakistan with one licensed outfitter: the Astore (flare-horned) markhor of Gilgit-Baltistan, the Kashmir markhor of Chitral and the straight-horned Sulaiman markhor of Balochistan."
 image: gallery-06
 image_alt: Jose Madrazo from Spain with his Astore markhor in SKB, Skardu

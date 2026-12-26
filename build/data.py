@@ -28,9 +28,13 @@ COMPANY = {
 
 # Signature combination packages: (key, badge, name EN, name ES, species EN, species ES, path, image, price)
 COMBOS = [
-    ("big2", "Big 2", "Sindh Ibex & Blandford Urial Combo", "Combinado íbice de Sind y urial de Blanford",
+    ("big2s", "Big 2 South", "Sindh Ibex & Blandford Urial Combo", "Combinado íbice de Sind y urial de Blanford",
      "Blandford urial · Sindh ibex", "Urial de Blanford · íbice de Sind", "/hunts/blanford-urial-sindh-ibex/", "sindh-ibex-hunter", "from US$61,000"),
-    ("big3", "Big 3", "Pakistan Markhor Slam", "Slam de markhor de Pakistán",
+    ("big2n", "Big 2 North", "Astore Markhor & Himalayan Ibex Combo", "Combinado markhor de Astore e íbice del Himalaya",
+     "Astore markhor · Himalayan ibex", "Markhor de Astore · íbice del Himalaya", "/astore-markhor-himalayan-ibex-combo/", "markhor-snow", "on request"),
+    ("big3n", "Big 3 North", "Karakoram Slam", "Slam del Karakórum",
+     "Astore markhor · Himalayan ibex · blue sheep", "Markhor de Astore · íbice del Himalaya · carnero azul", "/astore-markhor-ibex-blue-sheep-combo/", "bluesheep-shimshal", "on request"),
+    ("big3", "Big 3 Markhor", "Pakistan Markhor Slam", "Slam de markhor de Pakistán",
      "Astore · Kashmir · Sulaiman markhor", "Markhor de Astore · de Cachemira · de Suleiman", "/pakistan-markhor-slam/", "gallery-06", "on request"),
     ("big5", "Big 5", "Pakistan Big 5 Combo", "Big 5 de Pakistán",
      "Astore markhor · Himalayan ibex · blue sheep · Blandford urial · Sindh ibex", "Markhor de Astore · íbice del Himalaya · carnero azul · urial de Blanford · íbice de Sind",

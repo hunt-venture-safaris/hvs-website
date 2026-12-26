@@ -31,7 +31,7 @@ cta_label: Enquire about the Big 5 Combo
 3. **Astore markhor** in Gilgit-Baltistan, with up to fifteen hunting days.
 4. **December or January: Blandford urial and Sindh ibex** in Dureji, three hours by road from Karachi.
 
-The whole combo takes **about six weeks** from Islamabad. If you have less time, take the three northern trophies in one trip and the southern pair (our [Big 2](/hunts/blanford-urial-sindh-ibex/)) in another.
+The whole combo takes **about six weeks** from Islamabad. If you have less time, take the three northern trophies in one trip and the southern pair (our [Big 2 South](/hunts/blanford-urial-sindh-ibex/)) in another.
 
 ## Why this combination
 

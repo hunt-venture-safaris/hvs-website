@@ -488,8 +488,8 @@ def trophy_wall(L):
 def combos_band(L, label="combos-h", h2=None, eyebrow=True):
     es = L.LANG == "es"
     h2 = h2 or ("Paquetes combinados de caza en Pakistán" if es else "Combination hunting packages")
-    lede = ("Big 2, Big 3, Big 5 y Big 8: varias especies en un solo viaje, con un único organizador, un solo juego de papeles del rifle y una sola exportación de trofeos."
-            if es else "Big 2, Big 3, Big 5 and Big 8: several species in one trip, with one outfitter, one set of firearm papers and one trophy export.")
+    lede = ("Big 2, Big 3, Big 5 y Big 8, en el norte y en el sur: varias especies en un solo viaje, con un único organizador, un solo juego de papeles del rifle y una sola exportación de trofeos."
+            if es else "Big 2, Big 3, Big 5 and Big 8, north and south: several species in one trip, with one outfitter, one set of firearm papers and one trophy export.")
     cards = []
     for k, badge, n_en, n_es, s_en, s_es, href, img, price in COMBOS:
         name, sp = (n_es, s_es) if es else (n_en, s_en)

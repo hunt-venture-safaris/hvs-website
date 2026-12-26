@@ -27,12 +27,14 @@ A non-hunting companion joins any package for US$5,000.
 
 ## Combination hunting packages: Big 2, Big 3, Big 5 and Big 8
 
-Combining species saves on international flights, firearm papers and travel days. Our four signature combos:
+Combining species saves on international flights, firearm papers and travel days. Our signature combos:
 
 | Package | Trophies | Season | Price |
 |---|---|---|---|
-| **[Big 2: Sindh ibex & Blandford urial combo](/hunts/blanford-urial-sindh-ibex/)** | Blandford urial, Sindh ibex | Dec – Jan, 9 days from Karachi | from US$61,000 |
-| **[Big 3: Pakistan Markhor Slam](/pakistan-markhor-slam/)** | Astore, Kashmir and Sulaiman markhor | Dec – Feb, about 6 weeks | on request |
+| **[Big 2 South: Sindh ibex & Blandford urial combo](/hunts/blanford-urial-sindh-ibex/)** | Blandford urial, Sindh ibex | Dec – Jan, 9 days from Karachi | from US$61,000 |
+| **[Big 2 North: Astore markhor & Himalayan ibex combo](/astore-markhor-himalayan-ibex-combo/)** | Astore markhor, Himalayan ibex | Mid Nov – mid Feb, about 4 weeks | on request |
+| **[Big 3 North: Karakoram Slam](/astore-markhor-ibex-blue-sheep-combo/)** | Astore markhor, Himalayan ibex, blue sheep | From November, about 5 weeks | on request |
+| **[Big 3 Markhor: Pakistan Markhor Slam](/pakistan-markhor-slam/)** | Astore, Kashmir and Sulaiman markhor | Dec – Feb, about 6 weeks | on request |
 | **[Big 5 Combo](/pakistan-big-5-combo/)** | Astore markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex | Nov – Jan, about 6 weeks | on request |
 | **[Big 8 Combo](/pakistan-big-8-combo/)** | All three markhor, Himalayan and Sindh ibex, blue sheep, Blandford and Punjab urial | Nov – Feb, in two parts | on request |
 
@@ -41,7 +43,6 @@ Other popular pairs:
 | Combination | Why it works | Price |
 |---|---|---|
 | Himalayan ibex + blue sheep | The Hunza double: Upper Hunza and Shimshal are neighbours | on request |
-| Astore markhor + Himalayan ibex | Pakistan's two great Karakoram trophies in one trip | on request |
 | Himalayan ibex + Sindh ibex | Two ibex species, north and south, in one season | on request |
 | Any markhor + Punjab urial | The Salt Range is a short drive from Islamabad | on request |
 
