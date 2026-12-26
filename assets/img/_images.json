@@ -595,7 +595,7 @@
    1000
   ]
  },
- "banner-big8": {
+ "trophy-big8": {
   "w": 2400,
   "h": 1000,
   "sizes": [
@@ -605,7 +605,7 @@
    2400
   ]
  },
- "banner-packages": {
+ "trophy-combos": {
   "w": 2400,
   "h": 1000,
   "sizes": [
@@ -615,7 +615,7 @@
    2400
   ]
  },
- "banner-paquetes": {
+ "trophy-combinadas": {
   "w": 2400,
   "h": 1000,
   "sizes": [

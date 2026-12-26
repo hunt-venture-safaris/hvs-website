@@ -4,7 +4,7 @@ title: "Pakistan Big 8 Combo Hunt: 3 Markhor, Ibex, Blue Sheep & Urial | HVS"
 description: "The Pakistan Big 8 Combo: hunt all three markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex and Punjab urial with one licensed outfitter. Itinerary, seasons and permits."
 h1: Pakistan Big 8 Combo hunt
 lede: "All eight of Pakistan's great mountain trophies with one licensed outfitter: Astore, Kashmir and Sulaiman markhor, Himalayan ibex, blue sheep, Blandford urial, Sindh ibex and Punjab urial."
-image: banner-big8
+image: trophy-big8
 image_alt: "Pakistan Big 8 Combo: markhor, Himalayan ibex, Sindh ibex, blue sheep and urial trophies"
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep
 cta_h2: Ask for your Big 8 Combo plan

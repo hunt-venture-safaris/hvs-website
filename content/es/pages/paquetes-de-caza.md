@@ -5,7 +5,7 @@ title: "Paquetes de caza en Pakistán 2027–28: cacerías de trofeo todo inclui
 description: "Paquetes de caza todo incluido en Pakistán para 2027–28: markhor, íbice del Himalaya, carnero azul, íbice de Sind y urial, por especie o combinados, con precios, días y lo que incluye."
 h1: Paquetes de caza en Pakistán
 lede: "Cacerías de trofeo todo incluido desde Islamabad o Karachi: permiso del gobierno, licencia, guías, campamentos, comidas y transporte interior incluidos. Elija una sola especie o combine dos o más en un mismo viaje."
-image: banner-paquetes
+image: trophy-combinadas
 image_alt: "Cacerías combinadas en Pakistán, Big 2, Big 3, Big 5 y Big 8: markhor de Astore, íbice del Himalaya, íbice de Sind, carnero azul y urial"
 related_hunts: himalayan-ibex, astore-markhor, blanford-urial-sindh-ibex
 ---

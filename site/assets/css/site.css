@@ -445,4 +445,4 @@ td { min-width: 140px; }
 .pk-banner > picture.pk-banner-bg img { position: absolute; inset: 0; width: 100% !important; height: 100% !important; max-width: none; object-fit: cover; }
 .page-media .pk-banner > picture.pk-banner-bg img { max-height: none; border-radius: 0; }
 
-.page-media img[src*="/banner-"] { max-height: none; aspect-ratio: 12 / 5; }
+.page-media img[src*="/trophy-"], .page-media img[src*="/banner-"] { max-height: none; aspect-ratio: 12 / 5; }
