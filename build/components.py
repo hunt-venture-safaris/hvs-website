@@ -1,6 +1,6 @@
 """Layout and components for huntventuresafaris.com, using the HVS design system classes."""
 import html, json, datetime
-from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES, MEMBERSHIPS, REGISTRATIONS
+from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES, MEMBERSHIPS, REGISTRATIONS, TROPHY_WALL
 
 E = html.escape
 YEAR = datetime.date.today().year
@@ -447,8 +447,8 @@ def pro_section(L):
         "reg_h": "Licenciados, registrados y miembros de SCI" if es else "Licensed, registered and SCI members",
         "about": "Conozca al equipo (EN)" if es else "Meet the team",
         "cred": "Verifique nuestras credenciales" if es else "Check our credentials",
-        "alt": ("Naeem Ud Din, cazador profesional de Hunt Venture Safaris, con los cuernos de un markhor trofeo en Gilgit"
-                if es else "Naeem Ud Din, professional hunter at Hunt Venture Safaris, holding the horns of a trophy markhor in Gilgit"),
+        "alt": ("Naeem Ud Din, cazador profesional de Hunt Venture Safaris, con los cuernos del markhor de Astore cazado por Peter Kaindl, de Austria"
+                if es else "Naeem Ud Din, professional hunter at Hunt Venture Safaris, holding the horns of the Astore markhor hunted by Peter Kaindl from Austria"),
     }
     regs = "".join(f'<li><b>{E(r[1] if es else r[0])}</b><span>{E(r[3] if es else r[2])}</span></li>' for r in REGISTRATIONS)
     return section(f'''<div class="pro">
@@ -462,3 +462,24 @@ def pro_section(L):
     <p class="pro-actions"><a class="hvs-btn hvs-btn-secondary" href="{about}#naeem-ud-din">{E(t["about"])}</a> <a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["credentials"]}">{E(t["cred"])} {icon("arrow")}</a></p>
   </div>
 </div>''', cls="band-deep", label="pro-h")
+
+
+def trophy_wall(L):
+    es = L.LANG == "es"
+    h2 = "Nuestros cazadores y sus trofeos" if es else "Our hunters and their trophies"
+    lede = ("Cazadores de Austria, Alemania, España, Italia, Líbano, Estados Unidos y Pakistán han cazado con nosotros markhor, íbice y carnero azul."
+            if es else "Hunters from Austria, Germany, Spain, Italy, Lebanon, the USA and Pakistan have hunted markhor, ibex and blue sheep with us.")
+    more = "Ver la galería completa" if es else "See the full gallery"
+    figs = []
+    for img, who, c_en, c_es, s_en, s_es, place in TROPHY_WALL:
+        sp, co = (s_es, c_es) if es else (s_en, c_en)
+        if who == "American hunter":
+            who = "Cazador estadounidense" if es else who
+        if es:
+            alt = f"{sp} cazado por {who}" + ("" if who.startswith("Cazador") else f", de {co},") + f" en {place}"
+        else:
+            alt = f"{sp} hunted by " + ("an American hunter" if who == "American hunter" else f"{who} from {co}") + f" in {place}"
+        figs.append(f'<figure class="tw-item">{picture(img, alt, "(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw")}'
+                    f'<figcaption><b>{E(sp)}</b><span>{E(who)} · {E(co)}</span><span class="tw-place">{E(place)}</span></figcaption></figure>')
+    return section(heading("Trofeos" if es else "Trophies", h2, lede, hid="tw-h") + f'<div class="tw-grid">{"".join(figs)}</div>'
+                   + f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">{E(more)} {icon("arrow")}</a></p>', label="tw-h")

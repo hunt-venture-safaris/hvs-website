@@ -389,3 +389,15 @@ td { min-width: 140px; }
 .pro-reg span { font-size: .85rem; opacity: .8; }
 .pro-actions { display: flex; flex-wrap: wrap; gap: var(--space-3, 1rem); align-items: center; }
 @media (max-width: 860px) { .pro { grid-template-columns: 1fr; } .pro-photo { max-width: 420px; margin: 0 auto; } .pro-reg { grid-template-columns: 1fr; } }
+
+/* Home: trophy wall */
+.tw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4, 1.25rem); }
+.tw-item { margin: 0; }
+.tw-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: var(--radius, 8px); }
+.tw-item figcaption { display: flex; flex-direction: column; padding-top: var(--space-2, .5rem); line-height: 1.35; }
+.tw-item b { font-size: 1rem; }
+.tw-item span { font-size: .9rem; }
+.tw-place { opacity: .7; }
+.tw-more { text-align: center; margin-top: var(--space-5, 2rem); }
+@media (max-width: 1000px) { .tw-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .tw-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-3, .75rem); } .tw-item span { font-size: .8rem; } }
