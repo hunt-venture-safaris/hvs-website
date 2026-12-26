@@ -448,3 +448,11 @@ td { min-width: 140px; }
 .page-media img[src*="/trophy-"], .page-media img[src*="/banner-"] { max-height: none; aspect-ratio: 12 / 5; }
 
 .page-actions { margin-top: var(--space-5, 1.5rem); display: flex; flex-wrap: wrap; gap: var(--space-3, .75rem); }
+/* combo cards sit on the dark band: give the white card its own dark text */
+.combo-card { background: #fff; color: #2b2f2a; }
+.combo-card .combo-body h3 { color: #1b1f1b; }
+.combo-card .combo-body p { color: #4a4f47; }
+.combo-card .combo-price { color: #1b1f1b; }
+.combo-card .combo-more { color: #735824; }
+.combo-card .combo-badge { background: #735824; color: #fff; }
+.combo-card .combo-link:focus-visible { outline: 3px solid #C9A45C; outline-offset: 2px; }
