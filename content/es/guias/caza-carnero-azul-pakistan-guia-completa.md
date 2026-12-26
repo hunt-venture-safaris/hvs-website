@@ -7,8 +7,8 @@ h1: "Caza del carnero azul en Pakistán: la guía completa"
 lede: "Cazar el carnero azul en Pakistán es una verdadera expedición: dos días de caminata hasta el valle de Shimshal, junto a la frontera china, y un campamento alto a hasta 4.500 m. Aquí tiene todo lo que debe saber antes de ir."
 date: 2026-12-24
 pin: "4"
-image: bluesheep-peak
-image_alt: Territorio del carnero azul en la alta montaña de Hunza
+image: bluesheep-team
+image_alt: El equipo de caza y los guías de Shimshal con un carnero azul, Hunza
 related_hunts: blue-sheep, himalayan-ibex, astore-markhor
 ---
 > **En resumen:** El carnero azul (bharal) se caza legalmente en el valle de Shimshal, en Hunza, Gilgit-Baltistán, con uno de los solo 14 permisos que se subastan cada año. Los permisos de 2026–27 tenían un precio de salida de 25.000 USD. Nuestra expedición de 15 días cuesta **desde 57.400 USD**, permiso incluido. Los mejores meses son noviembre, marzo y abril.

@@ -544,6 +544,17 @@ def page_about():
   </div>
 </div></section>'''
 
+    road = section(f'''<div class="about-intro about-intro-center">
+  <span class="hvs-eyebrow">On the road</span>
+  <h2 id="road-h">Our own team, from the airport to the mountain</h2>
+  <p>Our 4x4s, drivers and guides meet you in Gilgit and stay with you for the whole hunt, along the Karakoram Highway and up into the hunting valleys.</p>
+</div>
+<div class="photo-row">
+  <figure>{picture("team-karakoram", "Our team and hunters with a 4x4 on the road to the hunting area in the Karakoram", "(max-width: 860px) 100vw, 33vw")}</figure>
+  <figure>{picture("team-landcruiser", "Our Land Cruiser and hunting team in the mountains of Gilgit-Baltistan", "(max-width: 860px) 100vw, 33vw")}</figure>
+  <figure>{picture("glassing-kkh", "Glassing for ibex with a spotting scope beside the Karakoram Highway", "(max-width: 860px) 100vw, 33vw")}</figure>
+</div>''', label="road-h")
+
     mission = bleed("hero-karakoram", "", f'''<div class="bleed-mission">
   <span class="hvs-eyebrow">Our approach</span>
   <h2>Hunting that keeps the mountains wild</h2>
@@ -581,7 +592,7 @@ def page_about():
   </div>
 </div></section>'''
 
-    body = hero + who + stats + team + mid_cta + work + mission + where + licensed + cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])
+    body = hero + who + stats + team + mid_cta + work + road + mission + where + licensed + cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])
     ld = [breadcrumb_ld(crumbs),
           {"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/about/", "name": "About Hunt Venture Safaris", "about": {"@id": C.ORG_ID}},
           C.org_ld(), {"@context": "https://schema.org", "@graph": [C.person_ld(m, full=True) for m in TEAM]}]
@@ -666,6 +677,16 @@ def pages_content():
     pk_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Hunting packages in Pakistan",
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"/hunts/{h['slug']}/", "name": h["name"]} for i, h in enumerate(EN.HUNTS)]}
     rich_page("/hunting-packages/", meta, body, [home, ("Hunts", "/hunts/"), ("Hunting packages", None)], ld_type="WebPage", extra_ld=[pk_ld])
+    # trout fishing
+    meta, body = parse_front(open(os.path.join(cdir, "pages", "trout-fishing.md")).read())
+    pics = [("trout-drying", "Brown trout drying on a line beside a mountain lake, Gilgit-Baltistan"),
+            ("trout-haul", "A day's catch of wild brown trout from a Gilgit-Baltistan river"),
+            ("trout-snow", "Brown trout on fresh snow after an early-spring fishing day")]
+    row = section('<div class="photo-row">' + "".join(f'<figure>{picture(n, a, "(max-width: 860px) 100vw, 33vw")}</figure>' for n, a in pics) + '</div>', cls="band-tight")
+    trip = {"@context": "https://schema.org", "@type": "TouristTrip", "name": "Guided trout fishing in Gilgit-Baltistan",
+            "description": meta["description"], "touristType": "Anglers", "provider": {"@id": C.ORG_ID},
+            "itinerary": {"@type": "Place", "name": "Gilgit-Baltistan, Pakistan"}}
+    rich_page("/trout-fishing/", meta, body, [home, ("Trout fishing", None)], ld_type="WebPage", extra_ld=[trip], extra_html=row)
     # regions
     hub = ("Hunting in Pakistan", "/hunting-in-pakistan/")
     regions = []

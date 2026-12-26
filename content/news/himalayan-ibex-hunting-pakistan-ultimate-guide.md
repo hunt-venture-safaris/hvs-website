@@ -6,8 +6,8 @@ h1: "Himalayan ibex hunting in Pakistan: the ultimate guide"
 lede: "The Himalayan ibex is the most popular mountain hunt in Pakistan, and the best value. This guide covers where to hunt, permits and prices, the best season, what to expect on the mountain and how to book."
 date: 2026-12-17
 pin: "4"
-image: ibex-hunza
-image_alt: Hunters with a Himalayan ibex trophy in Hunza, Gilgit-Baltistan
+image: ibex-rifle
+image_alt: A hunter and our guide with a Himalayan ibex in Hunza, Gilgit-Baltistan
 related_hunts: himalayan-ibex, blue-sheep, astore-markhor
 ---
 > **In short:** Himalayan ibex are hunted legally in the community-controlled hunting areas of Gilgit-Baltistan with a government trophy permit. Around 100 permits are auctioned each autumn; prime-area permits sold for US$11,500–13,200 for 2026–27. Our 10-day hunt in Upper Hunza costs from **US$26,800**, permit included. The best time is mid-November to mid-February.

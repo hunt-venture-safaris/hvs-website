@@ -6,8 +6,8 @@ h1: "Blue sheep hunting in Pakistan: the ultimate guide"
 lede: "Blue sheep hunting in Pakistan means a true expedition: a two-day trek into the Shimshal Valley near the Chinese border and a high camp at up to 4,500 m. Here is everything you need to know before you go."
 date: 2026-12-17
 pin: "4"
-image: bluesheep-peak
-image_alt: Blue sheep hunting country in the high mountains of Hunza
+image: bluesheep-team
+image_alt: The hunting team and Shimshal guides with a blue sheep ram, Hunza
 related_hunts: blue-sheep, himalayan-ibex, astore-markhor
 ---
 > **In short:** Blue sheep (bharal) are hunted legally in the Shimshal Valley of Hunza, Gilgit-Baltistan, with one of only 14 permits auctioned each year. 2026–27 permits had a base price of US$25,000. Our 15-day expedition costs from **US$57,400**, permit included. The best months are November, March and April.

@@ -7,8 +7,8 @@ h1: "Caza del íbice del Himalaya en Pakistán: la guía completa"
 lede: "El íbice del Himalaya es la cacería de montaña más popular de Pakistán y la de mejor relación calidad-precio. Esta guía cubre dónde cazar, permisos y precios, la mejor época, qué esperar en la montaña y cómo reservar."
 date: 2026-12-24
 pin: "4"
-image: ibex-hunza
-image_alt: Cazadores con un trofeo de íbice del Himalaya en Hunza, Gilgit-Baltistán
+image: ibex-rifle
+image_alt: Un cazador y nuestro guía con un íbice del Himalaya en Hunza, Gilgit-Baltistán
 related_hunts: himalayan-ibex, blue-sheep, astore-markhor
 ---
 > **En resumen:** El íbice del Himalaya se caza legalmente en las zonas de caza comunitarias de Gilgit-Baltistán con un permiso de trofeo del gobierno. Cada otoño se subastan unos 100 permisos; los de las mejores zonas se vendieron por 11.500–13.200 USD para 2026–27. Nuestra cacería de 10 días en el Alto Hunza cuesta **desde 26.800 USD**, permiso incluido. La mejor época va de mediados de noviembre a mediados de febrero.

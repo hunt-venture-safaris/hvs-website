@@ -63,7 +63,7 @@ Read our full [booking terms](/plan-your-hunt/#terms) and how to [check our lice
 
 ## Non-hunting tours and expeditions
 
-Companions and families can join our [tours and expeditions](/tours-and-expeditions/) in northern Pakistan while you hunt.
+Companions and families can join our [tours and expeditions](/tours-and-expeditions/) in northern Pakistan while you hunt, or spend a day or two [trout fishing in Gilgit-Baltistan](/trout-fishing/).
 
 ## Frequently asked questions
 
