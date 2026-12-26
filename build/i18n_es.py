@@ -308,7 +308,7 @@ HUNTS_ES = {
         "route": "De Islamabad a Islamabad",
         "permit": "un markhor de Cachemira",
         "img_alt": "Naeem Ud Din con un cazador y un markhor de Cachemira en Chitral",
-        "gallery": [["gallery-07", "Rudolf Humme, de Alemania, con su markhor de Cachemira (Chitral) en Chitral"], ["gallery-02", "Naeem Ud Din con un markhor de Cachemira en Chitral, cazado por un cazador alemán"]],
+        "gallery": [["kashmir-markhor-marwan", "El Sr. Marwan, de Líbano, con su markhor de Cachemira en Chitral"], ["gallery-07", "Rudolf Humme, de Alemania, con su markhor de Cachemira (Chitral) en Chitral"], ["gallery-02", "Naeem Ud Din con un markhor de Cachemira en Chitral, cazado por un cazador alemán"]],
         "summary": "El markhor de cuernos abiertos de Chitral, cazado en las laderas de encinar sobre el río Chitral durante el celo invernal.",
         "card": "Cuernos muy retorcidos y abiertos: el markhor de Chitral, en Toshi Shasha y Gehrait.",
         "terrain": "El markhor de Cachemira vive en cortados y laderas cubiertas de encinas en el Bajo Chitral. En invierno baja a unos 1.500–2.500 m: los recechos empiezan cerca del valle, pero suben con fuerte pendiente.",
@@ -384,6 +384,7 @@ HUNTS_ES = {
         "img_alt": "Un cazador con un markhor de Astore adulto en la nieve, Gilgit-Baltistán",
         "gallery": [
             ["astore-markhor-bunji", "Peter Kaindl y su hijo Mathias Kaindl, de Austria, con un markhor de Astore en Shaitan Nala, Bunji"],
+            ["astore-markhor-nogareda", "David Nogareda, de España, con su markhor de Astore en Shaitan Nala, Bunji"],
             ["gallery-06", "Jose Madrazo, de España, con su markhor de Astore en SKB, Skardu"],
             ["gallery-01", "Peter Kaindl, de Austria, con su markhor de Astore en el valle de Haramosh"],
             ["gallery-03", "Naeem Ud Din con un markhor de Astore"],

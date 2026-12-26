@@ -578,5 +578,21 @@
    480,
    900
   ]
+ },
+ "astore-markhor-nogareda": {
+  "w": 350,
+  "h": 340,
+  "sizes": [
+   350
+  ]
+ },
+ "kashmir-markhor-marwan": {
+  "w": 1000,
+  "h": 549,
+  "sizes": [
+   480,
+   960,
+   1000
+  ]
  }
 }

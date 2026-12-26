@@ -29,13 +29,13 @@ COMPANY = {
 # Home page trophy wall: (image, hunter, country EN, country ES, species EN, species ES, place)
 TROPHY_WALL = [
     ("astore-markhor-bunji", "Peter & Mathias Kaindl", "Austria", "Austria", "Astore markhor", "Markhor de Astore", "Bunji"),
-    ("ibex-snowpeaks", "Marwan", "Lebanon", "Líbano", "Himalayan ibex", "Íbice del Himalaya", "KVO, Hunza"),
+    ("kashmir-markhor-marwan", "Marwan", "Lebanon", "Líbano", "Kashmir markhor", "Markhor de Cachemira", "Chitral"),
     ("bluesheep-trophy", "American hunter", "USA", "EE. UU.", "Blue sheep", "Carnero azul", "Shimshal"),
+    ("ibex-hunza-snow", "Roberto", "Italy", "Italia", "Himalayan ibex", "Íbice del Himalaya", "Ghulkin, Hunza"),
     ("gallery-06", "Jose Madrazo", "Spain", "España", "Astore markhor", "Markhor de Astore", "SKB, Skardu"),
     ("gallery-10", "Garry Rigotti", "USA", "EE. UU.", "Himalayan ibex", "Íbice del Himalaya", "Karambar"),
     ("gallery-07", "Rudolf Humme", "Germany", "Alemania", "Kashmir markhor", "Markhor de Cachemira", "Chitral"),
-    ("gallery-17", "Peter Kaindl", "Austria", "Austria", "Blue sheep", "Carnero azul", "Shimshal"),
-    ("gallery-09", "Gonzalo", "Spain", "España", "Himalayan ibex", "Íbice del Himalaya", "Karambar"),
+    ("astore-markhor-nogareda", "David Nogareda", "Spain", "España", "Astore markhor", "Markhor de Astore", "Shaitan Nala, Bunji"),
 ]
 
 # Memberships and registrations (stated by the company, Dec 2026).
@@ -215,6 +215,7 @@ HUNTS = [
         "img": "markhor-snow", "img_alt": "A hunter with a mature Astore markhor in the snow, Gilgit-Baltistan",
         "gallery": [
                     ("astore-markhor-bunji", "Peter Kaindl and his son Mathias Kaindl from Austria with an Astore markhor in Shaitan Nala, Bunji"),
+                    ("astore-markhor-nogareda", "David Nogareda from Spain with his Astore markhor in Shaitan Nala, Bunji"),
                     ("gallery-06", "Jose Madrazo from Spain with his Astore markhor in SKB, Skardu"),
                     ("gallery-01", "Peter Kaindl from Austria with his Astore markhor in the Haramosh Valley"),
                     ("gallery-03", "Naeem Ud Din with an Astore markhor"),
@@ -258,7 +259,7 @@ HUNTS = [
         "extras": {"airport": "", "base": "Chitral", "flights": "Islamabad – Chitral flight or 4x4 road transfer (private helicopter on request)",
                    "guide": "Licensed mountain guide and professional hunter"},
         "img": "kashmir-markhor-chitral", "img_alt": "Naeem Ud Din with a hunter and a Kashmir markhor in Chitral",
-        "gallery": [("gallery-07", "Rudolf Humme from Germany with his Kashmir (Chitral) markhor in Chitral"), ("gallery-02", "Naeem Ud Din with a Kashmir markhor in Chitral, hunted by a German hunter")],
+        "gallery": [("kashmir-markhor-marwan", "Mr Marwan from Lebanon with his Kashmir markhor in Chitral"), ("gallery-07", "Rudolf Humme from Germany with his Kashmir (Chitral) markhor in Chitral"), ("gallery-02", "Naeem Ud Din with a Kashmir markhor in Chitral, hunted by a German hunter")],
         "summary": "The flare-horned markhor of Chitral, hunted on steep oak-covered slopes above the Chitral River in the winter rut.",
         "card": "Tightly twisted, flaring horns: the markhor of Chitral, hunted in Toshi Shasha and Gehrait.",
         "terrain": "Kashmir markhor live on steep cliffs and oak-covered slopes in Lower Chitral. In winter they come down to roughly 1,500–2,500 m, so stalks start close to the valley but climb steeply.",
@@ -492,6 +493,8 @@ GALLERY = [
     ('ibex-snowpeaks', 'ibex', 'Mr Marwan from Lebanon with his Himalayan ibex in the KVO conservancy, Hunza', 'El Sr. Marwan, de Líbano, con su íbice del Himalaya en el coto de KVO, Hunza'),
     ('bluesheep-shimshal', 'bluesheep', 'American hunters with a blue sheep in the Shimshal Valley', 'Cazadores estadounidenses con un carnero azul en el valle de Shimshal'),
     ('astore-markhor-bunji', 'markhor', 'Peter Kaindl and his son Mathias Kaindl from Austria with an Astore markhor in Shaitan Nala, Bunji', 'Peter Kaindl y su hijo Mathias Kaindl, de Austria, con un markhor de Astore en Shaitan Nala, Bunji'),
+    ('kashmir-markhor-marwan', 'markhor', 'Mr Marwan from Lebanon with his Kashmir markhor in Chitral', 'El Sr. Marwan, de Líbano, con su markhor de Cachemira en Chitral'),
+    ('astore-markhor-nogareda', 'markhor', 'David Nogareda from Spain with his Astore markhor in Shaitan Nala, Bunji', 'David Nogareda, de España, con su markhor de Astore en Shaitan Nala, Bunji'),
     ('ibex-hunza-snow', 'ibex', 'Roberto from Italy with his Himalayan ibex in Ghulkin, Upper Hunza', 'Roberto, de Italia, con su íbice del Himalaya en Ghulkin, Alto Hunza'),
     ('bluesheep-trophy', 'bluesheep', 'An American hunter with his blue sheep in the Shimshal Valley', 'Un cazador estadounidense con su carnero azul en el valle de Shimshal'),
     ('team-karakoram', 'field', 'Pakistani hunters on the way to the Karambar hunting area', 'Cazadores paquistaníes camino del coto de Karambar'),
