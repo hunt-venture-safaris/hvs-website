@@ -437,7 +437,10 @@ td { min-width: 140px; }
 .pk-banner-sub { max-width: 46rem; font-size: 1.05rem; opacity: .92; margin: 0 0 2rem; }
 .pk-icons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 1rem .5rem; }
 .pk-icons li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .5rem; color: #e3c27f; }
-.pk-icons svg { width: 100%; max-width: 92px; height: auto; }
+.pk-icons svg { width: 100%; max-width: 120px; height: auto; }
 .pk-icons span { color: #fff; font-size: .85rem; font-weight: 600; line-height: 1.25; }
 @media (max-width: 900px) { .pk-icons { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 420px) { .pk-icons span { font-size: .75rem; } }
+.pk-banner > picture.pk-banner-bg { display: block; position: absolute; inset: 0; }
+.pk-banner > picture.pk-banner-bg img { position: absolute; inset: 0; width: 100% !important; height: 100% !important; max-width: none; object-fit: cover; }
+.page-media .pk-banner > picture.pk-banner-bg img { max-height: none; border-radius: 0; }
