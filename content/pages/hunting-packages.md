@@ -4,7 +4,8 @@ title: "Hunting Packages in Pakistan 2027–28: All-Inclusive Trophy Hunts | HVS
 description: "All-inclusive hunting packages in Pakistan for 2027–28: markhor, Himalayan ibex, blue sheep, Sindh ibex and urial, single-species and combination hunts, with prices, days and what is included."
 h1: Hunting packages in Pakistan
 lede: "All-inclusive trophy hunting packages from Islamabad or Karachi, with the government permit, licence, guides, camps, meals and domestic travel included. Choose a single species, or a Big 2, Big 3, Big 5 or Big 8 combination."
-banner: packages
+image: banner-packages
+image_alt: "Combo hunts in Pakistan, Big 2, Big 3, Big 5 and Big 8: Astore markhor, Himalayan ibex, Sindh ibex, blue sheep and urial trophies"
 related_hunts: himalayan-ibex, astore-markhor, blanford-urial-sindh-ibex
 ---
 > **In short:** Every Hunt Venture Safaris package is all-inclusive inside Pakistan: trophy permit, provincial licence, professional hunter, guides, camps, meals, domestic flights or road transfers, firearm papers and trophy preparation. Prices start at **US$26,800** for Himalayan ibex. Markhor packages are quoted after the government permit auction.
