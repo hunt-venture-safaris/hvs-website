@@ -234,3 +234,17 @@
     location.href = '/go/whatsapp/' + from + '/' + (t ? '?t=' + encodeURIComponent(t) : '');
   });
 })();
+
+/* YouTube click-to-play: load the player only when pressed */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.yt-btn');
+  if (!b) return;
+  var box = b.parentNode, id = box.getAttribute('data-yt');
+  if (!/^[\w-]{11}$/.test(id)) return;
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+  f.title = b.querySelector('img').alt;
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.allowFullscreen = true;
+  box.replaceChildren(f);
+});
