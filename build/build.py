@@ -2,7 +2,7 @@
 import os, re, shutil, json, types, importlib, datetime, glob
 import markdown
 import hunt_stories
-from data import SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
+from data import VIDEOS, VIDEO_PLAYLIST, SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
 import components as C
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
 
@@ -182,6 +182,14 @@ def page_hunt(L, h):
             lbl = "Read the full guide:" if L.LANG == "en" else "Lea la guía completa:"
             story += f'<p class="guide-callout"><strong>{lbl}</strong> <a href="{L.PATHS["guides"]}{g[0]}/">{E(g[1])}</a></p>'
         secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
+    if h["slug"] == "himalayan-ibex":
+        es = L.LANG == "es"
+        vh = "Vídeo: caza del íbice del Himalaya en Pakistán" if es else "Watch a Himalayan ibex hunt in Pakistan"
+        vt = ("Una cacería real de íbice del Himalaya con Hunt Venture Safaris en el Karakórum, Gilgit-Baltistán: la subida, el acecho, el disparo y el trofeo (vídeo en inglés)."
+              if es else "A real Himalayan ibex hunt with Hunt Venture Safaris in the Karakoram mountains of Gilgit-Baltistan: the climb, the stalk, the shot and the trophy.")
+        vl = "Ver todos los vídeos de caza" if es else "Watch all our ibex hunting videos"
+        secs.append(section(f'<div class="video-feature">{heading(None, vh, hid="vid-h")}<p>{E(vt)}</p>{C.yt_embed(VIDEOS[0], L.LANG)}'
+                            f'<p><a class="hvs-btn hvs-btn-tertiary" href="/videos/">{E(vl)} {icon("arrow")}</a></p></div>', label="vid-h"))
     if h.get("extras_l"):
         secs.append(section(heading(None, U["h_included"], hid="inc-h") + C.inclusions(L, h, L.INCLUDED, L.NOT_INCLUDED, h["extras_l"]), cls="band-deep", label="inc-h"))
         secs.append(section(heading(None, U["h_rates"], hid="rate-h") + C.rates(L, h, L.PERMIT_NOTE, enquire), label="rate-h"))
@@ -239,8 +247,9 @@ def page_hunt(L, h):
         trip["offers"] = offers
     if h["itinerary"]:
         trip["itinerary"] = {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{d}: {t}"} for i, (d, t, _) in enumerate(h["itinerary"])]}
+    vld = [dict({"@context": "https://schema.org"}, **C.video_ld(VIDEOS[0], SITE + path))] if h["slug"] == "himalayan-ibex" else []
     write(path, page(L, path=path, title=h["seo"]["title"], description=h["seo"]["description"], body=body, current="hunts",
-                     alt_path=alt_of(L, alts), alternates=alts, ld=[trip, breadcrumb_ld(crumbs)] + ([{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": L.HTML_LANG, "mainEntity": [
+                     alt_path=alt_of(L, alts), alternates=alts, ld=[trip, breadcrumb_ld(crumbs)] + vld + ([{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": L.HTML_LANG, "mainEntity": [
                          {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in h["faq"]]}] if h.get("faq") else []), sticky=sticky,
                      og_image=f'/assets/img/{h["img"]}-{C.IMAGES[h["img"]]["sizes"][-1]}.jpg'), L.LANG, alts)
 
@@ -665,6 +674,44 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
                      **({"og_image": og} if og else {})), L.LANG, alternates)
 
 
+def page_videos(home):
+    path = "/videos/"
+    url = SITE + path
+    crumbs = [home, ("Hunting videos", None)]
+    main, rest = VIDEOS[0], VIDEOS[1:]
+    grid = "".join(f'<article>{C.yt_embed(v)}<h3>{E(v[1].split(" | ")[0])}</h3><p>{E(v[2])}</p></article>' for v in rest)
+    ibex = EN.BY["himalayan-ibex"]
+    body = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading("Hunt Venture Safaris on YouTube", "Ibex Hunting Videos from Pakistan",
+        "Real Himalayan ibex hunts filmed in the Karakoram mountains of Gilgit-Baltistan, northern Pakistan, with Hunt Venture Safaris, a government-licensed hunting outfitter in Gilgit since 1996.", level=1)}</div>
+<section class="band band-tight" aria-labelledby="main-vid-h"><div class="wrap video-feature">
+  {C.yt_embed(main, eager=True)}
+  <h2 class="h2" id="main-vid-h">{E(main[1])}</h2>
+  <p>{E(main[2])} Hunts run in winter on community-managed conservancies, where the trophy fee pays for local wildlife guards and village projects.</p>
+</div></section>
+<section class="band band-deep" aria-labelledby="clips-h"><div class="wrap">
+  {heading(None, "More ibex hunting clips from Gilgit-Baltistan", "Short clips from the same winter hunts: glassing and stalking on steep rock, the moment after the shot, and the team bringing the trophy down the valley.", hid="clips-h")}
+  <div class="video-grid">{grid}</div>
+  <p style="text-align:center;margin-top:2rem"><a class="hvs-btn hvs-btn-secondary" href="{COMPANY["youtube"]}" rel="noopener me" target="_blank">Subscribe on YouTube {icon("arrow")}</a></p>
+</div></section>
+<section class="band band-tight" aria-labelledby="about-vid-h"><div class="wrap narrow prose">
+  <h2 class="h2" id="about-vid-h">About these ibex hunts</h2>
+  <p>The Himalayan ibex (<em>Capra sibirica</em>) lives on the high cliffs and scree of the Karakoram, Hindu Kush and Himalaya in Gilgit-Baltistan. Hunting is by spot-and-stalk on foot: long climbs, patient glassing and a careful shot across a valley. Winter is the best season, when the big males come down to lower slopes and their coats are at their best.</p>
+  <p>Every ibex hunt with Hunt Venture Safaris includes the government trophy permit, a professional hunter, local guides and porters, camp and transport from Islamabad. See <a href="{EN.PATHS["hunt"].format(slug="himalayan-ibex")}">the Himalayan ibex hunt in Pakistan</a> for the itinerary, rates and what is included, or <a href="/hunts/">all our hunts in Pakistan</a> for markhor, blue sheep and urial.</p>
+</div></section>
+{section(heading(None, "Mountain hunts in Gilgit-Baltistan", hid="rel-h") + f'<div class="card-grid card-grid-2">{C.hunt_card(EN, ibex)}{C.hunt_card(EN, EN.BY["blue-sheep"])}</div>', cls="band-deep", label="rel-h")}
+{cta_band(EN, "Plan your own ibex hunt in Pakistan", "Tell us your dates and we will reply with availability, the full price and the permit process, usually within 15 minutes on WhatsApp.", "/plan-your-hunt/?hunt=himalayan-ibex", "Enquire about an ibex hunt")}'''
+    vlist = [C.video_ld(v, url) for v in VIDEOS]
+    ld = [breadcrumb_ld(crumbs),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "url": url, "name": "Ibex Hunting Videos from Pakistan",
+           "description": "Himalayan ibex hunting videos from Gilgit-Baltistan, Pakistan, by Hunt Venture Safaris.", "inLanguage": "en-GB",
+           "publisher": {"@id": C.ORG_ID}, "about": {"@id": C.ORG_ID}, "primaryImageOfPage": f"https://i.ytimg.com/vi/{main[0]}/hqdefault.jpg",
+           "mainEntity": {"@type": "ItemList", "name": VIDEO_PLAYLIST, "numberOfItems": len(VIDEOS),
+                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": v} for i, v in enumerate(vlist)]}}]
+    write(path, page(EN, path=path, title="Ibex Hunting Videos from Pakistan | Hunt Venture Safaris",
+                     description="Watch real Himalayan ibex hunting videos from Gilgit-Baltistan, Pakistan: the stalk, the shot and the trophy, on winter hunts with Hunt Venture Safaris.",
+                     body=body, ld=ld, og_image=f'/assets/img/{ibex["img"]}-{C.IMAGES[ibex["img"]]["sizes"][-1]}.jpg'), "en", {})
+
+
 def pages_content():
     cdir = os.path.join(ROOT, "content")
     home = (EN.UI["home_crumb"], "/")
@@ -687,6 +734,8 @@ def pages_content():
             "description": meta["description"], "touristType": "Anglers", "provider": {"@id": C.ORG_ID},
             "itinerary": {"@type": "Place", "name": "Gilgit-Baltistan, Pakistan"}}
     rich_page("/trout-fishing/", meta, body, [home, ("Trout fishing", None)], ld_type="WebPage", extra_ld=[trip], extra_html=row)
+    # hunting videos
+    page_videos(home)
     # regions
     hub = ("Hunting in Pakistan", "/hunting-in-pakistan/")
     regions = []

@@ -95,6 +95,8 @@ Our ibex hunt is **10 days from Islamabad to Islamabad**, with five full hunting
 
 Each day you glass the cliffs from high ground, then stalk on foot, often to within 200–300 m. Stalks are shorter and steeper than on a markhor hunt. Read the full [day-by-day ibex guide](/news/himalayan-ibex-hunt-hunza-what-to-expect/).
 
+To see what a hunt looks like on the mountain, watch our [Himalayan ibex hunting videos from Pakistan](/videos/), filmed on winter hunts in Gilgit-Baltistan.
+
 ## Judging a trophy ibex
 
 The guides help you choose the oldest male. Look for:

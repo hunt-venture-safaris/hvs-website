@@ -78,7 +78,7 @@ def footer(L, hunts):
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts)
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
-               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
+               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
                (U.get("footer_guide", "Free planning guide (PDF)"), L.PATHS["planguide"]),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)
@@ -91,7 +91,7 @@ def footer(L, hunts):
         <p><a href="tel:+923111667829">+92 311 166 7829</a> <span class="muted">· WhatsApp</span><br><a href="tel:+923009893205">+92 300 989 3205</a><br><a href="mailto:{COMPANY["email"]}">{COMPANY["email"]}</a></p>
         <p>{"<br>".join(E(x) for x in COMPANY["address_lines"])}</p>
       </address>
-      <p class="footer-social"><a class="social-link" href="{COMPANY["social"][0]}" rel="noopener me" target="_blank" aria-label="@hvs.pak – {E(U["instagram_label"])}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg><span>@hvs.pak</span></a></p>
+      <p class="footer-social"><a class="social-link" href="{COMPANY["social"][0]}" rel="noopener me" target="_blank" aria-label="@hvs.pak – {E(U["instagram_label"])}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg><span>@hvs.pak</span></a><a class="social-link" href="{COMPANY["youtube"]}" rel="noopener me" target="_blank" aria-label="{E(U.get("youtube_label", "Watch Hunt Venture Safaris hunting videos on YouTube"))}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg><span>YouTube</span></a></p>
     </div>
     <div><h2>{E(U["footer_hunts"])}</h2><ul>{hunt_links}</ul></div>
     <div><h2>{E(U["footer_company"])}</h2><ul>{comp}</ul></div>
@@ -143,7 +143,7 @@ def org_ld():
         "description": "Trophy hunting experts in Pakistan: government-licensed hunting outfitter in Gilgit since " + COMPANY["founded"]
                        + ": Astore markhor, Himalayan ibex, blue sheep and urial hunts with permits, guides, camp and transport included.",
         "priceRange": f"From US${min(prices):,}",
-        "sameAs": COMPANY["social"] + ["https://www.facebook.com/hvs.pak/", "https://www.linkedin.com/company/hvs-pk", "https://www.bookyourhunt.com/en/outfitters/hunt-venture-safaris", "https://dtsgb.gog.pk/directory/tour-operators/1899"],
+        "sameAs": COMPANY["social"] + [COMPANY["youtube"], "https://www.facebook.com/hvs.pak/", "https://www.linkedin.com/company/hvs-pk", "https://www.bookyourhunt.com/en/outfitters/hunt-venture-safaris", "https://dtsgb.gog.pk/directory/tour-operators/1899"],
         "employee": [person_ld(m) for m in TEAM],
         "foundingDate": COMPANY["founded"], "email": COMPANY["email"], "telephone": COMPANY["phones"][0],
         "identifier": {"@type": "PropertyValue", "name": "Government licence number", "value": COMPANY["licence_no"]},
@@ -403,3 +403,28 @@ def cta_band(L, title, text, href=None, label=None):
   <div class="cta-actions"><a class="hvs-btn hvs-btn-primary hvs-btn-lg" href="{href}">{E(label)}</a>
   <a class="hvs-btn hvs-btn-secondary hvs-btn-lg" href="{wa_link()}" rel="noopener">{icon("chat")} {E(L.UI["whatsapp"])}</a></div>
 </div></section>'''
+
+
+# ---------------------------------------------------------------- YouTube videos (click-to-play, nothing loads from YouTube until pressed)
+
+def yt_embed(v, lang="en", eager=False):
+    vid, title, _desc, _iso, mmss = v
+    play = "Reproducir" if lang == "es" else "Play"
+    return (f'<div class="yt" data-yt="{vid}"><button class="yt-btn" type="button" aria-label="{E(play)}: {E(title)} ({mmss})">'
+            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" width="480" height="360" alt="{E(title)}" loading="{"eager" if eager else "lazy"}" decoding="async">'
+            f'<span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#c00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>'
+            f'<span class="yt-dur">{mmss}</span></button>'
+            f'<noscript><a href="https://www.youtube.com/watch?v={vid}">{E(title)}</a></noscript></div>')
+
+
+def video_ld(v, page_url):
+    from data import VIDEO_UPLOADED
+    vid, title, desc, iso, _ = v
+    return {"@type": "VideoObject", "@id": f"https://www.youtube.com/watch?v={vid}", "name": title, "description": desc,
+            "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"],
+            "uploadDate": VIDEO_UPLOADED, "duration": iso, "embedUrl": f"https://www.youtube.com/embed/{vid}",
+            "url": f"https://www.youtube.com/watch?v={vid}", "inLanguage": "en", "isFamilyFriendly": False,
+            "contentLocation": {"@type": "Place", "name": "Gilgit-Baltistan, Pakistan"},
+            "keywords": "ibex hunting Pakistan, Himalayan ibex hunt, hunting in Pakistan, Gilgit-Baltistan hunting, Karakoram mountain hunting",
+            "publisher": {"@id": ORG_ID}, "creator": {"@id": ORG_ID}, "mainEntityOfPage": page_url,
+            "potentialAction": {"@type": "WatchAction", "target": f"https://www.youtube.com/watch?v={vid}"}}

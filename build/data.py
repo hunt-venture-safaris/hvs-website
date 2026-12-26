@@ -23,7 +23,29 @@ COMPANY = {
     "deposit": "A 50% deposit confirms your hunt; the balance is due 20 days before the hunt starts.",
     "season": "2027–28",
     "social": ["https://www.instagram.com/hvs.pak/"],
+    "youtube": "https://www.youtube.com/@HuntVentureSafaris",
 }
+
+# Hunt Venture Safaris YouTube channel (@HuntVentureSafaris). Uploaded 26 Dec 2026; filmed on winter ibex hunts in Gilgit-Baltistan.
+# (id, title, description, ISO 8601 duration, mm:ss)
+VIDEO_UPLOADED = "2026-12-26T21:00:00+05:00"
+VIDEO_PLAYLIST = "Ibex Hunting in Pakistan"
+VIDEOS = [
+    ("FLI9JJrUAcU", "Himalayan Ibex Hunting in Pakistan | Gilgit-Baltistan Karakoram Hunt",
+     "A full Himalayan ibex hunt in the Karakoram mountains of Gilgit-Baltistan, northern Pakistan, guided by Hunt Venture Safaris: the climb, the stalk, the shot and the trophy.", "PT3M11S", "3:11"),
+    ("26P98cKTrdI", "Winter Ibex Hunt by an Icy Karakoram River | Pakistan",
+     "Recovering a big Himalayan ibex beside an icy mountain river in the snow during a winter hunt in northern Pakistan.", "PT1M31S", "1:31"),
+    ("4SmjpacqYOo", "Hunter Reaches His Trophy Ibex | Gilgit-Baltistan, Pakistan",
+     "A hunter walks up the grassy mountain slope to his trophy ibex after a successful winter hunt in Gilgit-Baltistan, Pakistan.", "PT1M4S", "1:04"),
+    ("v9grjMXRphA", "Bringing the Ibex Out | Winter Mountain Hunt in Pakistan",
+     "Guides bring a harvested ibex down the scree after a winter mountain hunt in northern Pakistan.", "PT52S", "0:52"),
+    ("xjSpq9l5p50", "Carrying the Trophy Ibex Down the Valley | Hunt Venture Safaris",
+     "The hunting team and local guides carry a trophy ibex down the valley after a successful winter hunt in northern Pakistan.", "PT28S", "0:28"),
+    ("CxBGlFPk4Cc", "Ibex Falls After the Shot | Mountain Hunting in Pakistan",
+     "The moment after the shot on a winter ibex hunt in the mountains of northern Pakistan, as the animal comes down the steep slope.", "PT15S", "0:15"),
+    ("ifW80J_ncRE", "Ibex Hunt on a Rocky Mountain Slope | Northern Pakistan",
+     "Hunters and local guides on a steep rocky slope during a winter ibex hunt in northern Pakistan: long climbs, careful stalking and patient glassing.", "PT51S", "0:51"),
+]
 
 # The people behind the company. Add "photo": "<image name>" once a portrait is in assets/img (see IMAGES).
 TEAM = [

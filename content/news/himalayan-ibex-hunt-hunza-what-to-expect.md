@@ -34,6 +34,8 @@ The guides help you pick the oldest male. A mature Himalayan ibex carries thick,
 
 Once your ibex is down, the team skins and prepares the trophy in the field, and we take photos on the mountain. Back in Gilgit, we handle the paperwork so the trophy can be exported. Read more in [trophy export](/hunting-in-pakistan/trophy-export/).
 
+You can watch the recovery and the walk down the mountain in our [ibex hunting videos](/videos/).
+
 ## Days 9–10: home
 
 You fly back to Islamabad and depart, usually with a spare day built in for weather. Many hunters add a second species: [blue sheep](/hunts/blue-sheep/) in nearby Shimshal combine well with ibex.
