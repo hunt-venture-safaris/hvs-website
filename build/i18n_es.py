@@ -384,7 +384,7 @@ HUNTS_ES = {
         "img_alt": "Un cazador con un markhor de Astore adulto en la nieve, Gilgit-Baltistán",
         "gallery": [
             ["astore-markhor-bunji", "Peter Kaindl y su hijo Mathias Kaindl, de Austria, con un markhor de Astore en Shaitan Nala, Bunji"],
-            ["gallery-06", "Papi Madrazo, de España, con su markhor de Astore en SKB, Skardu"],
+            ["gallery-06", "Jose Madrazo, de España, con su markhor de Astore en SKB, Skardu"],
             ["gallery-01", "Peter Kaindl, de Austria, con su markhor de Astore en el valle de Haramosh"],
             ["gallery-03", "Naeem Ud Din con un markhor de Astore"],
             ["gallery-04", "Naeem Ud Din con el markhor de Astore cazado por Peter Kaindl, de Austria"],
@@ -424,7 +424,7 @@ HUNTS_ES = {
         "img_alt": "El Sr. Marwan, de Líbano, y nuestro guía con un íbice del Himalaya adulto bajo cumbres nevadas en el coto de KVO, Hunza",
         "home_img_alt": "Un cazador estrecha la mano de su guía junto a un íbice del Himalaya en las montañas nevadas de Gilgit-Baltistán",
         "gallery": [
-            ["ibex-hunza-snow", "Un cazador italiano con su íbice del Himalaya en Ghulkin, Alto Hunza"],
+            ["ibex-hunza-snow", "Roberto, de Italia, con su íbice del Himalaya en Ghulkin, Alto Hunza"],
             ["ibex-rifle", "El Sr. Aneed Jatoi con su íbice del Himalaya en el coto de KVO, Hunza"],
             ["ibex-team", "Un cazador paquistaní y el equipo con un íbice del Himalaya en Karambar"],
             ["ibex-valley", "Richard Haykel, de Líbano, con su íbice del Himalaya en Khyber, Alto Hunza"],
