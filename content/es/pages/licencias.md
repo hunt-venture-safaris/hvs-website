@@ -2,7 +2,7 @@
 slug: licencias
 en: /credentials/
 title: "Licencias y credenciales: compruebe Hunt Venture Safaris | HVS"
-description: "Compruébelo antes de reservar: Hunt Venture Safaris (Pvt) Limited, licencia del gobierno ID-2087, registrada en la SECP y el DTS, en el registro de turismo de Gilgit-Baltistán, cazando desde 1996."
+description: "Compruébelo antes de reservar: Hunt Venture Safaris (Pvt) Limited, licencia del gobierno ID-2087, registrada en la SECP, el DTS, PATO y GBATO, miembro de SCI, cazando desde 1996."
 h1: Licencias y credenciales
 lede: "Cómo comprobar que Hunt Venture Safaris es un outfitter con licencia y registrado antes de enviar un depósito."
 ---
@@ -14,7 +14,9 @@ Hunt Venture Safaris (Pvt) Limited organiza cacerías con licencia en Pakistán 
 |---|---|
 | Empresa | Hunt Venture Safaris (Pvt) Limited, sociedad limitada privada |
 | Licencia del gobierno | Licencia de operador turístico y agencia de viajes **ID-2087** |
-| Registrada en | Comisión de Valores de Pakistán (SECP) y Departamento de Servicios Turísticos (DTS), 2019 |
+| Registrada en | Comisión de Valores de Pakistán (SECP) y Departamento de Servicios Turísticos (DTS), 2019; Departamento de Bosques, Fauna y Parques de Gilgit-Baltistán; Asociación de Operadores Turísticos de Pakistán (PATO); Asociación de Operadores Turísticos de Gilgit-Baltistán (GBATO) |
+| Miembro de | Safari Club International (SCI) |
+| Cacerías guiadas | Más de 100 |
 | Cazando desde | 1996 |
 | Oficina | Hotel Riveria, River View Road, Chinar Bagh, Gilgit 15100, Gilgit-Baltistán, Pakistán |
 | Director general | Naeem Ud Din, cazador profesional |

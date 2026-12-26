@@ -51,7 +51,7 @@ UI = {
     "since": "Desde",
     "licence": "Licencia gubernamental",
     "ranges": "Cordilleras",
-    "hunts_count": "Cacerías",
+    "hunts_count": "Cacerías", "hunts_guided": "Cacerías guiadas",
     "established": "Fundada en",
     "footer_hunts": "Cacerías",
     "footer_company": "Empresa",

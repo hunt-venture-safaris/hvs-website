@@ -377,3 +377,15 @@ td { min-width: 140px; }
 @media (max-width: 900px) { .video-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .video-grid { grid-template-columns: 1fr; } }
 .footer-social { display: flex; flex-wrap: wrap; gap: 0 var(--space-4, 1.5rem); }
+
+/* Home: professional hunter */
+.pro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-8, 3rem); align-items: center; }
+.pro-photo { margin: 0; }
+.pro-photo img { width: 100%; height: auto; display: block; border-radius: var(--radius, 8px); }
+.pro-reg-h { margin-top: var(--space-5, 2rem); }
+.pro-reg { list-style: none; padding: 0; margin: var(--space-3, 1rem) 0 var(--space-5, 2rem); display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3, 1rem) var(--space-5, 2rem); }
+.pro-reg li { display: flex; flex-direction: column; border-left: 3px solid var(--brass); padding-left: var(--space-3, .75rem); }
+.pro-reg b { font-size: .95rem; line-height: 1.3; }
+.pro-reg span { font-size: .85rem; opacity: .8; }
+.pro-actions { display: flex; flex-wrap: wrap; gap: var(--space-3, 1rem); align-items: center; }
+@media (max-width: 860px) { .pro { grid-template-columns: 1fr; } .pro-photo { max-width: 420px; margin: 0 auto; } .pro-reg { grid-template-columns: 1fr; } }

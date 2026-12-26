@@ -118,6 +118,7 @@ def page_home(L):
 </section>
 {C.trust(L)}
 {section(heading(P["hunts_eyebrow"], P["hunts_h2"], P["hunts_lede"], hid="hunts-h") + f'<div class="card-grid card-grid-5">{cards}</div>', label="hunts-h")}
+{C.pro_section(L)}
 {section(f'<div class="split">{heading(P["alt_eyebrow"], P["alt_h2"], P["alt_lede"], hid="alt-h")}<div><div class="hvs-elev-compare">{cols}</div><p class="south-note">{south_txt}</p></div></div>', cls="band-deep", label="alt-h")}
 {section(heading(P["why_eyebrow"], P["why_h2"], hid="why-h") + f'<div class="why-grid">{why}</div>', label="why-h")}
 {section(f'<div class="split split-photo"><div>{heading(P["planning_eyebrow"], P["planning_h2"], P["planning_lede"], hid="plan-h")}<ul class="guide-list">{plan_links}</ul></div>{picture("hunters-climbing", "Hunters and a guide climbing a steep rock face", "(max-width: 860px) 100vw, 50vw", cls="split-media")}</div>', cls="band-deep", label="plan-h")}

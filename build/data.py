@@ -26,6 +26,22 @@ COMPANY = {
     "youtube": "https://www.youtube.com/@HuntVentureSafaris",
 }
 
+# Memberships and registrations (stated by the company, Dec 2026).
+MEMBERSHIPS = [
+    ("Safari Club International (SCI)", "https://safariclub.org/"),
+    ("Pakistan Association of Tour Operators (PATO)", None),
+    ("Gilgit-Baltistan Association of Tour Operators (GBATO)", None),
+]
+# (EN, ES, what)
+REGISTRATIONS = [
+    ("Safari Club International (SCI)", "Safari Club International (SCI)", "Member", "Miembro"),
+    ("Department of Tourist Services (DTS)", "Departamento de Servicios Turísticos (DTS)", "Licence ID-2087", "Licencia ID-2087"),
+    ("Securities and Exchange Commission of Pakistan (SECP)", "Comisión de Valores de Pakistán (SECP)", "Registered company", "Empresa registrada"),
+    ("Forest, Wildlife and Parks Department, Gilgit-Baltistan", "Departamento de Bosques, Fauna y Parques de Gilgit-Baltistán", "Registered outfitter", "Organizador registrado"),
+    ("Pakistan Association of Tour Operators (PATO)", "Asociación de Operadores Turísticos de Pakistán (PATO)", "Registered", "Registrada"),
+    ("Gilgit-Baltistan Association of Tour Operators (GBATO)", "Asociación de Operadores Turísticos de Gilgit-Baltistán (GBATO)", "Registered", "Registrada"),
+]
+
 # Hunt Venture Safaris YouTube channel (@HuntVentureSafaris). Uploaded 26 Dec 2026; filmed on winter ibex hunts in Gilgit-Baltistan.
 # (id, title, description, ISO 8601 duration, mm:ss)
 VIDEO_UPLOADED = "2026-12-26T21:00:00+05:00"

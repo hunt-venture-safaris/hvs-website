@@ -1,6 +1,6 @@
 """Layout and components for huntventuresafaris.com, using the HVS design system classes."""
 import html, json, datetime
-from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES
+from data import COMPANY, SITE, PRICE_FROM, COMPANION_PRICE, TEAM, SINGLE_PRICES, MEMBERSHIPS, REGISTRATIONS
 
 E = html.escape
 YEAR = datetime.date.today().year
@@ -147,6 +147,7 @@ def org_ld():
         "employee": [person_ld(m) for m in TEAM],
         "foundingDate": COMPANY["founded"], "email": COMPANY["email"], "telephone": COMPANY["phones"][0],
         "identifier": {"@type": "PropertyValue", "name": "Government licence number", "value": COMPANY["licence_no"]},
+        "memberOf": [{"@type": "Organization", "name": n, **({"url": u} if u else {})} for n, u in MEMBERSHIPS],
         "address": {"@type": "PostalAddress", "streetAddress": COMPANY["street"], "addressLocality": COMPANY["locality"],
                     "addressRegion": COMPANY["region"], "postalCode": COMPANY["postcode"], "addressCountry": "PK"},
         "contactPoint": [{"@type": "ContactPoint", "telephone": p, "contactType": "customer service",
@@ -362,7 +363,7 @@ def faq(items):
 
 def trust(L):
     U = L.UI
-    cells = [("1996", U["established"]), ("ID-2087" if L.LANG == "en" else "ID-2087", U["licence"]), ("3", U["ranges"]), (str(len(L.HUNTS)), U["hunts_count"])]
+    cells = [("1996", U["established"]), ("100+", U.get("hunts_guided", "Hunts guided")), ("ID-2087", U["licence"]), (str(len(L.HUNTS)), U["hunts_count"])]
     return '<div class="hvs-trust" role="list">' + "".join(
         f'<div role="listitem"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in cells) + "</div>"
 
@@ -428,3 +429,36 @@ def video_ld(v, page_url):
             "keywords": "ibex hunting Pakistan, Himalayan ibex hunt, hunting in Pakistan, Gilgit-Baltistan hunting, Karakoram mountain hunting",
             "publisher": {"@id": ORG_ID}, "creator": {"@id": ORG_ID}, "mainEntityOfPage": page_url,
             "potentialAction": {"@type": "WatchAction", "target": f"https://www.youtube.com/watch?v={vid}"}}
+
+
+
+# ---------------------------------------------------------------- home: professional hunter + registrations
+
+def pro_section(L):
+    es = L.LANG == "es"
+    about = "/about/"
+    t = {
+        "eyebrow": "Su cazador profesional" if es else "Your professional hunter",
+        "h2": "Naeem Ud Din: más de 20 años guiando cacerías en Gilgit-Baltistán" if es else "Naeem Ud Din: more than 20 years guiding hunts in Gilgit-Baltistan",
+        "p1": ("Naeem es el director general y cazador profesional de Hunt Venture Safaris. La empresa ha guiado más de 100 cacerías de markhor, íbice, carnero azul y urial, y el 99% de las cacerías que ha dirigido Naeem han terminado con un trofeo. Ha recibido a cazadores de Estados Unidos, Canadá y Europa."
+               if es else "Naeem is the managing director and professional hunter of Hunt Venture Safaris. The company has guided more than 100 hunts for markhor, ibex, blue sheep and urial, and 99% of the hunts Naeem has led have ended with a trophy. He has hosted hunters from the United States, Canada and Europe."),
+        "p2": ("Compramos cada permiso de trofeo en la subasta oficial del gobierno, y nuestro equipo en Gilgit organiza su cacería desde la llegada hasta la exportación del trofeo."
+               if es else "We buy every trophy permit ourselves at the official government auction, and our team in Gilgit runs your hunt from arrival to trophy export."),
+        "reg_h": "Licenciados, registrados y miembros de SCI" if es else "Licensed, registered and SCI members",
+        "about": "Conozca al equipo (EN)" if es else "Meet the team",
+        "cred": "Verifique nuestras credenciales" if es else "Check our credentials",
+        "alt": ("Naeem Ud Din, cazador profesional de Hunt Venture Safaris, con los cuernos de un markhor trofeo en Gilgit"
+                if es else "Naeem Ud Din, professional hunter at Hunt Venture Safaris, holding the horns of a trophy markhor in Gilgit"),
+    }
+    regs = "".join(f'<li><b>{E(r[1] if es else r[0])}</b><span>{E(r[3] if es else r[2])}</span></li>' for r in REGISTRATIONS)
+    return section(f'''<div class="pro">
+  <figure class="pro-photo">{picture("naeem-markhor", t["alt"], "(max-width: 860px) 90vw, 420px")}</figure>
+  <div>
+    <span class="hvs-eyebrow">{E(t["eyebrow"])}</span>
+    <h2 class="h2" id="pro-h">{E(t["h2"])}</h2>
+    <p>{E(t["p1"])}</p><p>{E(t["p2"])}</p>
+    <h3 class="h3 pro-reg-h">{E(t["reg_h"])}</h3>
+    <ul class="pro-reg">{regs}</ul>
+    <p class="pro-actions"><a class="hvs-btn hvs-btn-secondary" href="{about}#naeem-ud-din">{E(t["about"])}</a> <a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["credentials"]}">{E(t["cred"])} {icon("arrow")}</a></p>
+  </div>
+</div>''', cls="band-deep", label="pro-h")
