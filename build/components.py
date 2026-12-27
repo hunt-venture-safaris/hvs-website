@@ -205,6 +205,8 @@ def page(L, *, path, title, description, body, current=None, alt_path=None, alte
 {sticky_html}
 <script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9JTYY8MBJT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-9JTYY8MBJT',{{client_storage:'none',anonymize_ip:true}});</script>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

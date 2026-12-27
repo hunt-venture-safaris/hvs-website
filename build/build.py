@@ -1161,7 +1161,10 @@ def write_whatsapp_hop():
 <meta name="robots" content="noindex,nofollow"><title>Opening WhatsApp | Hunt Venture Safaris</title>
 <style>body{{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#222}}a{{color:#1f6b3a}}</style>
 <script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
-<script defer src="/_vercel/insights/script.js" id="va-script"></script></head>
+<script defer src="/_vercel/insights/script.js" id="va-script"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9JTYY8MBJT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-9JTYY8MBJT',{{client_storage:'none',anonymize_ip:true}});</script>
+</head>
 <body><p>Opening WhatsApp… <a id="wa" href="https://wa.me/{digits}">Tap here if it does not open</a>.</p>
 <script>(function () {{
   var t = (new URLSearchParams(location.search).get("t") || "").slice(0, 500);

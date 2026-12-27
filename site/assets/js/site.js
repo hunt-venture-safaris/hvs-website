@@ -3,7 +3,7 @@
   'use strict';
 
   /* Enquiry tracking (Vercel Web Analytics). Counts contact clicks and form enquiries by page. */
-  function track(name, data) { try { if (window.va) window.va('event', { name: name, data: data }); } catch (e) {} }
+  function track(name, data) { try { if (window.va) window.va('event', { name: name, data: data }); } catch (e) {} try { if (window.gtag) window.gtag('event', name.toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 40), data || {}); } catch (e) {} }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
