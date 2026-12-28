@@ -1,8 +1,11 @@
 """Generate huntventuresafaris.com into ./site. Run: python3 build/build.py"""
 import os, re, shutil, json, types, importlib, datetime, glob
+from urllib.parse import quote
 import markdown
+from urllib.parse import quote
 import hunt_stories
-from data import VIDEOS, VIDEO_PLAYLIST, SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
+from data import AURIGA, AURIGA_TOURS, AURIGA_SEASONS, VIDEOS, VIDEO_PLAYLIST, SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
+from urllib.parse import quote
 import components as C
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
 
@@ -460,6 +463,95 @@ def page_cinegetica(L):
 
 
 # ---------------------------------------------------------------- English-only pages
+
+def page_tours():
+    """Tours, treks and expeditions: run by our sister company Auriga Ventures, shown in Auriga's own style."""
+    path = "/tours-and-expeditions/"
+    A = AURIGA
+    def aimg(f, w):
+        return f'{A["url"]}/_next/image?url=%2F{f}&amp;w={w}&amp;q=75'
+    def src(f):
+        return f'src="{aimg(f, 828)}" srcset="{aimg(f, 640)} 640w, {aimg(f, 828)} 828w, {aimg(f, 1080)} 1080w" sizes="(max-width: 700px) 78vw, 340px"'
+    wa = f'https://wa.me/{A["wa"]}?text=' + quote("Hello Auriga Ventures, I found you through Hunt Venture Safaris and would like to plan a journey in northern Pakistan.")
+    cards = "".join(f'''<article class="au-card"><a href="{A["url"]}/tours/{slug}" target="_blank" rel="noopener">
+  <img {src(img)} alt="{E(name)}, {E(region)}" loading="lazy" decoding="async" width="828" height="1104">
+  <span class="au-days">{days} days</span>
+  <div class="au-card-body"><span class="au-region">{E(region)}</span><h3>{E(name)}</h3><p>{E(line)}</p>
+  <div class="au-card-foot"><span class="au-btn">Explore trip</span>{f'<span class="au-price">from US${price}</span>' if price else ''}</div></div></a></article>'''
+                    for slug, name, days, region, img, line, price in AURIGA_TOURS)
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    def row(label, sub, a, b, cls=""):
+        on = [(a <= m <= b) if a <= b else (m >= a or m <= b) for m in range(1, 13)]
+        cells = "".join(f'<span class="au-m{" on" if x else ""}"></span>' for x in on)
+        return f'<div class="au-row {cls}"><div class="au-dest"><b>{E(label)}</b><small>{E(sub)}</small></div>{cells}</div>'
+    cal = "".join(row(d, f"{months[a-1]} to {months[b-1]}", a, b) for d, a, b in AURIGA_SEASONS)
+    cal += row("Trophy hunting with HVS", "Nov to Apr", 11, 4, "au-hunt")
+    head = "".join(f'<span class="au-mh">{m}</span>' for m in months)
+    services = [
+        ("Treks", "From gentle valley walks to base camps under Rakaposhi, Nanga Parbat and the Karakoram giants, with guides, porters and camps.", f'{A["url"]}/journeys'),
+        ("Jeep safaris", "The Karakoram Highway and the side valleys by 4x4, for travellers who want the mountains without long days on foot.", f'{A["url"]}/journeys'),
+        ("Mountaineering expeditions", "Permits, liaison, transport, porters and base-camp logistics for climbing expeditions in northern Pakistan.", f'{A["url"]}/contact'),
+        ("Companions on a hunt", "Partners and friends who do not hunt can tour Hunza, Skardu or Gilgit with Auriga while you hunt with us.", "/hunting-in-pakistan/non-hunting-companion/"),
+    ]
+    ext = ' target="_blank" rel="noopener"'
+    svc = "".join(f'<a class="au-svc" href="{h}"{ext if h.startswith("http") else ""}><h3>{E(t)}</h3><p>{E(d)}</p><span>{"Ask Auriga" if h.startswith("http") else "Learn more"} &rarr;</span></a>' for t, d, h in services)
+    body = f'''<div class="auriga">
+<section class="au-hero" aria-labelledby="au-h1" style="background-image:linear-gradient(180deg,rgba(13,13,13,.35),rgba(13,13,13,.85)),url('{aimg("slide-ghizer-valley.jpg", 1920)}')">
+  <div class="wrap">{breadcrumb(EN, [(EN.UI["home_crumb"], "/"), ("Tours and expeditions", None)])}
+  <p class="au-eyebrow">Tours, treks &amp; expeditions · with Auriga Ventures</p>
+  <h1 id="au-h1">The north, <em>beyond the hunt</em></h1>
+  <p class="au-lede">Private journeys through Hunza, Skardu, Astore, Ghizer and Chitral, from forts and lakes to base camps and starlit glamping. Run by our sister company, Auriga Ventures.</p>
+  <div class="au-actions"><a class="au-cta" href="#journeys">Explore the journeys</a><a class="au-ghost" href="{wa}" target="_blank" rel="noopener">WhatsApp Auriga</a></div></div>
+</section>
+<section class="au-partner" aria-labelledby="au-p-h"><div class="wrap au-partner-grid">
+  <div><p class="au-eyebrow">Adventure tourism by Auriga Ventures</p>
+  <h2 id="au-p-h">Two companies, <em>one team</em> in Gilgit</h2>
+  <p>Hunt Venture Safaris looks after trophy hunting. <b>Auriga Ventures</b>, our sister company, looks after adventure, cultural and trekking tourism: private tours, treks, jeep safaris and expeditions across the Karakoram, Himalaya and Hindu Kush.</p>
+  <p>Auriga Ventures is a <b>registered Pakistani company</b> and a <b>licensed tour operator</b>, licence <b>{A["licence"]}</b>, based on River View Road, Chinar Bagh, Gilgit.</p>
+  <a class="au-ghost au-ghost-dark" href="{A["url"]}" target="_blank" rel="noopener">Visit aurigaventure.com</a></div>
+  <ul class="au-badges">
+    <li><b>Licensed</b><span>Tour operator {A["licence"]}</span></li>
+    <li><b>Registered</b><span>Pakistani company, Gilgit</span></li>
+    <li><b>Private</b><span>Tailor-made journeys, your dates</span></li>
+    <li><b>Local</b><span>Guides and drivers from the north</span></li>
+  </ul></div>
+</section>
+<section class="au-dark" id="journeys" aria-labelledby="au-j-h"><div class="wrap">
+  <div class="au-head"><div><p class="au-eyebrow">Signature journeys</p><h2 id="au-j-h">Our signature <em>experiences</em></h2></div>
+  <div class="au-arrows"><button type="button" class="au-prev" aria-label="Previous journeys">&larr;</button><button type="button" class="au-next" aria-label="Next journeys">&rarr;</button></div></div>
+  <div class="au-track" tabindex="0" aria-label="Signature journeys by Auriga Ventures">{cards}</div>
+</div></section>
+<section class="au-dark au-cal-band" aria-labelledby="au-c-h"><div class="wrap">
+  <div class="au-head"><div><p class="au-eyebrow">When to travel</p><h2 id="au-c-h">The best months for each <em>destination</em></h2></div>
+  <p class="au-side">Spring to autumn for the valleys and treks, winter for the hunt: the north is open all year.</p></div>
+  <div class="au-cal" role="table" aria-label="Best months by destination"><div class="au-row au-row-head"><div class="au-dest"></div>{head}</div>{cal}</div>
+</div></section>
+<section class="au-light" aria-labelledby="au-s-h"><div class="wrap">
+  <p class="au-eyebrow">More ways to travel</p><h2 id="au-s-h">Treks, jeeps and <em>expeditions</em></h2>
+  <div class="au-svcs">{svc}</div>
+  <p class="au-note">Fishing for trout is a summer trip of its own: see <a href="/trout-fishing/">trout fishing in Gilgit-Baltistan</a>.</p>
+</div></section>
+<section class="au-dark au-end" aria-labelledby="au-e-h"><div class="wrap">
+  <p class="au-eyebrow">Plan my journey</p><h2 id="au-e-h">Tell Auriga where you <em>dream</em> of going</h2>
+  <p class="au-side">Every journey is private and built around your dates. Auriga usually replies within 24 hours.</p>
+  <div class="au-actions"><a class="au-cta" href="{A["url"]}/enquire" target="_blank" rel="noopener">Plan my journey</a><a class="au-ghost" href="{wa}" target="_blank" rel="noopener">WhatsApp {A["phone"]}</a><a class="au-ghost" href="mailto:{A["email"]}">{A["email"]}</a></div>
+  <p class="au-hunt-link">Coming to hunt? <a href="/plan-your-hunt/">Plan your hunt with Hunt Venture Safaris</a>.</p>
+</div></section>
+</div>'''
+    auriga_org = {"@type": "TravelAgency", "@id": A["url"] + "/#org", "name": A["name"], "url": A["url"], "telephone": A["phone"], "email": A["email"],
+                  "address": {"@type": "PostalAddress", "streetAddress": "River View Road, Chinar Bagh", "addressLocality": "Gilgit", "addressRegion": "Gilgit-Baltistan", "postalCode": "15100", "addressCountry": "PK"},
+                  "identifier": {"@type": "PropertyValue", "name": "Tour operator licence", "value": A["licence"]}}
+    ld = [breadcrumb_ld([(EN.UI["home_crumb"], "/"), ("Tours and expeditions", None)]),
+          {"@context": "https://schema.org", **auriga_org},
+          {"@context": "https://schema.org", "@type": "ItemList", "name": "Signature journeys by Auriga Ventures",
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "TouristTrip", "name": n, "description": l,
+                                "url": f'{A["url"]}/tours/{s}', "provider": {"@id": A["url"] + "/#org"},
+                                **({"offers": {"@type": "Offer", "price": p.replace(",", ""), "priceCurrency": "USD"}} if p else {})}}
+                               for i, (s, n, d, r, im, l, p) in enumerate(AURIGA_TOURS)]}]
+    write(path, page(EN, path=path, title="Tours, Treks & Jeep Safaris in Northern Pakistan | Auriga & HVS",
+                     description="Private tours, treks and jeep safaris in Hunza, Skardu, Astore, Ghizer and Chitral by Auriga Ventures, our licensed sister company (DTS-GB-TO-25-00108).",
+                     body=body, ld=ld), "en")
+
 
 def prose_page(path, title, description, h1, lede, html_body, crumbs_label, current=None, eyebrow=None, ld_type=None, image=None, extra_ld=None):
     U = EN.UI
@@ -1042,10 +1134,7 @@ def pages_en_only():
                "Work with Hunt Venture Safaris, a licensed outfitter in Gilgit since 1996: hunt sheets for 2027–28, quick replies and full in-country logistics.",
                "For booking agents and hunting consultants", "Sell hunts in Pakistan with an outfitter that handles permits, paperwork and the mountain.",
                md(AGENTS_MD).replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>"), "Booking agents")
-    prose_page("/tours-and-expeditions/", "Tours, Treks, Jeep Safaris & Expeditions, Gilgit | HVS",
-               "Beyond hunting: tours and trekking, jeep safaris and mountaineering expeditions in the Karakoram, Himalaya and Hindu Kush. Ask for details.",
-               "Tours, treks and expeditions", "Outside the hunting season, and for companions who do not hunt, we organise travel across the mountains of northern Pakistan.",
-               md(TOURS_MD), "Tours and expeditions", image=("hero-karakoram", "Snow-covered Karakoram peaks at dusk"))
+    page_tours()
     prose_page("/privacy/", "Privacy Policy | Hunt Venture Safaris",
                "How Hunt Venture Safaris collects and uses the details you send through our enquiry form, email and WhatsApp.",
                "Privacy policy", f"Last updated {datetime.date.today().strftime('%-d %B %Y')}.", md(PRIVACY_MD), "Privacy")

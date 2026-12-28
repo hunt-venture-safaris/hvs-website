@@ -545,3 +545,37 @@ GALLERY = [
     ('gallery-07', 'markhor', 'Rudolf Humme from Germany with his Kashmir (Chitral) markhor in Chitral', 'Rudolf Humme, de Alemania, con su markhor de Cachemira (Chitral) en Chitral'),
     ('gallery-02', 'markhor', 'Naeem Ud Din with a Kashmir markhor in Chitral, hunted by a German hunter', 'Naeem Ud Din con un markhor de Cachemira en Chitral, cazado por un cazador alemán'),
 ]
+
+
+# Sister company for adventure, cultural and trekking tourism (shown on /tours-and-expeditions/)
+AURIGA = {
+    "name": "Auriga Ventures",
+    "url": "https://aurigaventure.com",
+    "licence": "DTS-GB-TO-25-00108",
+    "phone": "+92 333 9555 682",
+    "wa": "923339555682",
+    "email": "hello@aurigaventure.com",
+}
+# (slug, name, days, region, image file on aurigaventure.com, one line, from price or "")
+AURIGA_TOURS = [
+    ("hunza-valley-tour", "Hunza Valley Tour", 7, "Hunza Valley", "tour-hunza-valley.jpg", "Baltit and Altit forts, Attabad Lake, the Passu Cones, Khunjerab Pass and Hopar Glacier.", ""),
+    ("skardu-tour-package", "Skardu Tour Package", 7, "Skardu, Shigar & Khaplu", "tour-skardu-kachura-lake.jpg", "The Kachura lakes, a night in Shigar Fort, Khaplu Palace, the cold desert and the Deosai Plains.", ""),
+    ("realm-of-fairies", "The Realm of Fairies", 10, "Fairy Meadows & Hunza", "rof-hunza-village-drying.jpg", "Two nights beneath Nanga Parbat, then Hunza's forts, lakes and the Khunjerab Pass.", "2,400"),
+    ("last-paradise", "The Last Paradise", 12, "Hunza & Skardu", "hunza-lady-finger.jpg", "Hunza and Skardu in one unhurried journey, with heritage stays and private guides.", "2,800"),
+    ("nagar-valley", "Nagar Valley", 8, "Nagar, Karakoram", "rakaposhi-moon.jpg", "Rakaposhi and Diran base camp, Golden Peak, Hopar Glacier and Michar Kho.", "2,400"),
+    ("mountains-meet-stars", "Where Mountains Meet the Stars", 8, "Astore & Skardu", "mms-katpana-lake-skardu.jpg", "Deosai skies, Katpana dunes and Astore's meadows, with glamping on Deosai.", "2,200"),
+    ("himalayan-dream", "Seven Day Himalayan Dream", 7, "Astore to Minimarg", "mms-minimarg-astore.jpg", "Alpine meadows, Rama Lake, the Rupal Face and Nanga Parbat views.", "2,000"),
+    ("nagma-valley", "Nagma Valley Trek", 8, "Baltistan", "mms-glamping-deosai.jpg", "A gentle trek among granite walls, with glamping, a private chef and a night at Shigar Fort.", "1,900"),
+    ("chitral-phunder", "Wilderness of Chitral & Phunder", 13, "Chitral & Ghizer", "slide-ghizer-valley.jpg", "Chitral, the Kalash valleys, Shandur and Phunder Lake through the Hindu Kush.", "2,600"),
+    ("khukush-lake-phunder", "Khukush Lake & Phunder", 7, "Ghizer Valley", "mms-dunsa-valley-tormik.jpg", "Glamping at Khukush Lake and the quiet Phunder and Ghizer valleys.", "1,800"),
+    ("ghizer-valley-tour", "Ghizer Valley Tour", 8, "Ghizer Valley", "slide-ghizer-valley.jpg", "Gahkuch, Ishkoman, Khalti Lake, Yasin and Phander, with a day on Shandur.", ""),
+    ("astore-valley-tour", "Astore Valley Tour", 6, "Astore Valley", "tour-astore-rama-valley.jpg", "Pine forest, Rama Lake and the great Rupal Face of Nanga Parbat.", ""),
+    ("minimarg-tour", "Minimarg Tour", 6, "Minimarg & Astore", "tour-minimarg-valley.jpg", "Over the Burzil Pass to Domel, Rainbow Lake and a camp among the meadows.", ""),
+    ("yasin-valley-tour", "Yasin Valley Tour", 6, "Yasin Valley, Ghizer", "tour-yasin-valley-summer.jpg", "Khalti Lake, Gupis, Yasin's old villages and fort, and the road to Darkot.", ""),
+    ("phander-valley-tour", "Phander Valley Tour", 6, "Phander Valley, Ghizer", "tour-phander-lake.jpg", "Slow days by Phander Lake, trout and meadows, and the Shandur polo ground.", ""),
+]
+# (destination, first month 1-12, last month) from Auriga's travel calendar; hunting from HVS
+AURIGA_SEASONS = [
+    ("Hunza & Nagar", 5, 10), ("Skardu", 4, 10), ("Astore, Minimarg & Fairy Meadows", 6, 9),
+    ("Ghizer, Phander & Chitral", 5, 9),
+]

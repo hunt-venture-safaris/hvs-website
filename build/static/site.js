@@ -189,6 +189,15 @@
     } else load(first);
   }
 
+  /* Auriga signature journeys carousel arrows */
+  var auTrack = document.querySelector('.au-track');
+  if (auTrack) {
+    var auStep = function (d) { var c = auTrack.querySelector('.au-card'); auTrack.scrollBy({ left: d * ((c ? c.offsetWidth : 320) + 14) * 2, behavior: reduceMotion ? 'auto' : 'smooth' }); };
+    var pv = document.querySelector('.au-prev'), nx = document.querySelector('.au-next');
+    if (pv) pv.addEventListener('click', function () { auStep(-1); });
+    if (nx) nx.addEventListener('click', function () { auStep(1); });
+  }
+
   /* Hunts filter by month */
   var filter = document.getElementById('month-filter');
   if (filter) {
