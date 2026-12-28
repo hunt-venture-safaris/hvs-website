@@ -189,6 +189,12 @@ def page_hunt(L, h):
             lbl = "Read the full guide:" if L.LANG == "en" else "Lea la guía completa:"
             story += f'<p class="guide-callout"><strong>{lbl}</strong> <a href="{L.PATHS["guides"]}{g[0]}/">{E(g[1])}</a></p>'
         secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
+    AREA_LINKS = {"astore-markhor": [("bunji-shaitan-nala", "Bunji and Shaitan Nala"), ("skb-skardu", "SKB, Skardu"), ("haramosh", "Haramosh Valley")],
+                  "himalayan-ibex": [("karambar", "Karambar"), ("khyber-upper-hunza", "Khyber, Upper Hunza"), ("ghulkin", "Ghulkin, Upper Hunza"), ("kvo-khunjerab", "KVO conservancy, Khunjerab")],
+                  "blue-sheep": [("shimshal", "Shimshal Valley")]}
+    if L.LANG == "en" and h["slug"] in AREA_LINKS:
+        al = "".join(f'<li><a class="guide-link" href="/hunting-areas/{s}/"><span>{E(n)}</span>{icon("arrow")}</a></li>' for s, n in AREA_LINKS[h["slug"]])
+        secs.append(section(f'<div class="narrow">{heading(None, {"astore-markhor": "Where we hunt Astore markhor", "himalayan-ibex": "Where we hunt Himalayan ibex", "blue-sheep": "Where we hunt blue sheep"}[h["slug"]], "See the valleys and our hunters' trophies from each one.", hid="ar-h")}<ul class="guide-list">{al}</ul></div>', cls="band-tight", label="ar-h"))
     if h["slug"] == "himalayan-ibex":
         es = L.LANG == "es"
         vh = "Vídeo: caza del íbice del Himalaya en Pakistán" if es else "Watch a Himalayan ibex hunt in Pakistan"
@@ -783,6 +789,40 @@ def pages_content():
         rich_page(f"/{slug}/", meta, body, [home, ("Packages", "/hunting-packages/"), (crumb, None)], ld_type="WebPage", extra_ld=[trip])
     # hunting videos
     page_videos(home)
+    # hunting areas (one page per valley where we hunt, with our own trophies there)
+    gal = {g[0]: g for g in GALLERY}
+    areas = []
+    for f in glob.glob(os.path.join(cdir, "areas", "*.md")):
+        meta, body = parse_front(open(f).read())
+        areas.append((meta, body))
+    areas.sort(key=lambda x: int(x[0].get("order", "99")))
+    ahub = ("Hunting areas", "/hunting-areas/")
+    for meta, body in areas:
+        path = f"/hunting-areas/{meta['slug']}/"
+        tro = [t.strip() for t in meta.get("trophies", "").split(",") if t.strip() in gal]
+        figs = "".join(f'<figure class="tw-item">{picture(k, gal[k][2], "(max-width: 600px) 100vw, 33vw")}<figcaption>{E(gal[k][2])}</figcaption></figure>' for k in tro)
+        others = "".join(f'<li><a class="guide-link" href="/hunting-areas/{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("species", ""))}</small></span>{icon("arrow")}</a></li>'
+                         for m, _ in areas if m["slug"] != meta["slug"])
+        extra = (section(heading("Our hunters here", f'Trophies from {meta["h1"].split(" in ", 1)[-1]}', hid="at-h") + f'<div class="tw-grid">{figs}</div>', label="at-h") if figs else "") + \
+                section(f'<div class="narrow">{heading(None, "Other areas where we hunt", hid="ao-h")}<ul class="guide-list">{others}</ul></div>', cls="band-tight", label="ao-h")
+        place = {"@context": "https://schema.org", "@type": "TouristDestination", "name": meta["h1"].split(" in ", 1)[-1].replace("the ", "", 1),
+                 "description": meta.get("description", ""), "url": SITE + path, "touristType": "Trophy hunters",
+                 "containedInPlace": {"@type": "Place", "name": "Gilgit-Baltistan, Pakistan"},
+                 "image": [SITE + f'/assets/img/{k}-{C.IMAGES[k]["sizes"][-1]}.jpg' for k in tro[:4]]}
+        rich_page(path, meta, body, [home, ahub, (meta["h1"], None)], ld_type="Article", eyebrow="Hunting areas", extra_html=extra, extra_ld=[place],
+                  byline='By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, professional hunter · Hunt Venture Safaris, guiding hunts in Gilgit-Baltistan since 1996')
+    if areas:
+        cards = "".join(f'<li><a class="guide-link" href="/hunting-areas/{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("lede", ""))}</small></span>{icon("arrow")}</a></li>' for m, _ in areas)
+        hbody = f'''<div class="wrap page-head">{breadcrumb(EN, [home, (ahub[0], None)])}{heading("Where we hunt", "Hunting areas in Gilgit-Baltistan", "The valleys where our hunters have taken their Astore markhor, Himalayan ibex and blue sheep, each with photos of our own trophies from that area.", level=1)}</div>
+<section class="band band-tight"><div class="wrap narrow"><ul class="guide-list">{cards}</ul>
+<p>We also hunt Kashmir markhor in <a href="/hunting-in-chitral/">Chitral</a>, and Sulaiman markhor, Sindh ibex and urial in <a href="/hunting-in-balochistan-and-sindh/">Balochistan and Sindh</a>.</p></div></section>
+{cta_band(EN, EN.HOME["cta_h2"], EN.HOME["cta_text"])}'''
+        hld = [breadcrumb_ld([home, (ahub[0], None)]), {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hunting areas in Gilgit-Baltistan",
+               "url": SITE + "/hunting-areas/", "publisher": {"@id": C.ORG_ID},
+               "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"/hunting-areas/{m['slug']}/", "name": m["h1"]} for i, (m, _) in enumerate(areas)]}}]
+        write("/hunting-areas/", page(EN, path="/hunting-areas/", title="Hunting Areas in Gilgit-Baltistan: Markhor, Ibex, Blue Sheep | HVS",
+              description="Where we hunt in Gilgit-Baltistan: Bunji, SKB Skardu and Haramosh for markhor, Karambar and Upper Hunza for ibex, Shimshal for blue sheep, with our trophies.",
+              body=hbody, current="hunts", ld=hld), "en")
     # regions
     hub = ("Hunting in Pakistan", "/hunting-in-pakistan/")
     regions = []

@@ -20,6 +20,16 @@ Gilgit-Baltistan is where the Karakoram, the Himalaya and the Hindu Kush meet. I
 
 Ibex and blue sheep can be combined in one trip. See our [rates](/hunts/) for current prices.
 
+## The valleys where we hunt
+
+Each area has its own page, with photos of our hunters' trophies from that valley:
+
+- **Astore markhor:** [Bunji and Shaitan Nala](/hunting-areas/bunji-shaitan-nala/), [SKB, Skardu](/hunting-areas/skb-skardu/), [Haramosh Valley](/hunting-areas/haramosh/)
+- **Himalayan ibex:** [Karambar](/hunting-areas/karambar/), [Khyber, Upper Hunza](/hunting-areas/khyber-upper-hunza/), [Ghulkin](/hunting-areas/ghulkin/), [KVO conservancy, Khunjerab](/hunting-areas/kvo-khunjerab/)
+- **Blue sheep:** [Shimshal Valley](/hunting-areas/shimshal/)
+
+See all [hunting areas](/hunting-areas/).
+
 ## How hunting is managed here
 
 Hunting in Gilgit-Baltistan is run by the Gilgit-Baltistan Wildlife and Parks Department through community-controlled hunting areas. Each autumn the department auctions a fixed number of trophy permits per species, and about 80% of each permit fee goes to the community of the valley where the animal is hunted. That money pays for village game watchers and local projects, which is why markhor and ibex numbers have recovered. Read more on our [conservation page](/conservation/) and in [Astore markhor hunting cost](/hunting-in-pakistan/astore-markhor-hunting-cost/), which lists four seasons of auction results.
