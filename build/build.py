@@ -276,24 +276,37 @@ def page_plan(L):
     months = f'<option value="">{E(P["f_month_any"])}</option>' + "".join(f'<option>{E(m)}</option>' for m in P["months"])
     req = f'<span class="hvs-req" aria-hidden="true"> *</span>'
     steps = "".join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in P["next_steps"])
-    labels = {k: P[k] for k in P if k.startswith("msg_") or k in ("send_failed", "sending", "copied", "err_name", "err_contact", "err_email", "err_consent", "err_summary")}
+    labels = {k: P[k] for k in P if k.startswith("msg_") or k in ("send_failed", "sending", "copied", "err_name", "err_contact", "err_email", "err_consent", "err_summary", "step_of")}
     form = f'''<form class="enquiry" id="enquiry" novalidate data-endpoint="" data-thanks="{L.PATHS["thanks"]}" data-lang="{L.LANG}">
   <div class="form-error hvs-note" id="form-error" hidden tabindex="-1">{icon("info")}<div><strong>{E(P["err_summary"])}</strong></div></div>
   <div class="hvs-form">
+    <div class="fstep" data-step="1"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">1</span>{E(P["q_hunt"])}</h2><div class="fstep-body">
     <fieldset class="hvs-field hvs-field-full hvs-chips" id="f-hunt"><legend class="hvs-label">{E(P["f_hunt"])}</legend><span class="hvs-help">{E(P["f_hunt_help"])}</span><div class="chip-row">{chips}</div></fieldset>
+    </div></div>
+    <div class="fstep" data-step="2"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">2</span>{E(P["q_month"])}</h2><div class="fstep-body">
     <div class="hvs-field"><label class="hvs-label" for="month">{E(P["f_month"])}</label><select class="hvs-select" id="month" name="month">{months}</select></div>
+    </div></div>
+    <div class="fstep" data-step="3"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">3</span>{E(P["q_party"])}</h2><div class="fstep-body">
     <div class="hvs-field two-num">
       <div><label class="hvs-label" for="hunters">{E(P["f_hunters"])}</label><input class="hvs-input" id="hunters" name="hunters" type="number" min="1" max="10" value="1" inputmode="numeric"></div>
       <div><label class="hvs-label" for="companions">{E(P["f_companions"])}</label><input class="hvs-input" id="companions" name="companions" type="number" min="0" max="10" value="0" inputmode="numeric"></div>
     </div>
+    </div></div>
+    <div class="fstep" data-step="4"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">4</span>{E(P["q_name"])}</h2><div class="fstep-body">
     <div class="hvs-field" id="fld-name"><label class="hvs-label" for="name">{E(P["f_name"])}{req}</label><input class="hvs-input" id="name" name="name" autocomplete="name" required aria-describedby="err-name"><span class="hvs-error" id="err-name" hidden></span></div>
     <div class="hvs-field"><label class="hvs-label" for="country">{E(P["f_country"])}</label><input class="hvs-input" id="country" name="country" autocomplete="country-name"></div>
+    </div></div>
+    <div class="fstep" data-step="5"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">5</span>{E(P["q_contact"])}</h2><span class="fstep-help">{E(P["q_contact_help"])}</span><div class="fstep-body">
     <div class="hvs-field" id="fld-email"><label class="hvs-label" for="email">{E(P["f_email"])}</label><input class="hvs-input" id="email" name="email" type="email" autocomplete="email" aria-describedby="err-email"><span class="hvs-error" id="err-email" hidden></span></div>
     <div class="hvs-field"><label class="hvs-label" for="phone">{E(P["f_phone"])}</label><input class="hvs-input" id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-help"><span class="hvs-help" id="phone-help">{E(P["f_phone_help"])}</span></div>
+    </div></div>
+    <div class="fstep" data-step="6"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">6</span>{E(P["q_more"])}</h2><div class="fstep-body">
     <div class="hvs-field hvs-field-full"><label class="hvs-label" for="message">{E(P["f_message"])}</label><textarea class="hvs-textarea" id="message" name="message" placeholder="{E(P["f_message_ph"])}"></textarea></div>
     <div class="hvs-field hvs-field-full" id="fld-consent"><label class="consent"><input type="checkbox" id="consent" name="consent" required aria-describedby="err-consent"> <span>{E(P["f_consent"])} <a href="/privacy/">{E(P["f_privacy"])}</a></span></label><span class="hvs-error" id="err-consent" hidden></span></div>
+    </div></div>
     <input type="hidden" name="source" id="source" value="website">
-    <div class="hvs-field-full"><button class="hvs-btn hvs-btn-primary hvs-btn-lg" type="submit">{E(P["f_submit"])}</button></div>
+    <div class="fstep-nav hvs-field-full"><button class="hvs-btn hvs-btn-secondary hvs-btn-lg fstep-back" type="button" hidden>{E(P["btn_back"])}</button><button class="hvs-btn hvs-btn-primary hvs-btn-lg fstep-next" type="button" hidden>{E(P["btn_next"])}</button><button class="hvs-btn hvs-btn-primary hvs-btn-lg" type="submit">{E(P["f_submit"])}</button><span class="fstep-hint" hidden>{E(P["enter_hint"])}</span></div>
+    <div class="fstep-progress" hidden><div class="fstep-bar"><span></span></div><span class="fstep-count"></span></div>
   </div>
   <div class="send-panel" id="send-panel" hidden tabindex="-1">
     <div class="hvs-success">{icon("check")}<div><strong>{E(P["send_h"])}</strong><p>{E(P["send_text"])}</p></div></div>

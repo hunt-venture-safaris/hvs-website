@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/public-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/libre-caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/hvs.css?v=23883568">
+<link rel="stylesheet" href="/assets/css/hvs.css?v=a835a6e2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.huntventuresafaris.com/"}, {"@type": "ListItem", "position": 2, "name": "Plan your hunt"}]}</script>
 </head>
 <body class="">
@@ -41,27 +41,40 @@
   <div class="plan-form"><form class="enquiry" id="enquiry" novalidate data-endpoint="" data-thanks="/thank-you/" data-lang="en">
   <div class="form-error hvs-note" id="form-error" hidden tabindex="-1"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><div><strong>Please check the highlighted fields.</strong></div></div>
   <div class="hvs-form">
+    <div class="fstep" data-step="1"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">1</span>Which animals would you like to hunt?</h2><div class="fstep-body">
     <fieldset class="hvs-field hvs-field-full hvs-chips" id="f-hunt"><legend class="hvs-label">Which hunt?</legend><span class="hvs-help">Choose one or more.</span><div class="chip-row"><label class="hvs-chip"><input type="checkbox" name="hunt" value="astore-markhor" data-label="Astore Markhor"><span>Astore Markhor</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="kashmir-markhor" data-label="Kashmir Markhor"><span>Kashmir Markhor</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="himalayan-ibex" data-label="Himalayan Ibex"><span>Himalayan Ibex</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="blue-sheep" data-label="Blue Sheep"><span>Blue Sheep</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="blanford-urial-sindh-ibex" data-label="Blandford Urial &amp; Sindh Ibex"><span>Blandford Urial &amp; Sindh Ibex</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="sulaiman-markhor" data-label="Sulaiman Markhor"><span>Sulaiman Markhor</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="punjab-urial" data-label="Punjab Urial"><span>Punjab Urial</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="not-sure" data-label="Not sure yet"><span>Not sure yet</span></label></div></fieldset>
+    </div></div>
+    <div class="fstep" data-step="2"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">2</span>When would you like to come?</h2><div class="fstep-body">
     <div class="hvs-field"><label class="hvs-label" for="month">Preferred month</label><select class="hvs-select" id="month" name="month"><option value="">Flexible</option><option>November</option><option>December</option><option>January</option><option>February</option><option>March</option><option>April</option></select></div>
+    </div></div>
+    <div class="fstep" data-step="3"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">3</span>How many people are travelling?</h2><div class="fstep-body">
     <div class="hvs-field two-num">
       <div><label class="hvs-label" for="hunters">Hunters</label><input class="hvs-input" id="hunters" name="hunters" type="number" min="1" max="10" value="1" inputmode="numeric"></div>
       <div><label class="hvs-label" for="companions">Non-hunting companions</label><input class="hvs-input" id="companions" name="companions" type="number" min="0" max="10" value="0" inputmode="numeric"></div>
     </div>
+    </div></div>
+    <div class="fstep" data-step="4"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">4</span>Nice to meet you. What is your name?</h2><div class="fstep-body">
     <div class="hvs-field" id="fld-name"><label class="hvs-label" for="name">Your name<span class="hvs-req" aria-hidden="true"> *</span></label><input class="hvs-input" id="name" name="name" autocomplete="name" required aria-describedby="err-name"><span class="hvs-error" id="err-name" hidden></span></div>
     <div class="hvs-field"><label class="hvs-label" for="country">Country of residence</label><input class="hvs-input" id="country" name="country" autocomplete="country-name"></div>
+    </div></div>
+    <div class="fstep" data-step="5"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">5</span>How can we reach you?</h2><span class="fstep-help">Email or WhatsApp, at least one. We usually reply within 10–15 minutes.</span><div class="fstep-body">
     <div class="hvs-field" id="fld-email"><label class="hvs-label" for="email">Email</label><input class="hvs-input" id="email" name="email" type="email" autocomplete="email" aria-describedby="err-email"><span class="hvs-error" id="err-email" hidden></span></div>
     <div class="hvs-field"><label class="hvs-label" for="phone">WhatsApp or phone</label><input class="hvs-input" id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-help"><span class="hvs-help" id="phone-help">Include your country code.</span></div>
+    </div></div>
+    <div class="fstep" data-step="6"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">6</span>Anything else we should know?</h2><div class="fstep-body">
     <div class="hvs-field hvs-field-full"><label class="hvs-label" for="message">Anything else we should know?</label><textarea class="hvs-textarea" id="message" name="message" placeholder="Previous mountain hunts, fitness, combining species, dates you cannot travel"></textarea></div>
     <div class="hvs-field hvs-field-full" id="fld-consent"><label class="consent"><input type="checkbox" id="consent" name="consent" required aria-describedby="err-consent"> <span>I agree that Hunt Venture Safaris may use these details to reply to my enquiry. <a href="/privacy/">Privacy policy</a></span></label><span class="hvs-error" id="err-consent" hidden></span></div>
+    </div></div>
     <input type="hidden" name="source" id="source" value="website">
-    <div class="hvs-field-full"><button class="hvs-btn hvs-btn-primary hvs-btn-lg" type="submit">Prepare my enquiry</button></div>
+    <div class="fstep-nav hvs-field-full"><button class="hvs-btn hvs-btn-secondary hvs-btn-lg fstep-back" type="button" hidden>Back</button><button class="hvs-btn hvs-btn-primary hvs-btn-lg fstep-next" type="button" hidden>Next</button><button class="hvs-btn hvs-btn-primary hvs-btn-lg" type="submit">Prepare my enquiry</button><span class="fstep-hint" hidden>or press Enter</span></div>
+    <div class="fstep-progress" hidden><div class="fstep-bar"><span></span></div><span class="fstep-count"></span></div>
   </div>
   <div class="send-panel" id="send-panel" hidden tabindex="-1">
     <div class="hvs-success"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Your enquiry is ready to send</strong><p>Send it on WhatsApp for the fastest reply, or by email. Both open with your enquiry already written.</p></div></div>
     <pre class="send-preview" id="send-preview"></pre>
     <div class="send-actions"><a class="hvs-btn hvs-btn-primary hvs-btn-lg" id="send-wa" href="#" rel="noopener"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z"/></svg> Send on WhatsApp</a><a class="hvs-btn hvs-btn-secondary hvs-btn-lg" id="send-mail" href="#"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg> Send by email</a><button class="hvs-btn hvs-btn-tertiary" type="button" id="send-copy"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 011-1h10"/></svg> Copy enquiry</button></div>
   </div>
-  <script type="application/json" id="form-i18n">{"err_name": "Enter your name so we know who to reply to.", "err_contact": "Enter an email address or a WhatsApp number so we can reply.", "err_email": "Enter an email address in the format name@example.com.", "err_consent": "Tick the box so we can use your details to reply.", "err_summary": "Please check the highlighted fields.", "copied": "Copied", "msg_intro": "Hunt enquiry via huntventuresafaris.com", "msg_hunt": "Hunt", "msg_month": "Preferred month", "msg_hunters": "Hunters", "msg_companions": "Non-hunting companions", "msg_name": "Name", "msg_email": "Email", "msg_phone": "WhatsApp/phone", "msg_country": "Country", "msg_source": "Source", "sending": "Sending…", "send_failed": "We could not send the form. Please send your enquiry on WhatsApp or by email instead."}</script>
+  <script type="application/json" id="form-i18n">{"step_of": "Step {n} of {t}", "err_name": "Enter your name so we know who to reply to.", "err_contact": "Enter an email address or a WhatsApp number so we can reply.", "err_email": "Enter an email address in the format name@example.com.", "err_consent": "Tick the box so we can use your details to reply.", "err_summary": "Please check the highlighted fields.", "copied": "Copied", "msg_intro": "Hunt enquiry via huntventuresafaris.com", "msg_hunt": "Hunt", "msg_month": "Preferred month", "msg_hunters": "Hunters", "msg_companions": "Non-hunting companions", "msg_name": "Name", "msg_email": "Email", "msg_phone": "WhatsApp/phone", "msg_country": "Country", "msg_source": "Source", "sending": "Sending…", "send_failed": "We could not send the form. Please send your enquiry on WhatsApp or by email instead."}</script>
 </form></div>
   <aside class="plan-aside">
     <div class="next-steps"><h2 class="h3">What happens next</h2><ol><li><b>We reply</b><span>Usually within 10–15 minutes, with availability and the 2027–28 rate.</span></li><li><b>We agree the plan</b><span>Dates, party size, any extra days or species, and a written offer.</span></li><li><b>You confirm</b><span>A 50% deposit confirms your hunt; the balance is due 20 days before the hunt starts.</span></li><li><b>We prepare</b><span>Permit, firearm documents and visa assistance, then we meet you on arrival.</span></li></ol></div>
@@ -103,6 +116,6 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9JTYY8MBJT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9JTYY8MBJT',{client_storage:'none',anonymize_ip:true});</script>
-<script src="/assets/js/site.js?v=e22bc820" defer></script>
+<script src="/assets/js/site.js?v=7e62f292" defer></script>
 </body>
 </html>

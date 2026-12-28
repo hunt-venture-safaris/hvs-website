@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/public-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/libre-caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/hvs.css?v=23883568">
+<link rel="stylesheet" href="/assets/css/hvs.css?v=a835a6e2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.huntventuresafaris.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Planifique su cacería"}]}</script>
 </head>
 <body class="">
@@ -41,27 +41,40 @@
   <div class="plan-form"><form class="enquiry" id="enquiry" novalidate data-endpoint="" data-thanks="/es/gracias/" data-lang="es">
   <div class="form-error hvs-note" id="form-error" hidden tabindex="-1"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><div><strong>Revise los campos marcados.</strong></div></div>
   <div class="hvs-form">
+    <div class="fstep" data-step="1"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">1</span>¿Qué animales le gustaría cazar?</h2><div class="fstep-body">
     <fieldset class="hvs-field hvs-field-full hvs-chips" id="f-hunt"><legend class="hvs-label">¿Qué cacería le interesa?</legend><span class="hvs-help">Elija una o varias.</span><div class="chip-row"><label class="hvs-chip"><input type="checkbox" name="hunt" value="astore-markhor" data-label="Markhor de Astore"><span>Markhor de Astore</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="kashmir-markhor" data-label="Markhor de Cachemira"><span>Markhor de Cachemira</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="himalayan-ibex" data-label="Íbice del Himalaya"><span>Íbice del Himalaya</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="blue-sheep" data-label="Carnero azul"><span>Carnero azul</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="blanford-urial-sindh-ibex" data-label="Urial de Blanford e íbice de Sind"><span>Urial de Blanford e íbice de Sind</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="sulaiman-markhor" data-label="Markhor de Suleiman"><span>Markhor de Suleiman</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="punjab-urial" data-label="Urial del Punjab"><span>Urial del Punjab</span></label><label class="hvs-chip"><input type="checkbox" name="hunt" value="not-sure" data-label="Aún no lo sé"><span>Aún no lo sé</span></label></div></fieldset>
+    </div></div>
+    <div class="fstep" data-step="2"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">2</span>¿Cuándo le gustaría venir?</h2><div class="fstep-body">
     <div class="hvs-field"><label class="hvs-label" for="month">Mes preferido</label><select class="hvs-select" id="month" name="month"><option value="">Flexible</option><option>Noviembre</option><option>Diciembre</option><option>Enero</option><option>Febrero</option><option>Marzo</option><option>Abril</option></select></div>
+    </div></div>
+    <div class="fstep" data-step="3"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">3</span>¿Cuántas personas viajan?</h2><div class="fstep-body">
     <div class="hvs-field two-num">
       <div><label class="hvs-label" for="hunters">Cazadores</label><input class="hvs-input" id="hunters" name="hunters" type="number" min="1" max="10" value="1" inputmode="numeric"></div>
       <div><label class="hvs-label" for="companions">Acompañantes no cazadores</label><input class="hvs-input" id="companions" name="companions" type="number" min="0" max="10" value="0" inputmode="numeric"></div>
     </div>
+    </div></div>
+    <div class="fstep" data-step="4"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">4</span>Encantados. ¿Cómo se llama?</h2><div class="fstep-body">
     <div class="hvs-field" id="fld-name"><label class="hvs-label" for="name">Nombre<span class="hvs-req" aria-hidden="true"> *</span></label><input class="hvs-input" id="name" name="name" autocomplete="name" required aria-describedby="err-name"><span class="hvs-error" id="err-name" hidden></span></div>
     <div class="hvs-field"><label class="hvs-label" for="country">País de residencia</label><input class="hvs-input" id="country" name="country" autocomplete="country-name"></div>
+    </div></div>
+    <div class="fstep" data-step="5"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">5</span>¿Cómo podemos contactarle?</h2><span class="fstep-help">Email o WhatsApp, al menos uno. Solemos responder en 10–15 minutos.</span><div class="fstep-body">
     <div class="hvs-field" id="fld-email"><label class="hvs-label" for="email">Correo electrónico</label><input class="hvs-input" id="email" name="email" type="email" autocomplete="email" aria-describedby="err-email"><span class="hvs-error" id="err-email" hidden></span></div>
     <div class="hvs-field"><label class="hvs-label" for="phone">WhatsApp o teléfono</label><input class="hvs-input" id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-help"><span class="hvs-help" id="phone-help">Incluya el prefijo internacional.</span></div>
+    </div></div>
+    <div class="fstep" data-step="6"><h2 class="fstep-q" tabindex="-1"><span class="fstep-n">6</span>¿Algo más que debamos saber?</h2><div class="fstep-body">
     <div class="hvs-field hvs-field-full"><label class="hvs-label" for="message">¿Algo más que debamos saber?</label><textarea class="hvs-textarea" id="message" name="message" placeholder="Cacerías de montaña anteriores, forma física, combinación de especies, fechas en las que no puede viajar"></textarea></div>
     <div class="hvs-field hvs-field-full" id="fld-consent"><label class="consent"><input type="checkbox" id="consent" name="consent" required aria-describedby="err-consent"> <span>Acepto que Hunt Venture Safaris utilice estos datos para responder a mi consulta. <a href="/privacy/">Política de privacidad</a></span></label><span class="hvs-error" id="err-consent" hidden></span></div>
+    </div></div>
     <input type="hidden" name="source" id="source" value="website">
-    <div class="hvs-field-full"><button class="hvs-btn hvs-btn-primary hvs-btn-lg" type="submit">Preparar mi consulta</button></div>
+    <div class="fstep-nav hvs-field-full"><button class="hvs-btn hvs-btn-secondary hvs-btn-lg fstep-back" type="button" hidden>Atrás</button><button class="hvs-btn hvs-btn-primary hvs-btn-lg fstep-next" type="button" hidden>Siguiente</button><button class="hvs-btn hvs-btn-primary hvs-btn-lg" type="submit">Preparar mi consulta</button><span class="fstep-hint" hidden>o pulse Intro</span></div>
+    <div class="fstep-progress" hidden><div class="fstep-bar"><span></span></div><span class="fstep-count"></span></div>
   </div>
   <div class="send-panel" id="send-panel" hidden tabindex="-1">
     <div class="hvs-success"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Su consulta está lista para enviar</strong><p>Envíela por WhatsApp para recibir la respuesta más rápida, o por correo electrónico. En ambos casos se abrirá con su consulta ya redactada.</p></div></div>
     <pre class="send-preview" id="send-preview"></pre>
     <div class="send-actions"><a class="hvs-btn hvs-btn-primary hvs-btn-lg" id="send-wa" href="#" rel="noopener"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z"/></svg> Enviar por WhatsApp</a><a class="hvs-btn hvs-btn-secondary hvs-btn-lg" id="send-mail" href="#"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg> Enviar por correo</a><button class="hvs-btn hvs-btn-tertiary" type="button" id="send-copy"><svg class="hvs-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 011-1h10"/></svg> Copiar consulta</button></div>
   </div>
-  <script type="application/json" id="form-i18n">{"err_name": "Indique su nombre para saber a quién responder.", "err_contact": "Indique un correo electrónico o un número de WhatsApp para que podamos responderle.", "err_email": "Indique un correo electrónico con el formato nombre@ejemplo.com.", "err_consent": "Marque la casilla para que podamos usar sus datos y responderle.", "err_summary": "Revise los campos marcados.", "copied": "Copiado", "msg_intro": "Consulta de caza desde huntventuresafaris.com (ES)", "msg_hunt": "Cacería", "msg_month": "Mes preferido", "msg_hunters": "Cazadores", "msg_companions": "Acompañantes", "msg_name": "Nombre", "msg_email": "Correo", "msg_phone": "WhatsApp/teléfono", "msg_country": "País", "msg_source": "Origen", "sending": "Enviando…", "send_failed": "No hemos podido enviar el formulario. Envíenos su consulta por WhatsApp o por correo electrónico."}</script>
+  <script type="application/json" id="form-i18n">{"step_of": "Paso {n} de {t}", "err_name": "Indique su nombre para saber a quién responder.", "err_contact": "Indique un correo electrónico o un número de WhatsApp para que podamos responderle.", "err_email": "Indique un correo electrónico con el formato nombre@ejemplo.com.", "err_consent": "Marque la casilla para que podamos usar sus datos y responderle.", "err_summary": "Revise los campos marcados.", "copied": "Copiado", "msg_intro": "Consulta de caza desde huntventuresafaris.com (ES)", "msg_hunt": "Cacería", "msg_month": "Mes preferido", "msg_hunters": "Cazadores", "msg_companions": "Acompañantes", "msg_name": "Nombre", "msg_email": "Correo", "msg_phone": "WhatsApp/teléfono", "msg_country": "País", "msg_source": "Origen", "sending": "Enviando…", "send_failed": "No hemos podido enviar el formulario. Envíenos su consulta por WhatsApp o por correo electrónico."}</script>
 </form></div>
   <aside class="plan-aside">
     <div class="next-steps"><h2 class="h3">Próximos pasos</h2><ol><li><b>Le respondemos</b><span>Normalmente en 10–15 minutos, con la disponibilidad y el precio 2027–28.</span></li><li><b>Acordamos el programa</b><span>Fechas, número de personas, días o especies adicionales y una oferta por escrito.</span></li><li><b>Usted confirma</b><span>Un depósito del 50 % confirma su cacería; el resto se abona 20 días antes del inicio de la cacería.</span></li><li><b>Lo preparamos todo</b><span>Permiso, documentación de armas y ayuda con el visado; después, le recibimos a su llegada.</span></li></ol></div>
@@ -103,6 +116,6 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9JTYY8MBJT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9JTYY8MBJT',{client_storage:'none',anonymize_ip:true});</script>
-<script src="/assets/js/site.js?v=e22bc820" defer></script>
+<script src="/assets/js/site.js?v=7e62f292" defer></script>
 </body>
 </html>

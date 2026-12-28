@@ -96,6 +96,64 @@
     return { text: lines.join('\n'), hunts: hunts };
   }
 
+  /* One question at a time (Typeform style). Without JavaScript the whole form shows as before. */
+  var steps = Array.prototype.slice.call(form.querySelectorAll('.fstep'));
+  var cur = 0;
+  var nextBtn = form.querySelector('.fstep-next'), backBtn = form.querySelector('.fstep-back');
+  var submitBtn = form.querySelector('button[type="submit"]'), hint = form.querySelector('.fstep-hint');
+  var prog = form.querySelector('.fstep-progress');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function validStep(i) {
+    var n = steps[i] && steps[i].getAttribute('data-step');
+    if (n === '4') {
+      var nm = form.elements.name.value.trim();
+      setError('fld-name', 'err-name', nm ? '' : T.err_name);
+      if (!nm) { form.elements.name.focus(); return false; }
+    }
+    if (n === '5') {
+      var em = form.elements.email.value.trim(), ph = form.elements.phone.value.trim();
+      var bad = em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+      setError('fld-email', 'err-email', !em && !ph ? T.err_contact : (bad ? T.err_email : ''));
+      if ((!em && !ph) || bad) { form.elements.email.focus(); return false; }
+    }
+    return true;
+  }
+  function show(i, dir) {
+    cur = Math.max(0, Math.min(steps.length - 1, i));
+    steps.forEach(function (s, k) {
+      s.hidden = k !== cur;
+      s.classList.remove('in-next', 'in-back');
+      if (k === cur && !reduce && dir) { void s.offsetWidth; s.classList.add(dir > 0 ? 'in-next' : 'in-back'); }
+    });
+    var last = cur === steps.length - 1;
+    backBtn.hidden = cur === 0;
+    nextBtn.hidden = last;
+    submitBtn.hidden = !last;
+    if (hint) hint.hidden = last;
+    prog.querySelector('.fstep-bar span').style.width = Math.round((cur + 1) / steps.length * 100) + '%';
+    prog.querySelector('.fstep-count').textContent = (T.step_of || 'Step {n} of {t}').replace('{n}', cur + 1).replace('{t}', steps.length);
+    if (dir) {
+      var q = steps[cur].querySelector('.fstep-q');
+      var top = form.getBoundingClientRect().top + scrollY - 110;
+      if (scrollY > top) scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+      var field = steps[cur].querySelector('input:not([type="checkbox"]):not([type="hidden"]), select, textarea');
+      setTimeout(function () { (field && matchMedia('(pointer: fine)').matches ? field : q).focus({ preventScroll: true }); }, reduce ? 0 : 260);
+      try { if (window.gtag) gtag('event', 'enquiry_step', { step: cur + 1 }); } catch (e) {}
+    }
+  }
+  if (steps.length) {
+    form.classList.add('is-stepped');
+    prog.hidden = false;
+    nextBtn.addEventListener('click', function () { if (validStep(cur)) show(cur + 1, 1); });
+    backBtn.addEventListener('click', function () { show(cur - 1, -1); });
+    form.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA' && e.target.type !== 'submit' && cur < steps.length - 1 && !e.target.closest('.send-panel')) {
+        e.preventDefault(); if (validStep(cur)) show(cur + 1, 1);
+      }
+    });
+    show(0, 0);
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var name = form.elements.name.value.trim(), email = form.elements.email.value.trim(), phone = form.elements.phone.value.trim();
@@ -107,6 +165,11 @@
     var consent = form.elements.consent.checked;
     setError('fld-consent', 'err-consent', consent ? '' : T.err_consent); if (!consent) ok = false;
     var summary = document.getElementById('form-error');
+    if (!ok && steps.length) {
+      var errStep = form.querySelector('[data-state="error"]');
+      var st = errStep && errStep.closest('.fstep');
+      if (st && st.hidden) { show(steps.indexOf(st), -1); return; }
+    }
     if (!ok) {
       summary.hidden = false; summary.focus();
       var first = form.querySelector('[data-state="error"] input');
