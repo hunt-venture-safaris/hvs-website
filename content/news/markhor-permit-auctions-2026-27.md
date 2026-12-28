@@ -11,6 +11,9 @@ related_hunts: astore-markhor, kashmir-markhor, sulaiman-markhor
 ---
 > **In short:** Three Astore markhor permits in Gilgit-Baltistan sold for $294,000 to $356,000. Four Kashmir markhor permits in Khyber Pakhtunkhwa sold for $260,000 to $335,600, a total of about $1.21 million. Both are well above recent seasons. We expect 2027–28 permits to sell in a similar range.
 
+
+For the hunts that have taken place on these permits so far, with horn sizes, see our [2026–27 season hunt reports](/news/hunting-season-2026-27-hunt-reports/).
+
 ## Gilgit-Baltistan: Astore markhor
 
 The Gilgit-Baltistan Wildlife and Parks Department auctioned three Astore markhor permits for 2026–27 against a base price of $200,000. They sold for **$356,000, $301,000 and $294,000** ([Dawn](https://www.dawn.com/news/2028988)).
