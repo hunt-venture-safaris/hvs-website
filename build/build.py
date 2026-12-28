@@ -117,6 +117,7 @@ def page_home(L):
   </div>
 </section>
 {C.trust(L)}
+{C.weather_band(L)}
 {section(heading(P["hunts_eyebrow"], P["hunts_h2"], P["hunts_lede"], hid="hunts-h") + f'<div class="card-grid card-grid-5">{cards}</div>', label="hunts-h")}
 {C.combos_band(L)}
 {C.pro_section(L)}

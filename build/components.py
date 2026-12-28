@@ -538,3 +538,31 @@ def packages_banner(L):
     <ul class="pk-icons" aria-label="{E("Trofeos" if es else "Trophies")}">{icons}</ul>
   </div>
 </div></div>'''
+
+
+WEATHER_PLACES = [  # (key, EN name, ES name, lat, lon, altitude m)
+    ("gilgit", "Gilgit", "Gilgit", 35.9208, 74.3080, 1500),
+    ("hunza", "Upper Hunza", "Alto Hunza", 36.3870, 74.8640, 2450),
+    ("skardu", "Skardu", "Skardu", 35.2971, 75.6333, 2230),
+    ("astore", "Astore", "Astore", 35.3660, 74.8570, 2600),
+    ("chitral", "Chitral", "Chitral", 35.8518, 71.7864, 1500),
+]
+
+
+def weather_band(L):
+    """10-day forecast for the towns nearest our hunting areas. Loaded in the browser from MET Norway (CC BY 4.0)."""
+    es = L.LANG == "es"
+    h2 = "Previsión del tiempo a 10 días" if es else "10-day weather forecast"
+    lede = ("Las zonas de caza están más altas y son más frías que estos pueblos." if es
+            else "Hunting areas are higher and colder than these towns.")
+    tabs = "".join(f'<button type="button" class="wx-tab" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-lat="{lat}" data-lon="{lon}" data-alt="{alt}" data-key="{k}">{E(es_n if es else en_n)}</button>'
+                   for i, (k, en_n, es_n, lat, lon, alt) in enumerate(WEATHER_PLACES))
+    credit = ('Datos: <a href="https://www.met.no/en" rel="nofollow noopener" target="_blank">MET Norway</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow noopener" target="_blank">CC BY 4.0</a>' if es
+              else 'Data: <a href="https://www.met.no/en" rel="nofollow noopener" target="_blank">MET Norway</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow noopener" target="_blank">CC BY 4.0</a>')
+    return f'''<section class="wx-band" aria-labelledby="wx-h" data-lang="{L.LANG}"><div class="wrap">
+  <div class="wx-head"><div><h2 class="h3" id="wx-h">{E(h2)}</h2><p class="wx-lede">{E(lede)}</p></div>
+  <div class="wx-controls"><div class="wx-tabs" role="tablist" aria-label="{E(h2)}">{tabs}</div>
+  <button type="button" class="wx-unit" aria-label="°C / °F">°C</button></div></div>
+  <div class="wx-days" aria-live="polite"><p class="wx-msg">{"Cargando la previsión…" if es else "Loading forecast…"}</p></div>
+  <p class="wx-credit">{credit}</p>
+</div></section>'''

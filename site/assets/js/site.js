@@ -83,6 +83,112 @@
     nums.forEach(function (el) { cio.observe(el); });
   }
 
+  /* 10-day weather forecast (MET Norway, CC BY 4.0). Loaded only when the strip comes into view; cached for an hour. */
+  var wx = document.querySelector('.wx-band');
+  if (wx) {
+    var es = wx.getAttribute('data-lang') === 'es';
+    var daysEl = wx.querySelector('.wx-days'), unitBtn = wx.querySelector('.wx-unit');
+    var unit = 'C';
+    try { unit = localStorage.getItem('hvs-unit') || (navigator.language === 'en-US' ? 'F' : 'C'); } catch (e) {}
+    var current = null, lastDays = null;
+    var ICON = {
+      sun: '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/>',
+      part: '<path d="M8.5 6.2a3.6 3.6 0 0 1 6.6 1.9"/><path d="M8.5 2.8v1.4M3.6 7.8H5M4.9 4.1l1 1"/><path d="M7.5 19.5h9.2a3.6 3.6 0 0 0 .3-7.2 5 5 0 0 0-9.6 1.2 3 3 0 0 0 .1 6z"/>',
+      cloud: '<path d="M6.5 18.5h10.8a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.4 3.3 3.3 0 0 0-.4 6.6z"/>',
+      rain: '<path d="M6.5 14.5h10.8a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.4 3.3 3.3 0 0 0-.4 6.6z"/><path d="M8.5 17.5l-1 2.5M12.5 17.5l-1 2.5M16.5 17.5l-1 2.5"/>',
+      snow: '<path d="M6.5 13.5h10.8a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.4 3.3 3.3 0 0 0-.4 6.6z"/><path d="M8 17.2v.1M12 19.2v.1M16 17.2v.1M10 21v.1M14 21v.1"/>',
+      fog: '<path d="M4 9h16M6 13h12M4 17h16"/>',
+      storm: '<path d="M6.5 14.5h10.8a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.4 3.3 3.3 0 0 0-.4 6.6z"/><path d="M12.5 15l-2 3.5h3l-2 3.5"/>'
+    };
+    var LABEL = es ? { sun: 'Despejado', part: 'Parcialmente nuboso', cloud: 'Nuboso', rain: 'Lluvia', snow: 'Nieve', fog: 'Niebla', storm: 'Tormenta' }
+                   : { sun: 'Clear', part: 'Partly cloudy', cloud: 'Cloudy', rain: 'Rain', snow: 'Snow', fog: 'Fog', storm: 'Thunder' };
+    var RANK = { sun: 0, part: 1, cloud: 2, fog: 3, rain: 4, snow: 5, storm: 6 };
+    var kind = function (code) {
+      code = code || '';
+      if (/thunder/.test(code)) return 'storm';
+      if (/snow|sleet/.test(code)) return 'snow';
+      if (/rain/.test(code)) return 'rain';
+      if (/fog/.test(code)) return 'fog';
+      if (/partlycloudy|fair/.test(code)) return 'part';
+      if (/cloudy/.test(code)) return 'cloud';
+      return 'sun';
+    };
+    var PKT = 5 * 3600 * 1000; /* Pakistan time, UTC+5 all year */
+    var toDays = function (data) {
+      var by = {}, order = [];
+      (data.properties && data.properties.timeseries || []).forEach(function (ts) {
+        var t = new Date(ts.time).getTime() + PKT, d = new Date(t), key = d.toISOString().slice(0, 10), hr = d.getUTCHours();
+        if (!by[key]) { by[key] = { date: key, max: -99, min: 99, prec: 0, sym: null, symRank: -1, midday: null }; order.push(key); }
+        var day = by[key], det = ts.data.instant.details, n1 = ts.data.next_1_hours, n6 = ts.data.next_6_hours, n12 = ts.data.next_12_hours;
+        var tmp = det.air_temperature;
+        if (typeof tmp === 'number') { day.max = Math.max(day.max, tmp); day.min = Math.min(day.min, tmp); }
+        if (n6 && n6.details) {
+          if (typeof n6.details.air_temperature_max === 'number') day.max = Math.max(day.max, n6.details.air_temperature_max);
+          if (typeof n6.details.air_temperature_min === 'number') day.min = Math.min(day.min, n6.details.air_temperature_min);
+        }
+        if (n1 && n1.details) day.prec += n1.details.precipitation_amount || 0;
+        else if (n6 && n6.details) day.prec += n6.details.precipitation_amount || 0;
+        var sc = (n6 && n6.summary && n6.summary.symbol_code) || (n12 && n12.summary && n12.summary.symbol_code) || (n1 && n1.summary && n1.summary.symbol_code);
+        if (sc) {
+          var k = kind(sc);
+          if (hr >= 11 && hr <= 13 && !day.midday) day.midday = k;
+          if (RANK[k] > day.symRank) { day.symRank = RANK[k]; day.sym = k; }
+        }
+      });
+      return order.map(function (k) { var d = by[k]; d.icon = (d.symRank >= 4 ? d.sym : d.midday || d.sym) || 'cloud'; return d; })
+                  .filter(function (d) { return d.max > -99; }).slice(0, 10);
+    };
+    var fmtT = function (c) { return Math.round(unit === 'F' ? c * 9 / 5 + 32 : c) + '°'; };
+    var render = function (days) {
+      lastDays = days;
+      unitBtn.textContent = '°' + unit;
+      var locale = es ? 'es-ES' : 'en-GB';
+      daysEl.innerHTML = days.map(function (d, i) {
+        var dt = new Date(d.date + 'T12:00:00Z');
+        var name = i === 0 ? (es ? 'Hoy' : 'Today') : dt.toLocaleDateString(locale, { weekday: 'short', timeZone: 'UTC' });
+        var dm = dt.toLocaleDateString(locale, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+        var pr = d.prec >= 0.5 ? '<span class="wx-prec">' + (Math.round(d.prec * 10) / 10) + ' mm</span>' : '<span class="wx-prec wx-dry">–</span>';
+        return '<div class="wx-day" role="listitem"><span class="wx-name">' + name + '</span><span class="wx-date">' + dm + '</span>' +
+          '<svg class="wx-ico wx-' + d.icon + '" viewBox="0 0 24 24" role="img" aria-label="' + LABEL[d.icon] + '">' + ICON[d.icon] + '</svg>' +
+          '<span class="wx-t"><b>' + fmtT(d.max) + '</b> <span>' + fmtT(d.min) + '</span></span>' + pr + '</div>';
+      }).join('');
+      daysEl.setAttribute('role', 'list');
+    };
+    var load = function (tab) {
+      current = tab;
+      wx.querySelectorAll('.wx-tab').forEach(function (b) { b.setAttribute('aria-selected', String(b === tab)); });
+      var lat = (+tab.getAttribute('data-lat')).toFixed(4), lon = (+tab.getAttribute('data-lon')).toFixed(4), alt = tab.getAttribute('data-alt');
+      var key = 'hvs-wx-' + tab.getAttribute('data-key');
+      try {
+        var c = JSON.parse(sessionStorage.getItem(key) || 'null');
+        if (c && Date.now() - c.at < 3600 * 1000) { render(c.days); return; }
+      } catch (e) {}
+      daysEl.classList.add('is-loading');
+      fetch('https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=' + lat + '&lon=' + lon + '&altitude=' + alt)
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (data) {
+          var days = toDays(data);
+          if (!days.length) throw new Error('empty');
+          try { sessionStorage.setItem(key, JSON.stringify({ at: Date.now(), days: days })); } catch (e) {}
+          if (current === tab) render(days);
+        })
+        .catch(function () { if (current === tab) daysEl.innerHTML = '<p class="wx-msg">' + (es ? 'La previsión no está disponible ahora mismo.' : 'The forecast is not available right now.') + '</p>'; })
+        .then(function () { daysEl.classList.remove('is-loading'); });
+    };
+    wx.querySelectorAll('.wx-tab').forEach(function (b) { b.addEventListener('click', function () { load(b); }); });
+    unitBtn.addEventListener('click', function () {
+      unit = unit === 'C' ? 'F' : 'C';
+      try { localStorage.setItem('hvs-unit', unit); } catch (e) {}
+      if (lastDays) render(lastDays);
+    });
+    unitBtn.textContent = '°' + unit;
+    var first = wx.querySelector('.wx-tab');
+    if ('IntersectionObserver' in window) {
+      var wio = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { wio.disconnect(); load(first); } }, { rootMargin: '300px 0px' });
+      wio.observe(wx);
+    } else load(first);
+  }
+
   /* Hunts filter by month */
   var filter = document.getElementById('month-filter');
   if (filter) {
