@@ -505,7 +505,7 @@ HUNTS = [
 
 HUNT_BY_SLUG = {h["slug"]: h for h in HUNTS}
 
-GUIDES = ["hunting-prices", "is-hunting-legal-in-pakistan", "astore-markhor-hunting-cost", "himalayan-ibex-hunting-cost", "markhor-vs-ibex", "hunting-seasons", "permits-and-cites", "trophy-export", "firearms", "travel-and-logistics", "choosing-a-hunting-outfitter-in-pakistan", "blue-sheep-vs-ibex", "non-hunting-companion"]
+GUIDES = ["hunting-prices", "is-hunting-legal-in-pakistan", "astore-markhor-hunting-cost", "himalayan-ibex-hunting-cost", "markhor-vs-ibex", "hunting-seasons", "permits-and-cites", "trophy-export", "firearms", "travel-and-logistics", "choosing-a-hunting-outfitter-in-pakistan", "blue-sheep-vs-ibex", "non-hunting-companion", "is-pakistan-safe-for-hunters"]
 # Display order: best and cleanest photos first.
 GALLERY = [
     ('ibex-snowpeaks', 'ibex', 'Mr Marwan from Lebanon with his Himalayan ibex in the KVO conservancy, Hunza', 'El Sr. Marwan, de Líbano, con su íbice del Himalaya en el coto de KVO, Hunza'),
