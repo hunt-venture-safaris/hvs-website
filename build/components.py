@@ -39,10 +39,8 @@ def picture(name, alt, sizes="100vw", eager=False, cls="", fit=None):
 
 def logo(L, href):
     return (f'<a class="site-logo hvs-focusable" href="{href}" aria-label="{E(L.UI["home_label"])}">'
-            '<picture><source srcset="/assets/brand/hvs-mark.svg" media="(max-width: 860px) and (prefers-color-scheme: light)">'
-            '<source srcset="/assets/brand/hvs-mark-reversed.svg" media="(max-width: 860px)">'
-            '<source srcset="/assets/brand/hvs-logo.svg" media="(prefers-color-scheme: light)">'
-            '<img src="/assets/brand/hvs-logo-reversed.svg" width="985" height="324" alt="Hunt Venture Safaris (Pvt) Limited"></picture></a>')
+            '<picture><source srcset="/assets/brand/hvs-mark.svg" media="(max-width: 860px)">'
+            '<img src="/assets/brand/hvs-logo.svg" width="985" height="324" alt="Hunt Venture Safaris (Pvt) Limited"></picture></a>')
 
 
 def wa_link(text=""):
@@ -188,7 +186,7 @@ def page(L, *, path, title, description, body, current=None, alt_path=None, alte
 <meta property="og:image" content="{SITE}{og_image}">
 <meta property="og:locale" content="{"es_ES" if L.LANG == "es" else "en_GB"}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1B211E">
+<meta name="theme-color" content="#FDFCF9"><meta name="color-scheme" content="light">
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -496,7 +494,7 @@ def trophy_wall(L):
         figs.append(f'<figure class="tw-item">{picture(img, alt, "(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw")}'
                     f'<figcaption><b>{E(sp)}</b><span>{E(who)} · {E(co)}</span><span class="tw-place">{E(place)}</span></figcaption></figure>')
     return section(heading("Trofeos" if es else "Trophies", h2, lede, hid="tw-h") + intro + f'<div class="tw-grid">{"".join(figs)}</div>'
-                   + f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">{E(more)} {icon("arrow")}</a></p>', label="tw-h")
+                   + f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{L.PATHS["gallery"]}">{E(more)} {icon("arrow")}</a></p>', cls="band-forest", label="tw-h")
 
 
 def combos_band(L, label="combos-h", h2=None, eyebrow=True):
@@ -514,7 +512,7 @@ def combos_band(L, label="combos-h", h2=None, eyebrow=True):
         cards.append(f'''<article class="combo-card"><a class="combo-link" href="{href}">{picture(img, name, "(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 25vw")}
 <div class="combo-body"><span class="combo-badge">{E(badge)}</span><h3>{E(name)}</h3><p>{E(sp)}</p><p class="combo-price">{E(pr)}</p><span class="combo-more">{E(more)} {icon("arrow")}</span></div></a></article>''')
     eb = ("Paquetes" if es else "Packages") if eyebrow else None
-    return section(heading(eb, h2, lede, hid=label) + f'<div class="combo-grid">{"".join(cards)}</div>', cls="band-deep", label=label)
+    return section(heading(eb, h2, lede, hid=label) + f'<div class="combo-grid">{"".join(cards)}</div>', cls="band-forest", label=label)
 
 
 

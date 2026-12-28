@@ -65,7 +65,7 @@
   /* Prices and figures count up the first time they come into view */
   if ('IntersectionObserver' in window && !reduceMotion) {
     var nums = Array.prototype.slice.call(document.querySelectorAll('.combo-price, .hvs-trust b, .hvs-rate p, .price-from'))
-      .filter(function (el) { var m = el.textContent.match(/(\d[\d,]*)/); return m && +m[1].replace(/,/g, '') >= 20 && +m[1].replace(/,/g, '') !== 1996 && el.children.length === 0; });
+      .filter(function (el) { var t = el.textContent.trim(), m = t.match(/(\d[\d,]*)/); return m && el.children.length === 0 && (/US\$/.test(t) || /^\d[\d,]*\+$/.test(t)) && +m[1].replace(/,/g, '') >= 20; });
     var cio = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
