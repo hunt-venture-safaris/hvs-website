@@ -1,7 +1,7 @@
 ---
 slug: is-hunting-legal-in-pakistan
-title: "Is Hunting Legal in Pakistan? What Foreigners Can Hunt (2027–28) | HVS"
-description: "Yes, trophy hunting is legal in Pakistan for foreign hunters through licensed outfitters. Which species you can hunt, how permits and CITES work, and the rules to know."
+title: "Is Hunting Legal in Pakistan? Yes. What Foreigners Can Hunt"
+description: "Yes. Foreign hunters can legally hunt markhor, Himalayan ibex, blue sheep, Sindh ibex and urial in Pakistan with a government permit and a licensed outfitter."
 h1: "Is hunting legal in Pakistan?"
 lede: "Yes. Foreign hunters can legally hunt markhor, ibex, blue sheep and urial in Pakistan under government trophy hunting programmes. Here is which species are open, how the permits work, and the rules every visiting hunter should know."
 updated: 2026-12-16

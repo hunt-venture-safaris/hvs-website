@@ -1,7 +1,7 @@
 ---
 slug: himalayan-ibex-hunting-cost
-title: "Himalayan Ibex Hunt Price in Pakistan 2027–28: Permit Fees & Package Cost | HVS"
-description: "What a Himalayan ibex hunt in Pakistan costs: Gilgit-Baltistan permit auction prices, what our US$26,800 package includes, the season and how to book."
+title: "Himalayan Ibex Hunt Price 2027–28: Permit & Package | HVS"
+description: "What a Himalayan ibex hunt in Pakistan costs: permit auction prices, what our US$26,800 package includes (permit too), the best months and how to book."
 h1: "What a Himalayan ibex hunt in Pakistan costs"
 lede: "The Himalayan ibex is Pakistan's most popular mountain hunt and its best value. Here is what the government permit costs, what our package price covers, and what else to budget for."
 updated: 2026-12-16

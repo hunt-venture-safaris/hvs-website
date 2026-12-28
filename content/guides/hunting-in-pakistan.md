@@ -1,7 +1,7 @@
 ---
 slug: hunting-in-pakistan
-title: "Hunting in Pakistan for Foreigners: Complete Guide 2027–28 | HVS"
-description: "Hunting in Pakistan for visiting hunters: is it legal, what you can hunt, prices, permits, CITES, rifles, trophy export, seasons and travel. From hunting experts since 1996."
+title: "Hunting in Pakistan for Foreigners: 2027–28 Guide | HVS"
+description: "Plan a hunt in Pakistan: what foreigners can hunt, prices from US$26,800, permits, CITES, rifles, seasons and trophy export. Licensed outfitter since 1996."
 h1: "Hunting in Pakistan: a guide for visiting hunters"
 lede: "Practical answers on permits, rifles, trophies, seasons and travel, from an outfitter that has guided hunts in Gilgit-Baltistan since 1996."
 updated: 2026-12-16

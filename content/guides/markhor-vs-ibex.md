@@ -1,7 +1,7 @@
 ---
 slug: markhor-vs-ibex
-title: "Markhor vs Ibex: Differences, Horns, Habitat and Hunt Cost in Pakistan | HVS"
-description: "Markhor or ibex? How to tell Pakistan's two great wild goats apart by horns, coat and habitat, and how the two hunts compare in cost, length and difficulty."
+title: "Markhor vs Ibex: Horns, Size, Habitat & Hunt Cost | HVS"
+description: "Corkscrew horns or swept-back scimitars? How to tell markhor from Himalayan ibex, where each lives, and what each hunt costs: ibex from US$26,800."
 h1: "Markhor vs ibex: how they differ, and which hunt is for you"
 lede: "Both are wild mountain goats of northern Pakistan, and both are hunted in Gilgit-Baltistan. But they look different, live at different heights, and the hunts differ hugely in price. Here is how they compare."
 updated: 2026-12-16

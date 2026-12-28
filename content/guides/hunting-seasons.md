@@ -1,7 +1,7 @@
 ---
 slug: hunting-seasons
-title: "Pakistan Hunting Season Dates 2027–28 | HVS"
-description: "Legal and recommended hunting periods for Astore markhor, Himalayan ibex, blue sheep, Blanford urial, Sindh ibex and Punjab urial."
+title: "Hunting Season in Pakistan 2027–28: Dates by Species | HVS"
+description: "When to hunt in Pakistan: markhor 15 Oct–30 Apr, Himalayan ibex 1 Nov–26 Apr, blue sheep and urial 1 Nov–30 Apr, plus the best months for big trophies."
 h1: "Hunting season dates in Pakistan, 2027–28"
 lede: "Pakistan's trophy hunting season runs through the autumn, winter and early spring. Here are the legal and recommended periods for each of our hunts in 2027–28, with altitude, duration and start city."
 updated: 2026-12-14

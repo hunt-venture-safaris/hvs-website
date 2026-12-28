@@ -1,7 +1,7 @@
 ---
 slug: hunting-prices
-title: "Hunting in Pakistan Price 2027–28: Cost of Every Trophy Hunt | HVS"
-description: "Trophy hunting prices in Pakistan for 2027–28: markhor, Himalayan ibex, blue sheep, Sindh ibex, Blanford and Punjab urial. Permit fees, package prices and what is included."
+title: "Pakistan Hunting Prices 2027–28: Markhor, Ibex & Sheep | HVS"
+description: "Every trophy hunt price on one page: Himalayan ibex from US$26,800, blue sheep from US$57,400, Sindh ibex + urial US$61,000. Markhor after the permit auction."
 h1: "Hunting in Pakistan: what each trophy hunt costs"
 lede: "One page with the price of every trophy hunt we offer in Pakistan, the government permit fees behind them, and what a package includes. Prices are for one hunter for the 2027–28 season."
 updated: 2026-12-16

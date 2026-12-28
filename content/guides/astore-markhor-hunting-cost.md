@@ -1,7 +1,7 @@
 ---
 slug: astore-markhor-hunting-cost
-title: "Astore Markhor Hunting Cost: Permit Prices 2023–27 and 2027–28 Outlook | HVS"
-description: "What an Astore markhor hunt costs: four seasons of Gilgit-Baltistan permit auction results, our outlook for 2027–28, what our package includes and how we quote."
+title: "Astore Markhor Hunting Cost: Permit Prices 2023–28 | HVS"
+description: "What an Astore markhor hunt costs: four seasons of permit auction results (US$294,000–356,000 in 2026–27), our 2027–28 outlook and what the package includes."
 h1: "What an Astore markhor hunt costs"
 lede: "Almost all of the cost of an Astore markhor hunt is the trophy permit, and that price is set at a government auction each season. Here are the last four seasons of auction results, what we expect for 2027–28, what our package includes on top of the permit, and how we quote."
 updated: 2026-12-14

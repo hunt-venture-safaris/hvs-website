@@ -458,3 +458,7 @@ td { min-width: 140px; }
 .combo-card .combo-link:focus-visible { outline: 3px solid #C9A45C; outline-offset: 2px; }
 .tw-intro { max-width: 68ch; margin: 0 0 var(--space-6, 2rem); }
 .tw-intro p { margin: 0 0 .8rem; }
+.quote-box { border: 1px solid #C9A45C; border-radius: 8px; padding: 1.1rem 1.2rem; margin: 0 0 1.75rem; background: #fbf8f1; }
+.quote-box h2 { margin: 0 0 .4rem; }
+.quote-box p { margin: 0 0 .7rem; }
+.quote-box .hvs-btn { width: 100%; justify-content: center; }

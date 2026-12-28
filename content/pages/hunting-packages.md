@@ -1,7 +1,7 @@
 ---
 slug: hunting-packages
-title: "Hunting Packages in Pakistan 2027–28: All-Inclusive Trophy Hunts | HVS"
-description: "All-inclusive hunting packages in Pakistan for 2027–28: markhor, Himalayan ibex, blue sheep, Sindh ibex and urial, single-species and combination hunts, with prices, days and what is included."
+title: "Pakistan Hunting Packages 2027–28: Big 2 to Big 8 Combos | HVS"
+description: "All-inclusive hunting packages in Pakistan for 2027–28: single hunts and Big 2, Big 3, Big 5 and Big 8 combos for markhor, ibex, blue sheep and urial."
 h1: Hunting packages in Pakistan
 lede: "All-inclusive trophy hunting packages from Islamabad or Karachi, with the government permit, licence, guides, camps, meals and domestic travel included. Choose a single species, or a Big 2, Big 3, Big 5 or Big 8 combination."
 image: trophy-combos

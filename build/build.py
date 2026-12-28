@@ -78,13 +78,13 @@ def alt_of(L, alts):
 
 
 HUNT_SEO_EN = {
-    "astore-markhor": ("Astor Markhor Hunting in Pakistan (Astore): Price, Permit & Season | HVS", "Astor (Astore) markhor hunting in Gilgit-Baltistan with licensed hunting experts since 1996: 20 days, 15 hunting days. 2026–27 permits sold for $294,000–$356,000. Itinerary and inclusions.", "Astore (Astor) markhor hunt"),
-    "himalayan-ibex": ("Himalayan Ibex Hunting in Pakistan from US$26,800 | HVS", "Himalayan ibex hunt in Upper Hunza, Pakistan, from US$26,800 with the trophy permit included. 10–12 days, best mid Nov–mid Feb. Itinerary and inclusions.", "Himalayan ibex hunt"),
-    "blue-sheep": ("Blue Sheep (Bharal) Hunting in Pakistan from US$57,400 | Shimshal | HVS", "Blue sheep (bharal) hunt in Shimshal, Hunza, from US$57,400 with the permit included. 15–16 days at 3,200–4,500 m, best Nov, Mar and Apr.", "Blue sheep hunt in Shimshal Valley"),
-    "blanford-urial-sindh-ibex": ("Sindh Ibex & Blandford Urial Hunting in Pakistan from US$61,000 | HVS", "Sindh ibex and Blandford (Blanford) urial combination hunt in Dureji, Sindh–Balochistan, from US$61,000 with both permits. 9 days Karachi to Karachi, best Dec–Jan.", "Blandford urial and Sindh ibex combination hunt"),
-    "kashmir-markhor": ("Kashmir Markhor Hunting in Chitral, Pakistan: Price & Permit | HVS", "Kashmir (flare-horned) markhor hunting in Toshi Shasha and Gehrait, Lower Chitral, with licensed hunting experts since 1996. 2026–27 permits sold for $260,000–$335,600. Private helicopter from Islamabad on request.", "Kashmir markhor hunt in Chitral"),
-    "sulaiman-markhor": ("Sulaiman (Suleiman) Markhor Hunting in Balochistan, Pakistan | HVS", "Sulaiman (Suleiman, straight-horned) markhor hunting in the Torghar hills of Balochistan. Four licences a year; a 2023–24 permit sold for $245,000. Itinerary, inclusions, quote on request.", "Sulaiman markhor hunt in Balochistan"),
-    "punjab-urial": ("Punjab Urial Hunting in Pakistan: Kala Bagh, Jhelum, Padri | HVS", "Punjab urial hunt of up to five hunting days in Kala Bagh, Jhelum and Padri. Best December to March. Itinerary and rates on request.", "Punjab urial hunt"),
+    "astore-markhor": ("Markhor Hunting in Pakistan: Astore (Astor) Markhor | HVS", "Astore markhor hunting in Gilgit-Baltistan with Naeem, PH since 1996: 20 days, 15 hunting days. 2026–27 permits sold for $294,000–$356,000. Quote after auction.", "Astore (Astor) markhor hunt"),
+    "himalayan-ibex": ("Himalayan Ibex Hunting in Pakistan from US$26,800 | HVS", "Himalayan ibex hunt in Upper Hunza, Pakistan, from US$26,800 with the trophy permit included. 10–12 days, best mid Nov–mid Feb. 99% success in Gilgit-Baltistan.", "Himalayan ibex hunt"),
+    "blue-sheep": ("Blue Sheep (Bharal) Hunting in Pakistan from US$57,400 | HVS", "Blue sheep (bharal) hunt in Shimshal, Hunza, from US$57,400 with the permit included. 15–16 days at 3,200–4,500 m, best November, March and April.", "Blue sheep hunt in Shimshal Valley"),
+    "blanford-urial-sindh-ibex": ("Sindh Ibex & Blandford Urial Hunt in Pakistan: US$61,000 | HVS", "Sindh ibex and Blandford urial combination hunt in Dureji, Sindh–Balochistan, from US$61,000 with both permits. 9 days Karachi to Karachi, best Dec–Jan.", "Blandford urial and Sindh ibex combination hunt"),
+    "kashmir-markhor": ("Kashmir Markhor Hunting in Chitral, Pakistan: Price & Permit | HVS", "Kashmir (flare-horned) markhor hunt in Toshi Shasha and Gehrait, Chitral. 2026–27 permits sold for $260,000–$335,600. Helicopter from Islamabad on request.", "Kashmir markhor hunt in Chitral"),
+    "sulaiman-markhor": ("Sulaiman Markhor Hunting in Balochistan, Pakistan | HVS", "Sulaiman (straight-horned) markhor hunt in the Torghar hills of Balochistan. Four licences a year; a 2023–24 permit sold for $245,000. Quote on request.", "Sulaiman markhor hunt in Balochistan"),
+    "punjab-urial": ("Punjab Urial Hunting in Pakistan: Kala Bagh & Jhelum | HVS", "Punjab urial hunt of up to five hunting days in Kala Bagh, Jhelum and Padri, Punjab. Best December to March. Itinerary and rates on request.", "Punjab urial hunt"),
 }
 for h in EN.HUNTS:
     t, d, h1 = HUNT_SEO_EN[h["slug"]]
@@ -128,7 +128,10 @@ def page_home(L):
 {cta_band(L, P["cta_h2"], P["cta_text"])}'''
     alts = twin("home")
     ld = [C.org_ld(), {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Hunt Venture Safaris", "publisher": {"@id": C.ORG_ID}, "inLanguage": [x.HTML_LANG for x in LANGS]}]
-    write(L.PATHS["home"], page(L, path=L.PATHS["home"], title=P["title"], description=P["description"], body=body,
+    _es = L.LANG == "es"
+    home_sticky = (f'<div class="sticky-bar"><a class="hvs-btn hvs-btn-primary" href="{L.PATHS["plan"]}">{"Pedir presupuesto" if _es else "Get a quote"}</a>'
+                   f'<a class="hvs-btn hvs-btn-secondary" href="{wa_link("Hola Hunt Venture Safaris, me gustaría un presupuesto para una cacería." if _es else "Hello Hunt Venture Safaris, I would like a quote for a hunt.")}" rel="noopener">{icon("chat")} WhatsApp</a></div>')
+    write(L.PATHS["home"], page(L, path=L.PATHS["home"], title=P["title"], description=P["description"], body=body, sticky=home_sticky,
                                 current="home", alt_path=alt_of(L, alts), alternates=alts, ld=ld), L.LANG, alts)
 
 
@@ -658,7 +661,10 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
     rel = "".join(C.hunt_card(L, L.BY[s]) for s in related[:3])
     by = f'<p class="updated">{byline}</p>' if byline else ""
     book = ""
-    sticky = None
+    es_pg = path.startswith("/es/")
+    _rel_q = ("?hunt=" + ",".join(related)) if related else ""
+    sticky = None if ("fishing" in path or "pesca" in path) else (f'<div class="sticky-bar"><a class="hvs-btn hvs-btn-primary" href="{E(L.PATHS["plan"] + _rel_q)}">{"Pedir presupuesto" if es_pg else "Get a quote"}</a>'
+              f'<a class="hvs-btn hvs-btn-secondary" href="{wa_link("Hola Hunt Venture Safaris, me gustaría un presupuesto para una cacería." if es_pg else "Hello Hunt Venture Safaris, I would like a quote for a hunt.")}" rel="noopener">{icon("chat")} WhatsApp</a></div>')
     if meta.get("book_name"):
         es = L.code == "es" if hasattr(L, "code") else path.startswith("/es/")
         bhref = E(meta.get("book_href") or meta["cta_href"])
@@ -1102,10 +1108,18 @@ def pages_guides():
         upd = meta.get("updated")
         upd_txt = (f'<p class="updated">By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, professional hunter · Hunt Venture Safaris, hunting experts in Pakistan since 1996'
                    + (f' · {E(G["updated"])} {datetime.date.fromisoformat(upd).strftime("%-d %B %Y")}' if upd else "") + '</p>')
-        body_html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading("Hunting in Pakistan" if not hub else None, meta.get("h1", slug), meta.get("lede"), level=1)}{upd_txt}</div>
+        qhref = E("/plan-your-hunt/" + (("?hunt=" + ",".join(related)) if related else ""))
+        gwa = wa_link(f"Hello Hunt Venture Safaris, I read your page \"{meta.get('h1', slug)}\" and would like a quote for a hunt.")
+        g_actions = (f'<div class="hero-actions page-actions"><a class="hvs-btn hvs-btn-primary hvs-btn-lg" href="{qhref}">Get a quote for your hunt</a>'
+                     f'<a class="hvs-btn hvs-btn-secondary hvs-btn-lg" href="{gwa}" rel="noopener">{icon("chat")} Ask on WhatsApp</a></div>')
+        g_box = (f'<div class="quote-box"><h2 class="h3">Ready to hunt?</h2><p>Tell us the species and your dates, and we will send you a full quote with the permit included.</p>'
+                 f'<p><a class="hvs-btn hvs-btn-primary" href="{qhref}">Get a quote</a></p><p><a class="hvs-btn hvs-btn-secondary" href="{gwa}" rel="noopener">{icon("chat")} WhatsApp</a></p></div>')
+        g_sticky = (f'<div class="sticky-bar"><a class="hvs-btn hvs-btn-primary" href="{qhref}">Get a quote</a>'
+                    f'<a class="hvs-btn hvs-btn-secondary" href="{gwa}" rel="noopener">{icon("chat")} WhatsApp</a></div>')
+        body_html = f'''<div class="wrap page-head">{breadcrumb(EN, crumbs)}{heading("Hunting in Pakistan" if not hub else None, meta.get("h1", slug), meta.get("lede"), level=1)}{upd_txt}{g_actions}</div>
 <section class="band band-tight"><div class="wrap guide-grid">
   <article class="prose">{html_body}</article>
-  <aside class="guide-aside"><h2 class="h3">{E(G["back_hub"] if not hub else "Guides")}</h2><ul class="guide-list">{side}</ul>{'' if hub else f'<p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/">{E(G["back_hub"])} {icon("arrow")}</a></p>'}</aside>
+  <aside class="guide-aside">{g_box}<h2 class="h3">{E(G["back_hub"] if not hub else "Guides")}</h2><ul class="guide-list">{side}</ul>{'' if hub else f'<p><a class="hvs-btn hvs-btn-tertiary" href="/hunting-in-pakistan/">{E(G["back_hub"])} {icon("arrow")}</a></p>'}</aside>
 </div></section>
 {section(C.auction_signup(EN), cls="band-tight", label="signup-h") if slug == "astore-markhor-hunting-cost" else ""}
 {section(heading(None, G["related_hunts"], hid="gr-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="gr-h") if rel else ""}
@@ -1122,7 +1136,7 @@ def pages_guides():
                 ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                     {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qas]})
         write(path, page(EN, path=path, title=meta.get("title", slug), description=meta.get("description", ""), body=body_html,
-                         current="planning", ld=ld), "en")
+                         current="planning", ld=ld, sticky=g_sticky), "en")
     return list(guides)
 
 

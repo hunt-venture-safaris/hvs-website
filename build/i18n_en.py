@@ -126,8 +126,8 @@ UI = {
 }
 
 HOME = {
-    "title": "Hunting in Pakistan: Licensed Outfitter & Trophy Hunting Packages Since 1996 | HVS",
-    "description": "Licensed hunting outfitter in Pakistan since 1996 (ID-2087), based in Gilgit. All-inclusive markhor, ibex, blue sheep and urial hunting packages and tours from US$26,800, permit included.",
+    "title": "Hunting in Pakistan: Markhor & Ibex Hunts Since 1996 | HVS",
+    "description": "Licensed outfitter in Gilgit since 1996 (ID-2087), 100+ hunts guided. Markhor, Himalayan ibex, blue sheep and urial hunts from US$26,800, permit included.",
     "eyebrow": "Gilgit-Baltistan · Pakistan · Season 2027–28",
     "h1": "Licensed trophy hunting in Pakistan since 1996",
     "lede": "Hunt Venture Safaris are hunting experts in Pakistan: a government-licensed outfitter based in Gilgit. We guide hunts for Astore markhor, Himalayan ibex, blue sheep and urial in the Karakoram, Himalaya and Hindu Kush, and we handle the permits, the paperwork and the mountain.",
