@@ -666,6 +666,8 @@ def _es_twins():
     tw = {}
     for f in glob.glob(os.path.join(ROOT, "content", "es", "*", "*.md")):
         meta, _ = parse_front(open(f).read())
+        if not meta.get("en"):
+            continue
         es = (ES.PATHS["guides"] + meta["slug"] + "/") if "/guias/" in f else (f"/es/zonas-de-caza/{meta['slug']}/" if "/zonas/" in f else f"/es/{meta['slug']}/")
         pair = {"en": meta["en"], "es": es}
         tw[meta["en"]] = tw[es] = pair
@@ -968,6 +970,7 @@ def pages_content_es():
     items = "".join(
         f'<li><a class="guide-link" href="{ES.PATHS["guides"]}{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("description", ""))}</small></span>{icon("arrow")}</a></li>'
         for m, _ in guides)
+    items += f'<li><a class="guide-link" href="/es/caza-en-asia/"><span><b>Cazar en Asia: por qué Pakistán</b><br><small>Los tres markhor, el íbice del Himalaya, el carnero azul y los urial: especies, temporadas, precios y viaje desde España.</small></span>{icon("arrow")}</a></li>'
     items += f'<li><a class="guide-link" href="/es/paquetes-de-caza/"><span><b>Paquetes y combinaciones de caza en Pakistán</b><br><small>Precios 2027–28 por especie y combinaciones en un solo viaje.</small></span>{icon("arrow")}</a></li>'
     # planning guide PDF (Spanish edition) behind the same email sign-up
     pdf = "/assets/downloads/hvs-guia-caza-pakistan-2027-28.pdf"

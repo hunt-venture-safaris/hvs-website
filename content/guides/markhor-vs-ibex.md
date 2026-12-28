@@ -51,6 +51,26 @@ Details and full costs: [Astore markhor hunting cost](/hunting-in-pakistan/astor
 
 ## Frequently asked questions
 
+### Is an ibex a markhor?
+
+No. Both are wild goats of the same genus, *Capra*, but they are different species. The markhor is *Capra falconeri*; the ibex hunted in northern Pakistan is the Himalayan ibex, *Capra sibirica*. The easiest way to tell them apart is the horns: corkscrew spirals on the markhor, long backward-sweeping scimitars with ridges on the ibex.
+
+### Is the Himalayan ibex the same as the Siberian ibex?
+
+Yes, as a species. "Himalayan ibex" is the name used in Pakistan and India for the Siberian ibex (*Capra sibirica*) of the Himalaya, Karakoram and Hindu Kush. It is a different animal from the Sindh ibex of southern Pakistan, which is a wild goat (*Capra aegagrus*).
+
+### Can markhor and ibex crossbreed?
+
+Goats of the genus *Capra* can hybridise, for example in captivity. In Pakistan's mountains markhor and ibex mostly live at different heights and are managed and hunted as separate species, each with its own permits.
+
+### Markhor vs ibex: who would win a fight?
+
+They do not fight each other in the wild. Males of each species fight their own kind during the winter rut, clashing horns for the right to breed. The markhor's spiral horns and the ibex's heavy, ridged horns are both built for that.
+
+### Where do ibex live in Pakistan?
+
+The Himalayan ibex lives across Gilgit-Baltistan and the north of Khyber Pakhtunkhwa, on cliffs and alpine slopes near the snowline. We hunt it in [Karambar](/hunting-areas/karambar/), [Khyber](/hunting-areas/khyber-upper-hunza/), [Ghulkin](/hunting-areas/ghulkin/) and the [KVO conservancy](/hunting-areas/kvo-khunjerab/). The Sindh ibex lives in the dry hills of Sindh and Balochistan.
+
 ### What is the difference between ibex and markhor?
 
 The markhor has long corkscrew horns and a flowing neck mane and lives on steep cliffs and forested slopes; the Himalayan ibex has thick, ridged horns that curve back and lives higher, near the snowline. Markhor are far rarer to hunt, with only a handful of permits each year.

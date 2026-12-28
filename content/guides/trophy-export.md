@@ -1,14 +1,34 @@
 ---
 slug: trophy-export
-title: "Exporting Your Hunting Trophy from Pakistan | HVS"
-description: "What we include (skinning, salting, packing, permit formalities) and what is arranged separately: trophy export, shipment and customs."
+title: "Trophy Export from Pakistan: CITES, Shipping & Import | HVS"
+description: "How to export a hunting trophy from Pakistan: CITES status of each species, the step-by-step process, US and EU import permits, and what is included in your hunt."
 h1: "Exporting your trophy from Pakistan"
 lede: "Your trophy is prepared and packed in the field as part of every hunt. Shipping it home, and clearing it into your own country, is a separate step with its own paperwork and costs."
-updated: 2026-12-14
+updated: 2026-12-28
 related_hunts: astore-markhor, himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex, punjab-urial
 ---
 
 > **In short:** Hunt Venture Safaris includes trophy skinning, salting and packing, and the trophy permit formalities and fees. Trophy export from Pakistan, shipment, customs clearance and excess baggage are not included and are paid separately. Most of our species are CITES-listed, so the trophy travels with an export document from Pakistan, and your own country may require an import permit before it arrives.
+
+## Trophy export, step by step
+
+1. **Before you travel:** confirm your hunt and permit, then apply for any import permit your country needs (for markhor in the US and EU this is required before import).
+2. **After the hunt:** our staff skin, salt and pack the trophy in the field.
+3. **Paperwork in Pakistan:** the trophy permit and, for CITES-listed species, the CITES export document are prepared with the wildlife authorities. Markhor trophies also carry a numbered CITES tag.
+4. **Shipping:** a shipping agent arranges the export from Pakistan as cargo, or we advise if another option applies to your species and country.
+5. **Arrival:** your broker or taxidermist clears the trophy through customs and wildlife inspection at home.
+
+## CITES status by species
+
+| Species | CITES listing | Import permit usually needed (US / EU) |
+|---|---|---|
+| Astore, Kashmir and Sulaiman markhor | Appendix I | Yes, before import |
+| Himalayan ibex | Appendix III (Pakistan) | Check with your authority |
+| Blue sheep | Appendix III (Pakistan) | Check with your authority |
+| Sindh ibex | Appendix III (Pakistan) | Check with your authority |
+| Blanford and Punjab urial | Listed; appendix depends on the subspecies | Check with your authority |
+
+Rules change, so always confirm with your own CITES authority before booking. See [permits and CITES](/hunting-in-pakistan/permits-and-cites/).
 
 ## What is included
 

@@ -1,6 +1,6 @@
 ---
 slug: how-trophy-hunting-saved-the-markhor
-title: "Markhor Conservation in Pakistan: How Trophy Hunting Saved It | HVS"
+title: "Markhor Trophy Hunting: Conservation Results & Concerns | HVS"
 description: "From fewer than 200 animals in Torghar to more than 7,500 in northern Pakistan: how community trophy hunting helped Pakistan's national animal recover, with sources."
 h1: "Markhor conservation in Pakistan: how trophy hunting saved the national animal"
 lede: "In the 1980s the markhor was disappearing from Pakistan's mountains. Today its numbers are rising. Here is how community-based trophy hunting played its part."
@@ -39,9 +39,17 @@ In Gilgit-Baltistan's Kargah valley, community surveys found about 300 markhor i
 2. **High fees.** Permits are sold at open auction. In 2026–27 they sold for US$260,000 to US$356,000 each. See our [auction results](/news/markhor-permit-auctions-2026-27/).
 3. **Money to the villages.** Around 80% of each fee goes to the community of the valley where the markhor lives. It pays village game watchers and local projects, so a living markhor is worth more to the village than a poached one.
 
-## It is not perfect
+## The concerns, honestly answered
 
-Payments to communities have sometimes been delayed, and illegal hunting still happens in places ([Dawn](https://www.dawn.com/news/1492403)). The markhor remains Near Threatened. But the trend in Pakistan's community hunting areas is clear: more markhor, and more large males, than a generation ago.
+Trophy hunting of Pakistan's national animal is controversial, and the criticism deserves a straight answer.
+
+- **"It is wrong to kill a rare animal for sport."** This is an ethical view many people hold, and we respect it. The programme's answer is practical: only a handful of old males, past their prime breeding years, are taken each season, and the money makes each living markhor valuable to the village that protects it. Before the programme, markhor were being lost to poaching.
+- **"Hunting removes the best males."** Permits are for mature males, typically 9 years or older, and the quota is set from annual population surveys. Numbers of markhor, and of large males, have risen in the community areas.
+- **"The money does not reach the communities."** By rule around 80% of each permit fee goes to the community. Payments have sometimes been delayed ([Dawn](https://www.dawn.com/news/1492403)), and commentators have raised concerns about how parts of the programme are run. Transparent auctions and community committees are the safeguard, and we support both.
+- **"Poaching still happens."** It does in places, and wildlife staff still catch poachers. Community game watchers, paid from permit fees, are the main defence.
+- **"Is it legal?"** Yes. Markhor hunting is allowed only under CITES export quotas, with a government permit for each animal, in designated community areas.
+
+The markhor remains Near Threatened. But the trend in Pakistan's community hunting areas is clear: more markhor, and more large males, than a generation ago.
 
 ## Our part
 
