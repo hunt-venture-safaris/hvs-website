@@ -29,6 +29,60 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.getAttribute('data-open') === 'true') { setOpen(false); toggle.focus(); } });
   }
 
+  var reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Navigation bar: shrinks and turns solid once the page scrolls */
+  var header = document.querySelector('.site-header');
+  if (header) {
+    var ticking = false;
+    var onScroll = function () {
+      ticking = false;
+      header.classList.toggle('is-scrolled', window.scrollY > 40);
+    };
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
+  }
+
+  /* Gentle reveal of cards and photos as they scroll into view */
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var sel = '.prose tbody tr, .combo-card, .hunt-card, .tw-item, .why-item, .hvs-rate, .terms-list > div, .guide-list li, .hvs-glance > div, .pro-photo, .video-grid > *';
+    var items = Array.prototype.slice.call(document.querySelectorAll(sel)).filter(function (el) {
+      return !el.closest('.site-header, .enquiry, footer') && el.getBoundingClientRect().top > window.innerHeight * 0.9;
+    });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target, sibs = Array.prototype.indexOf.call(el.parentNode.children, el);
+        el.style.transitionDelay = Math.min(sibs % 6, 5) * 70 + 'ms';
+        el.classList.add('rv-in');
+        io.unobserve(el);
+        setTimeout(function () { el.style.transitionDelay = ''; }, 1200);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { el.classList.add('rv'); io.observe(el); });
+  }
+
+  /* Prices and figures count up the first time they come into view */
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var nums = Array.prototype.slice.call(document.querySelectorAll('.combo-price, .hvs-trust b, .hvs-rate p, .price-from'))
+      .filter(function (el) { var m = el.textContent.match(/(\d[\d,]*)/); return m && +m[1].replace(/,/g, '') >= 20 && +m[1].replace(/,/g, '') !== 1996 && el.children.length === 0; });
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target, txt = el.textContent, m = txt.match(/(\d[\d,]*)/), end = +m[1].replace(/,/g, ''), t0 = null;
+        cio.unobserve(el);
+        var step = function (t) {
+          if (!t0) t0 = t;
+          var p = Math.min(1, (t - t0) / 1100), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+          el.textContent = txt.replace(m[1], v.toLocaleString('en-US'));
+          if (p < 1) requestAnimationFrame(step); else el.textContent = txt;
+        };
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    nums.forEach(function (el) { cio.observe(el); });
+  }
+
   /* Hunts filter by month */
   var filter = document.getElementById('month-filter');
   if (filter) {

@@ -502,3 +502,27 @@ td { min-width: 140px; }
 }
 .fstep-n { white-space: nowrap; flex: none; }
 .is-stepped label[for="message"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* Navigation bar on scroll */
+.site-header .hvs-nav { transition: min-height .3s var(--ease-out, ease), padding .3s var(--ease-out, ease), background-color .3s ease, box-shadow .3s ease; }
+.site-header .site-logo img { transition: height .3s var(--ease-out, ease); }
+.site-header.is-scrolled .hvs-nav { min-height: 54px; padding-top: 4px; padding-bottom: 4px; background: var(--field); box-shadow: 0 6px 22px rgba(27, 33, 30, .14); }
+.site-header.is-scrolled .site-logo img { height: 40px; }
+@media (max-width: 860px) { .site-header.is-scrolled .site-logo img { height: 34px; } }
+
+/* Reveal on scroll */
+.rv { opacity: 0; transform: translateY(22px); transition: opacity .6s var(--ease-out, ease), transform .6s var(--ease-out, ease); }
+.rv.rv-in { opacity: 1; transform: none; }
+.combo-card, .hunt-card { transition: transform .25s var(--ease-out, ease), box-shadow .25s ease; }
+.combo-card:hover, .hunt-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(27, 33, 30, .14); }
+.combo-card img, .hunt-card .hvs-card-media img { transition: transform .6s var(--ease-out, ease); }
+.combo-card:hover img, .hunt-card:hover .hvs-card-media img { transform: scale(1.04); }
+.page-media img[src*="/trophy-"] { animation: banner-in 1.4s var(--ease-out, ease) both; }
+@keyframes banner-in { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .site-header .hvs-nav, .combo-card, .hunt-card, .combo-card img, .hunt-card .hvs-card-media img { transition: none; }
+  .combo-card:hover, .hunt-card:hover { transform: none; }
+  .combo-card:hover img, .hunt-card:hover .hvs-card-media img { transform: none; }
+  .page-media img[src*="/trophy-"] { animation: none; }
+}
+.combo-card.rv, .hunt-card.rv { transition: opacity .6s var(--ease-out, ease), transform .6s var(--ease-out, ease), box-shadow .25s ease; }
