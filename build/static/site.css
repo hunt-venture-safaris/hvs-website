@@ -681,3 +681,6 @@ td { min-width: 140px; }
   .au-arrows { display: none; }
   .au-dark, .au-light, .au-partner { padding: 4rem 0; }
 }
+main > .auriga { padding-top: 0 !important; }
+.au-hero { padding-top: 10rem; }
+@media (max-width: 600px) { .au-hero { padding-top: 8rem; } }
