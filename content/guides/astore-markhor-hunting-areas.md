@@ -17,7 +17,7 @@ related_hunts: astore-markhor
 | **Doyan** | Astore | — | snow leopard | |
 | **Nanga Parbat Conservancy** | Astore / Diamer | — | — | |
 | **Haramosh (Sassi)** | Gilgit | 60 sq km | ibex | [Haramosh Valley](/hunting-areas/haramosh/) |
-| **Sai Juglote (Sai Damote)** | Gilgit | 326 sq km | ibex | |
+| **Sai Juglote (Sai Damote)** | Gilgit | 326 sq km | ibex | [Sai Damote](/hunting-areas/sai-damote/) |
 | **Danyore** | Gilgit | 483 sq km | ibex, snow leopard | |
 | **Kargah** | Gilgit | 254 sq km | snow leopard | |
 | **Sakwar / Jutial / Barmas** | Gilgit | 75 sq km | ibex, snow leopard, musk deer | |

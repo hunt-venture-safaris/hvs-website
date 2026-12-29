@@ -193,13 +193,13 @@ def page_hunt(L, h):
             lbl = "Read the full guide:" if L.LANG == "en" else "Lea la guía completa:"
             story += f'<p class="guide-callout"><strong>{lbl}</strong> <a href="{L.PATHS["guides"]}{g[0]}/">{E(g[1])}</a></p>'
         secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
-    AREA_LINKS = {"astore-markhor": [("bunji-shaitan-nala", "Bunji and Shaitan Nala"), ("skb-skardu", "SKB, Skardu"), ("haramosh", "Haramosh Valley")],
-                  "himalayan-ibex": [("karambar", "Karambar"), ("khyber-upper-hunza", "Khyber, Upper Hunza"), ("ghulkin", "Ghulkin, Upper Hunza"), ("kvo-khunjerab", "KVO conservancy, Khunjerab")],
+    AREA_LINKS = {"astore-markhor": [("bunji-shaitan-nala", "Bunji and Shaitan Nala"), ("skb-skardu", "SKB, Skardu"), ("haramosh", "Haramosh Valley"), ("sai-damote", "Sai Damote, Gilgit")],
+                  "himalayan-ibex": [("karambar", "Karambar"), ("khyber-upper-hunza", "Khyber, Upper Hunza"), ("ghulkin", "Ghulkin, Upper Hunza"), ("kvo-khunjerab", "KVO conservancy, Khunjerab"), ("misgar", "Misgar, Upper Hunza"), ("hushey", "Hushey Valley, Baltistan"), ("bar-valley", "Bar Valley, Nagar")],
                   "blue-sheep": [("shimshal", "Shimshal Valley")]}
     if h["slug"] in AREA_LINKS:
         _es = L.LANG == "es"
         _base = "/es/zonas-de-caza/" if _es else "/hunting-areas/"
-        _esn = {"Bunji and Shaitan Nala": "Bunji y Shaitan Nala", "Haramosh Valley": "Valle de Haramosh", "Khyber, Upper Hunza": "Khyber, Alto Hunza",
+        _esn = {"Bunji and Shaitan Nala": "Bunji y Shaitan Nala", "Misgar, Upper Hunza": "Misgar, Alto Hunza", "Hushey Valley, Baltistan": "Valle de Hushey, Baltistán", "Bar Valley, Nagar": "Valle de Bar, Nagar", "Haramosh Valley": "Valle de Haramosh", "Khyber, Upper Hunza": "Khyber, Alto Hunza",
                 "Ghulkin, Upper Hunza": "Ghulkin, Alto Hunza", "KVO conservancy, Khunjerab": "Coto KVO, Khunjerab", "Shimshal Valley": "Valle de Shimshal"}
         al = "".join(f'<li><a class="guide-link" href="{_base}{s}/"><span>{E(_esn.get(n, n) if _es else n)}</span>{icon("arrow")}</a></li>' for s, n in AREA_LINKS[h["slug"]])
         _h = ({"astore-markhor": "Dónde cazamos el markhor de Astore", "himalayan-ibex": "Dónde cazamos el íbice del Himalaya", "blue-sheep": "Dónde cazamos el carnero azul"} if _es
@@ -796,7 +796,7 @@ def build_areas(L, home):
         others = "".join(f'<li><a class="guide-link" href="{base}{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("species", ""))}</small></span>{icon("arrow")}</a></li>'
                          for m, _ in areas if m["slug"] != meta["slug"])
         place_name = re.split(r" en (?:el |la )?| in (?:the )?", meta["h1"], maxsplit=1)[-1]
-        t_eyebrow, t_h2, o_h2 = ("Nuestros cazadores aquí", f"Trofeos de {place_name}", "Otras zonas donde cazamos") if es else ("Our hunters here", f"Trophies from {place_name}", "Other areas where we hunt")
+        t_eyebrow, t_h2, o_h2 = ("Nuestros cazadores aquí", f"Trofeos de {place_name}", "Otras zonas de caza") if es else ("Our hunters here", f"Trophies from {place_name}", "Other hunting areas")
         extra = (section(heading(t_eyebrow, t_h2, hid="at-h") + f'<div class="tw-grid">{figs}</div>', label="at-h") if figs else "") + \
                 section(f'<div class="narrow">{heading(None, o_h2, hid="ao-h")}<ul class="guide-list">{others}</ul></div>', cls="band-tight", label="ao-h")
         place = {"@context": "https://schema.org", "@type": "TouristDestination", "name": place_name,
@@ -808,12 +808,12 @@ def build_areas(L, home):
         rich_page(path, meta, body, [home, ahub, (meta["h1"], None)], ld_type="Article", eyebrow=hub_name, extra_html=extra, extra_ld=[place], byline=byline, L=L)
     cards = "".join(f'<li><a class="guide-link" href="{base}{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{E(m.get("lede", ""))}</small></span>{icon("arrow")}</a></li>' for m, _ in areas)
     if es:
-        hh = ("Dónde cazamos", "Zonas de caza en Gilgit-Baltistán", "Los valles donde nuestros cazadores han abatido su markhor de Astore, íbice del Himalaya y carnero azul, cada uno con fotos de nuestros propios trofeos en esa zona.")
+        hh = ("Dónde cazamos", "Zonas de caza en Gilgit-Baltistán", "Los valles donde nuestros cazadores han abatido su markhor de Astore, íbice del Himalaya y carnero azul, con fotos de nuestros trofeos, y otras zonas destacadas donde reservamos permisos a petición.")
         also = '<p>También cazamos el markhor de Cachemira en Chitral, y el markhor de Suleiman, el íbice de Sind y los urial en Baluchistán y Sind. Vea <a href="/es/cazas/">todas las cacerías</a>.</p>'
         title, desc = ("Zonas de caza en Gilgit-Baltistán: markhor, íbice y carnero azul | HVS",
                        "Dónde cazamos en Gilgit-Baltistán: Bunji, SKB Skardu y Haramosh para el markhor, Karambar y el Alto Hunza para el íbice, Shimshal para el carnero azul, con nuestros trofeos.")
     else:
-        hh = ("Where we hunt", "Hunting areas in Gilgit-Baltistan", "The valleys where our hunters have taken their Astore markhor, Himalayan ibex and blue sheep, each with photos of our own trophies from that area.")
+        hh = ("Where we hunt", "Hunting areas in Gilgit-Baltistan", "The valleys where our hunters have taken their Astore markhor, Himalayan ibex and blue sheep, with photos of our own trophies, and other leading areas where we reserve permits on request.")
         also = '<p><b>Every hunting area in Gilgit-Baltistan:</b> see all <a href="/hunting-in-pakistan/astore-markhor-hunting-areas/">16 Astore markhor areas</a> and all <a href="/hunting-in-pakistan/himalayan-ibex-hunting-areas/">40+ Himalayan ibex areas</a>, by district.</p><p>We also hunt Kashmir markhor in <a href="/hunting-in-chitral/">Chitral</a>, and Sulaiman markhor, Sindh ibex and urial in <a href="/hunting-in-balochistan-and-sindh/">Balochistan and Sindh</a>.</p>'
         title, desc = ("Hunting Areas in Gilgit-Baltistan: Markhor, Ibex, Blue Sheep | HVS",
                        "Where we hunt in Gilgit-Baltistan: Bunji, SKB Skardu and Haramosh for markhor, Karambar and Upper Hunza for ibex, Shimshal for blue sheep, with our trophies.")

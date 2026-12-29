@@ -17,7 +17,7 @@ related_hunts: himalayan-ibex
 | **Khyber** | 323 sq km | snow leopard | [Khyber, Upper Hunza](/hunting-areas/khyber-upper-hunza/) |
 | **Ghulkin** | 103 sq km | snow leopard | [Ghulkin](/hunting-areas/ghulkin/) |
 | **Shimshal** | 168 sq km | blue sheep, snow leopard | [Shimshal Valley](/hunting-areas/shimshal/) (blue sheep) |
-| **Misgar** | 956 sq km | snow leopard | |
+| **Misgar** | 956 sq km | snow leopard | [Misgar](/hunting-areas/misgar/) |
 | **Passu** | 80 sq km | blue sheep, snow leopard | |
 | **Gulmit** | — | snow leopard | |
 | **Hussaini** | 55 sq km | snow leopard | |
@@ -38,7 +38,7 @@ related_hunts: himalayan-ibex
 
 | Area | Size | Also found there |
 |---|---|---|
-| **Bar** | 906 sq km | snow leopard |
+| **Bar** | 906 sq km | snow leopard — [Bar Valley](/hunting-areas/bar-valley/) |
 | **Hoper / Hisper** | 1,153 sq km | snow leopard |
 | **Gulmat / Minapin** | 210 sq km | markhor, snow leopard |
 | **Sikanderabad / Nilt / Jafferabad** | 50 sq km | markhor, snow leopard |
@@ -78,7 +78,7 @@ related_hunts: himalayan-ibex
 
 | Area | District | Size | Also found there |
 |---|---|---|---|
-| **Hushey** | Ghanche | 583 sq km | snow leopard |
+| **Hushey** | Ghanche | 583 sq km | snow leopard — [Hushey Valley](/hunting-areas/hushey/) |
 | **Kanday / Sailing** | Ghanche | 105 sq km | snow leopard |
 | **Basho** | Skardu | — | snow leopard |
 | **Hussainabad / Goal** | Baltistan | 130 sq km | snow leopard |
