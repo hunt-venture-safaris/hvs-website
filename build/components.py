@@ -76,7 +76,7 @@ def footer(L, hunts):
     hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts) + "".join(f'<li><a href="{c[6]}">{E(c[1])}: {E(c[3] if L.LANG == "es" else c[2])}</a></li>' for c in COMBOS[1:])
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
                (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
-               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
+               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), ("Referencias de cazadores" if L.LANG == "es" else "Hunter references", "/references/"), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
                (U.get("footer_guide", "Free planning guide (PDF)"), L.PATHS["planguide"]),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
     company.insert(5, ("Zonas de caza", "/es/zonas-de-caza/") if L.LANG == "es" else ("Hunting areas", "/hunting-areas/"))

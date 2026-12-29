@@ -923,6 +923,14 @@ def pages_content():
     meta, body = parse_front(open(os.path.join(cdir, "pages", "credentials.md")).read())
     rich_page("/credentials/", meta, body, [home, ("Licences and credentials", None)], ld_type="WebPage",
               extra_ld=[C.org_ld()])
+    # references
+    meta, body = parse_front(open(os.path.join(cdir, "pages", "references.md")).read())
+    _g = {g[0]: g for g in GALLERY}
+    _ks = ["astore-markhor-bunji", "astore-markhor-nogareda", "gallery-06", "gallery-01", "gallery-07", "kashmir-markhor-marwan",
+           "ibex-hunza-snow", "ibex-valley", "gallery-12", "gallery-09", "gallery-10", "gallery-14", "gallery-17", "ibex-snowpeaks", "gallery-13"]
+    _figs = "".join(f'<figure class="tw-item">{picture(k, _g[k][2], "(max-width: 600px) 100vw, 33vw")}<figcaption>{E(_g[k][2])}</figcaption></figure>' for k in _ks if k in _g)
+    rich_page("/references/", meta, body, [home, ("About", "/about/"), ("Hunter references", None)], ld_type="WebPage",
+              extra_html=section(heading("Trophy photos", "Our hunters in the field", hid="rf-h") + f'<div class="tw-grid">{_figs}</div>', label="rf-h"))
     # hunting packages
     meta, body = parse_front(open(os.path.join(cdir, "pages", "hunting-packages.md")).read())
     pk_ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Hunting packages in Pakistan",

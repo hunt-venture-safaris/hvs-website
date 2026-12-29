@@ -39,6 +39,6 @@ A 50% deposit confirms your hunt; the balance is due 20 days before it starts. I
 
 ## What our hunters say
 
-Hunters from the USA and Europe have hunted with our team, led by professional hunter [Naeem Ud Din](/about/#naeem-ud-din). Read their reviews on [Google](https://g.page/r/CSLRamArxy9lEAE) and [BookYourHunt](https://www.bookyourhunt.com/en/outfitters/hunt-venture-safaris), or ask us for the contact of a past client from your country.
+Hunters from the USA and Europe have hunted with our team, led by professional hunter [Naeem Ud Din](/about/#naeem-ud-din). Read their reviews on [Google](https://g.page/r/CSLRamArxy9lEAE) and [BookYourHunt](https://www.bookyourhunt.com/en/outfitters/hunt-venture-safaris), or ask us for the contact of a past client from your country. See the full list of [our hunters and their trophies](/references/).
 
 Hunted with us? [Leave a Google review](https://g.page/r/CSLRamArxy9lEAE/review). It helps the next hunter choose with confidence.

@@ -30,6 +30,19 @@ For every markhor permit price by season (Astore, Kashmir and Sulaiman), see [ma
 
 Every price includes the trophy permit for one animal, the provincial shooting licence, guiding by a licensed professional hunter, accommodation and camps with full board, transport in Pakistan, firearm documents and trophy preparation. Trophy export shipment, insurance and gratuities are extra.
 
+## Comparing quotes from different outfitters
+
+Cheaper headline prices are common, for example ibex hunts advertised from about US$14,000. Before you compare, ask each outfitter:
+
+- **Is the exportable government permit included?** For 2026–27 an exportable ibex permit alone cost US$11,500 to US$13,200 at auction. Ours is included.
+- **Is it exportable or non-exportable?** A non-exportable permit is cheaper, but the trophy cannot leave Pakistan.
+- **Are the Islamabad–Gilgit flights or road transfer included?** Ours are.
+- **Are firearm import and export documents included?** Ours are.
+- **How many hunting days, not just total days?**
+- **Who guides you?** With us, licensed professional hunter [Naeem Ud Din](/about/#naeem-ud-din) leads the hunt, and 99% of the hunts he has led have ended with a trophy.
+
+Check any outfitter's licence before you pay a deposit. Ours is on the [credentials page](/credentials/), and you can ask us for a [past client from your country](/references/).
+
 ## What else to budget for
 
 The hunt price covers everything in Pakistan. On top of it, plan for:

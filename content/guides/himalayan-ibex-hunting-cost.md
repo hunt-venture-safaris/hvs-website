@@ -37,6 +37,19 @@ Our 10–12 day Himalayan ibex hunt in Upper Hunza is priced **from US$26,800 pe
 
 Not included: trophy export shipment and customs clearance, personal insurance, rescue, gratuities and personal expenses. The full itinerary is on the [Himalayan Ibex hunt page](/hunts/himalayan-ibex/).
 
+## Comparing ibex quotes
+
+Some ibex hunts in Pakistan are advertised from about US$14,000. Before you compare, ask each outfitter:
+
+- **Is the exportable government permit included?** For 2026–27 it alone cost US$11,500 to US$13,200 at auction. Ours is included.
+- **Is it exportable or non-exportable?** A non-exportable permit is cheaper, but the trophy cannot leave Pakistan.
+- **Are the Islamabad–Gilgit flights or road transfer included?** Ours are.
+- **Are firearm import and export documents included?** Ours are.
+- **How many hunting days, not just total days?**
+- **Who guides you?** With us, licensed professional hunter [Naeem Ud Din](/about/#naeem-ud-din) leads the hunt, and 99% of the hunts he has led have ended with a trophy.
+
+Check any outfitter's licence before you pay a deposit. Ours is on the [credentials page](/credentials/), and you can ask us for a [past client from your country](/references/).
+
 ## What else to budget for
 
 - **International flights** to Islamabad.
