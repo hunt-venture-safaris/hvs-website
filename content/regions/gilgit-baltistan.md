@@ -28,7 +28,7 @@ Each area has its own page, with photos of our hunters' trophies from that valle
 - **Himalayan ibex:** [Karambar](/hunting-areas/karambar/), [Khyber, Upper Hunza](/hunting-areas/khyber-upper-hunza/), [Ghulkin](/hunting-areas/ghulkin/), [KVO conservancy, Khunjerab](/hunting-areas/kvo-khunjerab/)
 - **Blue sheep:** [Shimshal Valley](/hunting-areas/shimshal/)
 
-See all [hunting areas](/hunting-areas/).
+See all [hunting areas](/hunting-areas/), and the full lists of [Astore markhor areas](/hunting-in-pakistan/astore-markhor-hunting-areas/) and [Himalayan ibex areas](/hunting-in-pakistan/himalayan-ibex-hunting-areas/) in Gilgit-Baltistan.
 
 ## How hunting is managed here
 

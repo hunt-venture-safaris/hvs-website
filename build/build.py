@@ -205,7 +205,10 @@ def page_hunt(L, h):
         _h = ({"astore-markhor": "Dónde cazamos el markhor de Astore", "himalayan-ibex": "Dónde cazamos el íbice del Himalaya", "blue-sheep": "Dónde cazamos el carnero azul"} if _es
               else {"astore-markhor": "Where we hunt Astore markhor", "himalayan-ibex": "Where we hunt Himalayan ibex", "blue-sheep": "Where we hunt blue sheep"})[h["slug"]]
         _l = "Vea los valles y los trofeos de nuestros cazadores en cada uno." if _es else "See the valleys and our hunters' trophies from each one."
-        secs.append(section(f'<div class="narrow">{heading(None, _h, _l, hid="ar-h")}<ul class="guide-list">{al}</ul></div>', cls="band-tight", label="ar-h"))
+        _all = {"astore-markhor": ("/hunting-in-pakistan/astore-markhor-hunting-areas/", "See all 16 Astore markhor areas in Gilgit-Baltistan"),
+                "himalayan-ibex": ("/hunting-in-pakistan/himalayan-ibex-hunting-areas/", "See all 40+ Himalayan ibex areas in Gilgit-Baltistan")}.get(h["slug"])
+        _allp = f'<p class="tw-more"><a class="hvs-btn hvs-btn-tertiary" href="{_all[0]}">{E(_all[1])} {icon("arrow")}</a></p>' if _all and not _es else ""
+        secs.append(section(f'<div class="narrow">{heading(None, _h, _l, hid="ar-h")}<ul class="guide-list">{al}</ul>{_allp}</div>', cls="band-tight", label="ar-h"))
     if h["slug"] == "himalayan-ibex":
         es = L.LANG == "es"
         vh = "Vídeo: caza del íbice del Himalaya en Pakistán" if es else "Watch a Himalayan ibex hunt in Pakistan"
@@ -811,7 +814,7 @@ def build_areas(L, home):
                        "Dónde cazamos en Gilgit-Baltistán: Bunji, SKB Skardu y Haramosh para el markhor, Karambar y el Alto Hunza para el íbice, Shimshal para el carnero azul, con nuestros trofeos.")
     else:
         hh = ("Where we hunt", "Hunting areas in Gilgit-Baltistan", "The valleys where our hunters have taken their Astore markhor, Himalayan ibex and blue sheep, each with photos of our own trophies from that area.")
-        also = '<p>We also hunt Kashmir markhor in <a href="/hunting-in-chitral/">Chitral</a>, and Sulaiman markhor, Sindh ibex and urial in <a href="/hunting-in-balochistan-and-sindh/">Balochistan and Sindh</a>.</p>'
+        also = '<p><b>Every hunting area in Gilgit-Baltistan:</b> see all <a href="/hunting-in-pakistan/astore-markhor-hunting-areas/">16 Astore markhor areas</a> and all <a href="/hunting-in-pakistan/himalayan-ibex-hunting-areas/">40+ Himalayan ibex areas</a>, by district.</p><p>We also hunt Kashmir markhor in <a href="/hunting-in-chitral/">Chitral</a>, and Sulaiman markhor, Sindh ibex and urial in <a href="/hunting-in-balochistan-and-sindh/">Balochistan and Sindh</a>.</p>'
         title, desc = ("Hunting Areas in Gilgit-Baltistan: Markhor, Ibex, Blue Sheep | HVS",
                        "Where we hunt in Gilgit-Baltistan: Bunji, SKB Skardu and Haramosh for markhor, Karambar and Upper Hunza for ibex, Shimshal for blue sheep, with our trophies.")
     hbody = f'''<div class="wrap page-head">{breadcrumb(L, [home, (ahub[0], None)])}{heading(hh[0], hh[1], hh[2], level=1)}</div>
