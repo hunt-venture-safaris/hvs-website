@@ -1,10 +1,10 @@
 ---
 slug: hunting-prices
-title: "Pakistan Hunting Prices 2027–28: Markhor, Ibex & Sheep | HVS"
-description: "Every trophy hunt price on one page: Himalayan ibex from US$26,800, blue sheep from US$57,400, Sindh ibex + urial US$61,000. Markhor after the permit auction."
-h1: "Hunting in Pakistan: what each trophy hunt costs"
-lede: "One page with the price of every trophy hunt we offer in Pakistan, the government permit fees behind them, and what a package includes. Prices are for one hunter for the 2027–28 season."
-updated: 2026-12-16
+title: "Trophy Hunting Cost in Pakistan 2027: Price List from $26,800"
+description: "How much does it cost to hunt in Pakistan? Ibex US$26,800, blue sheep US$57,400, Sindh ibex + urial US$61,000, markhor permits US$294k–356k. Permit included."
+h1: "How much does trophy hunting cost in Pakistan?"
+lede: "Every trophy hunt in Pakistan on one price list: the full price per hunter with the government permit included, what the price covers, what to budget for on top, and why markhor costs so much more. Prices are for the 2027–28 season."
+updated: 2026-12-29
 related_hunts: himalayan-ibex, blue-sheep, blanford-urial-sindh-ibex
 ---
 
@@ -29,6 +29,17 @@ For every markhor permit price by season (Astore, Kashmir and Sulaiman), see [ma
 | Non-hunting companion | any hunt | | US$5,000 |
 
 Every price includes the trophy permit for one animal, the provincial shooting licence, guiding by a licensed professional hunter, accommodation and camps with full board, transport in Pakistan, firearm documents and trophy preparation. Trophy export shipment, insurance and gratuities are extra.
+
+## What else to budget for
+
+The hunt price covers everything in Pakistan. On top of it, plan for:
+
+- **International flights** to Islamabad (or Karachi for the Sindh ibex and urial hunts).
+- **Trophy shipment:** skinning, salting, packing and the trophy permit formalities are included; export from Pakistan, air freight, customs clearance and taxidermy at home are paid separately. See [trophy export from Pakistan](/hunting-in-pakistan/trophy-export/).
+- **Travel and medical insurance,** including evacuation cover for mountain hunts.
+- **Gratuities** for your guides, trackers and camp staff.
+
+Visa assistance and the paperwork to bring your own rifle are included. See [travel and logistics](/hunting-in-pakistan/travel-and-logistics/) and [firearms in Pakistan](/hunting-in-pakistan/firearms/).
 
 ## Why prices differ so much
 
@@ -63,6 +74,22 @@ Around 80% of the permit fee goes to the local community of the valley where the
 ### How much does trophy hunting cost in Pakistan?
 
 With Hunt Venture Safaris, trophy hunts start from US$26,800 for a Himalayan ibex, US$61,000 for the Sindh ibex and Blanford urial combination and US$57,400 for blue sheep, each for one hunter with the permit included. Astore markhor permits alone sold for US$294,000 to US$356,000 in 2026–27.
+
+### How much does it cost a foreigner to hunt in Pakistan?
+
+The same as above: foreign hunters pay the international permit rate, which is included in our prices. A Himalayan ibex hunt is from US$26,800 and a blue sheep hunt from US$57,400 per hunter, all-inclusive in Pakistan. Flights, trophy shipping and tips are extra.
+
+### How much is a Himalayan ibex hunt in Pakistan?
+
+From US$26,800 per hunter for 10 to 12 days, with the exportable Gilgit-Baltistan permit included. The 2026–27 ibex permits alone sold for US$11,500 to US$13,200. See [Himalayan ibex hunt cost](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
+
+### How much does a markhor hunt cost?
+
+The hunt is quoted after the permit auction. In 2026–27, Astore markhor permits in Gilgit-Baltistan sold for US$294,000 to US$356,000 and Kashmir markhor permits in Chitral for US$260,000 to US$335,600. See [markhor hunting price](/hunting-in-pakistan/markhor-hunting-price/).
+
+### Can I save by combining hunts?
+
+Yes. A combination such as ibex and blue sheep in Hunza, or Sindh ibex and Blanford urial in Dureji, shares travel and camp days. See our [hunting packages and combos](/hunting-packages/).
 
 ### What is the cheapest hunt in Pakistan?
 
