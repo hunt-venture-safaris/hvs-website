@@ -1142,7 +1142,7 @@ def pages_en_only():
                "Conservation and community hunting areas", "Trophy hunting in Gilgit-Baltistan is regulated, limited and run with the communities who live alongside the wildlife.",
                md(CONSERVATION_MD), "Conservation", current="conservation", ld_type="Article", image=("ibex-group", "Hunters and local guides beneath the peaks of Hunza"))
     prose_page("/agents/", "For Booking Agents and Hunting Consultants | HVS",
-               "Work with Hunt Venture Safaris, a licensed outfitter in Gilgit since 1996: hunt sheets for 2027–28, quick replies and full in-country logistics.",
+               "Sell Pakistan hunts with a licensed outfitter (ID-2087, since 1996): all 7 species, 2027–28 prices, markhor auction process, trade rates and hunt sheets in English and Spanish.",
                "For booking agents and hunting consultants", "Sell hunts in Pakistan with an outfitter that handles permits, paperwork and the mountain.",
                md(AGENTS_MD).replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>"), "Booking agents")
     page_tours()
@@ -1175,26 +1175,66 @@ Every hunt contributes to the conservation of these species and to the developme
 """
 
 AGENTS_MD = """
+> **In short:** Hunt Venture Safaris (Pvt) Limited is a licensed outfitter in Gilgit (Govt. Licence ID-2087), hunting since 1996. We run all seven of Pakistan's main trophy hunts and handle everything in the country, from the permit auction to the trophy export paperwork. Agents get trade rates, hunt sheets and photos for their marketing.
+
 ## Why agents work with us
 
-- **Licensed since 1996:** Hunt Venture Safaris (Pvt) Limited, Govt. Licence ID-2087, based in Gilgit.
+- **Licensed and registered:** Hunt Venture Safaris (Pvt) Limited, Govt. Licence ID-2087, registered with SECP, DTS, PATO and GBATO, SCI member. Check us on our [credentials page](/credentials/).
+- **One experienced professional hunter:** every hunt is led by [Naeem Ud Din](/about/#naeem-ud-din). 99% of the hunts he has led have ended with a trophy, and our team has guided more than 100 hunts.
+- **Clients who come back with trophies:** hunters from Austria, Spain, Germany, Italy, Lebanon and the USA. See our [hunter references](/references/); we can put your client in touch with a past client from their country.
 - **Everything in-country handled:** trophy permits, provincial licences, firearm import and export documents, visa assistance, transfers, flights to Gilgit, 4x4 transport, camps, guides and trophy preparation.
 - **Quick replies:** we usually reply within 10–15 minutes.
-- **Clear terms:** a 50% deposit confirms a hunt; the balance is due 20 days before the hunt starts.
+- **English and Spanish:** our full website is in both languages, so your Spanish-speaking clients can read every hunt in their own language.
 
-## Hunts for season 2027–28
+## Hunts and prices for season 2027–28
 
-| Hunt | Area | Recommended period | Duration |
-|---|---|---|---|
-| [Astore Markhor](/hunts/astore-markhor/) | Nagar, Skardu, Astore, Gilgit, Bunji, Kargah | Mid Nov – mid Feb | 20 days (15 hunting) |
-| [Himalayan Ibex](/hunts/himalayan-ibex/) | Upper Hunza | Mid Nov – mid Feb | 10 – 12 days |
-| [Blue Sheep](/hunts/blue-sheep/) | Shimshal Valley | Nov, Mar, Apr | 15 – 16 days |
-| [Blandford Urial & Sindh Ibex](/hunts/blanford-urial-sindh-ibex/) | Dureji | Dec – Jan | 9 days (5 hunting) |
-| [Punjab Urial](/hunts/punjab-urial/) | Kala Bagh, Jhelum, Padri | Dec – Mar | Up to 5 hunting days |
+Public prices per hunter, with the exportable trophy permit and provincial licence included. Trade rates are sent with the agent pack.
+
+| Hunt | Area | Best period | Length | Public price |
+|---|---|---|---|---|
+| [Himalayan ibex](/hunts/himalayan-ibex/) | Upper Hunza, Karambar; other areas on request | Mid Nov – mid Feb | 10–12 days | from US$26,800 |
+| [Blue sheep](/hunts/blue-sheep/) | Shimshal Valley | Nov, Mar, Apr | 15–16 days | from US$57,400 |
+| [Blanford urial + Sindh ibex](/hunts/blanford-urial-sindh-ibex/) | Dureji | Dec – Jan | 9 days | from US$61,000 |
+| Sindh ibex only | Dureji | Dec – Jan | 5 days | from US$42,000 |
+| Blanford urial only | Dureji | Dec – Jan | 7 days | from US$49,000 |
+| [Punjab urial](/hunts/punjab-urial/) | Kala Bagh, Jhelum, Padri | Dec – Mar | up to 5 hunting days | on request |
+| [Astore markhor](/hunts/astore-markhor/) | Bunji, Haramosh, SKB, Sai Juglote and others | Mid Nov – mid Feb | 20 days (15 hunting) | after the permit auction |
+| [Kashmir markhor](/hunts/kashmir-markhor/) | Toshi Shasha and Gehrait, Chitral | Dec – Feb | about 12 days | after the permit auction |
+| [Sulaiman markhor](/hunts/sulaiman-markhor/) | Torghar, Balochistan | set on the permit | about 10 days | after the permit auction |
+| Non-hunting companion | any hunt | | | US$5,000 |
+
+Combinations such as markhor + ibex, ibex + blue sheep, or the [Pakistan Big 5 and Big 8](/hunting-packages/) are quoted on request. See every [hunting area we cover](/hunting-areas/), including the full lists of [Astore markhor areas](/hunting-in-pakistan/astore-markhor-hunting-areas/) and [Himalayan ibex areas](/hunting-in-pakistan/himalayan-ibex-hunting-areas/).
+
+## How markhor permits work
+
+Markhor is the hunt agents ask about most, and it works differently from the others.
+
+1. **Each autumn the government sells the permits.** Gilgit-Baltistan auctions its few Astore markhor permits in Gilgit, usually in September or October; Chitral and Balochistan sell theirs by auction or tender. Each permit is for a named area and season.
+2. **Tell us before the auction.** Send us your client's species, preferred area and budget before the auction, so we can bid for the right area.
+3. **We bid and confirm.** Once we win the permit, we send one all-inclusive rate for the hunt.
+4. **A 50% deposit confirms the hunt.**
+
+Recent permit prices: Astore markhor US$294,000 to US$356,000 in 2026–27; full history in [markhor hunting price](/hunting-in-pakistan/markhor-hunting-price/) and this season's results in the [2026–27 hunt reports](/news/hunting-season-2026-27-hunt-reports/).
+
+## How a booking works
+
+1. **You send the enquiry:** client name, hunt, dates and number of hunters and companions.
+2. **We confirm availability and the rate,** and send the hunt sheet for your client.
+3. **Deposit:** a 50% deposit confirms the hunt; the balance is due 20 days before the hunt starts.
+4. **Paperwork:** we prepare the visa support letter and the firearm import and export documents. Your client sends us passport and rifle details.
+5. **The hunt:** we meet the client at Islamabad (or Karachi for Dureji) and look after them until they leave Pakistan.
+6. **After the hunt:** we skin, salt and pack the trophy and complete the trophy permit formalities. Export shipping and customs are arranged separately.
+
+## What you get in the agent pack
+
+- Hunt sheets for 2027–28
+- Trade rates for every hunt and combination
+- Trophy photos from our hunts, and links to our [hunting videos](/videos/)
+- Our licence and registration documents
 
 ## Ask for the agent pack
 
-Email [huntventuresafaris@gmail.com](mailto:huntventuresafaris@gmail.com) or message us on WhatsApp at +92 311 166 7829 with your agency name and the hunts you sell. We will send the 2027–28 hunt sheets, trade rates and photographs.
+Email [huntventuresafaris@gmail.com](mailto:huntventuresafaris@gmail.com) or message us on WhatsApp at +92 311 166 7829 with your agency name and the hunts you sell. We will send the agent pack.
 
 We also exhibit at Cinegética in Spain. If we met at the fair, mention it when you write.
 """
