@@ -52,15 +52,16 @@ def wa_link(text=""):
 def nav(L, current, alt_href):
     U = L.UI
     es = L.LANG == "es"
-    items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"]), ("packages", "Paquetes" if es else "Packages", L.PATHS["packages"]), ("gallery", U["nav_gallery"], L.PATHS["gallery"])] +
-             ([("planning", U["nav_planning"], "/hunting-in-pakistan/" if L.LANG == "en" else L.PATHS["guides"])]) +
+    items = ([("hunts", U["nav_hunts"], L.PATHS["hunts"]), ("packages", U.get("nav_packages") or ("Paquetes" if es else "Packages"), L.PATHS["packages"]), ("gallery", U["nav_gallery"], L.PATHS["gallery"])] +
+             ([("planning", U["nav_planning"], L.PATHS.get("planning") or ("/hunting-in-pakistan/" if L.LANG == "en" else L.PATHS["guides"]))]) +
              ([] if es else [("conservation", U["nav_conservation"], "/conservation/"), ("about", U["nav_about"], "/about/")]) +
              [("contact", U["nav_contact"], L.PATHS["contact"])])
     lis = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{E(t)}</a></li>' for k, t, h in items)
-    lang = (f'<li class="nav-lang"><a href="{alt_href}" hreflang="{"en" if es else "es"}" lang="{"en" if es else "es"}">'
+    hl = U.get("lang_switch_hreflang") or ("en" if es else "es")
+    lang = (f'<li class="nav-lang"><a href="{alt_href}" hreflang="{hl}" lang="{hl}">'
             f'<span aria-hidden="true">{U["lang_switch_short"]}</span><span class="hvs-sr">{E(U["lang_switch_label"])}</span></a></li>')
     return f'''<header class="site-header">
-<nav class="hvs-nav" aria-label="Main" id="nav">
+<nav class="hvs-nav" aria-label="{E(U.get("nav_aria", "Main"))}" id="nav">
   {logo(L, L.PATHS["home"])}
   <ul class="hvs-nav-links" id="nav-links">{lis}{lang}</ul>
   <a class="hvs-btn hvs-btn-primary hvs-nav-cta" href="{L.PATHS["plan"]}">{E(U["nav_cta"])}</a>
@@ -73,13 +74,15 @@ def nav(L, current, alt_href):
 def footer(L, hunts):
     U = L.UI
     hp = lambda h: L.PATHS["hunt"].format(slug=h["path_slug"])
-    hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts) + "".join(f'<li><a href="{c[6]}">{E(c[1])}: {E(c[3] if L.LANG == "es" else c[2])}</a></li>' for c in COMBOS[1:])
+    hunt_links = "".join(f'<li><a href="{hp(h)}">{E(h["name"])}</a></li>' for h in hunts) + "".join(f'<li><a href="{c[6]}">{E(U["combo_" + c[0]]) if "combo_" + c[0] in U else E(c[1]) + ": " + E(c[3] if L.LANG == "es" else c[2])}</a></li>' for c in COMBOS[1:])
     company = [(U["footer_about"], "/about/"), (U["nav_gallery"], L.PATHS["gallery"]), (U["footer_conservation"], "/conservation/"),
-               (U["footer_planning"], "/hunting-in-pakistan/"), (U["footer_tours"], "/tours-and-expeditions/"),
-               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), ("Referencias de cazadores" if L.LANG == "es" else "Hunter references", "/references/"), ("Охота в Пакистане (русский)", "/ru/okhota-v-pakistane/"), ("Pakistan'da av (Türkçe)", "/tr/pakistanda-av/"), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
+               (U["footer_planning"], L.PATHS.get("planning", "/hunting-in-pakistan/")), (U["footer_tours"], "/tours-and-expeditions/"),
+               (U.get("footer_packages", "Hunting packages"), L.PATHS["packages"]), (U.get("footer_credentials", "Licences & credentials"), L.PATHS["credentials"]), (U.get("footer_references") or ("Referencias de cazadores" if L.LANG == "es" else "Hunter references"), "/references/"), ("Охота в Пакистане (русский)", "/ru/okhota-v-pakistane/"), ("Pakistan'da av (Türkçe)", "/tr/pakistanda-av/"), (U.get("footer_fishing", "Trout fishing"), "/trout-fishing/"), (U.get("footer_videos", "Hunting videos"), "/videos/"), (U.get("footer_news", "Blog"), L.PATHS["guides"]),
                (U.get("footer_guide", "Free planning guide (PDF)"), L.PATHS["planguide"]),
                (U["footer_agents"], "/agents/"), (U["footer_privacy"], "/privacy/")]
-    company.insert(5, ("Zonas de caza", "/es/zonas-de-caza/") if L.LANG == "es" else ("Hunting areas", "/hunting-areas/"))
+    company.insert(5, ("Zonas de caza", "/es/zonas-de-caza/") if L.LANG == "es" else (U.get("footer_areas", "Hunting areas"), "/hunting-areas/"))
+    seen = set()
+    company = [(t, h) for t, h in company if not (h in seen or seen.add(h))]  # RU/TR: "planning" and the language link are the same page
     comp = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for t, h in company)
     return f'''<footer class="hvs-footer">
   <div class="hvs-footer-inner">
@@ -95,7 +98,7 @@ def footer(L, hunts):
     <div><h2>{E(U["footer_hunts"])}</h2><ul>{hunt_links}</ul></div>
     <div><h2>{E(U["footer_company"])}</h2><ul>{comp}</ul></div>
   </div>
-  <div class="hvs-footer-legal"><span>{E(U["rights"].format(year=YEAR))}</span><span>Gilgit · Gilgit-Baltistan · Pakistan</span></div>
+  <div class="hvs-footer-legal"><span>{E(U["rights"].format(year=YEAR))}</span><span>{E(U.get("footer_place", "Gilgit · Gilgit-Baltistan · Pakistan"))}</span></div>
 </footer>'''
 
 
@@ -236,6 +239,8 @@ def glance(L, h):
 
 
 def money(L, n):
+    if L.LANG == "ru":
+        return f"{n:,}\u00a0USD".replace(",", "\u00a0")
     return f"US${n:,}" if L.LANG == "en" else f"{n:,} USD".replace(",", ".")
 
 

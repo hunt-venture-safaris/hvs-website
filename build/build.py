@@ -7,6 +7,7 @@ import hunt_stories
 from data import AURIGA, AURIGA_TOURS, AURIGA_SEASONS, VIDEOS, VIDEO_PLAYLIST, SITE, COMPANY, HUNTS, INCLUDED, NOT_INCLUDED, PERMIT_NOTE, GUIDES, TEAM, GALLERY, MARKHOR_AUCTIONS
 from urllib.parse import quote
 import components as C
+from i18n_extra import CHROME
 from components import E, icon, picture, page, section, heading, cta_band, breadcrumb, breadcrumb_ld, wa_link
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -842,9 +843,9 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
     by = f'<p class="updated">{byline}</p>' if byline else ""
     book = ""
     es_pg = path.startswith("/es/")
-    _rel_q = ("?hunt=" + ",".join(related)) if related else ""
-    sticky = None if ("fishing" in path or "pesca" in path) else (f'<div class="sticky-bar"><a class="hvs-btn hvs-btn-primary" href="{E(L.PATHS["plan"] + _rel_q)}">{"Pedir presupuesto" if es_pg else "Get a quote"}</a>'
-              f'<a class="hvs-btn hvs-btn-secondary" href="{wa_link("Hola Hunt Venture Safaris, me gustaría un presupuesto para una cacería." if es_pg else "Hello Hunt Venture Safaris, I would like a quote for a hunt.")}" rel="noopener">{icon("chat")} WhatsApp</a></div>')
+    _rel_q = ("?hunt=" + ",".join(related)) if related and L.LANG in ("en", "es") else ""  # RU/TR quote button goes to their contact page
+    sticky = None if ("fishing" in path or "pesca" in path) else (f'<div class="sticky-bar"><a class="hvs-btn hvs-btn-primary" href="{E(L.PATHS["plan"] + _rel_q)}">{U.get("sticky_quote") or ("Pedir presupuesto" if es_pg else "Get a quote")}</a>'
+              f'<a class="hvs-btn hvs-btn-secondary" href="{wa_link(U.get("sticky_wa_text") or ("Hola Hunt Venture Safaris, me gustaría un presupuesto para una cacería." if es_pg else "Hello Hunt Venture Safaris, I would like a quote for a hunt."))}" rel="noopener">{icon("chat")} WhatsApp</a></div>')
     if meta.get("book_name"):
         es = L.code == "es" if hasattr(L, "code") else path.startswith("/es/")
         bhref = E(meta.get("book_href") or meta["cta_href"])
@@ -858,7 +859,7 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
     html = f'''<div class="wrap page-head">{breadcrumb(L, crumbs)}{heading(eyebrow, meta["h1"], meta.get("lede"), level=1)}{by}{book}</div>{media}
 <section class="band band-tight"><div class="wrap"><div class="prose">{_md_html(body)}</div></div></section>
 {extra_html}
-{section(heading(None, (("Cacerías de este artículo" if ld_type == "NewsArticle" else "Cacerías") if L.LANG == "es" else ("Hunts in this article" if ld_type == "NewsArticle" else "Hunts here")), hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
+{section(heading(None, (("Cacerías de este artículo" if ld_type == "NewsArticle" else "Cacerías") if L.LANG == "es" else (U.get("rel_hunts_article", "Hunts in this article") if ld_type == "NewsArticle" else U.get("rel_hunts", "Hunts here"))), hid="rel-h") + f'<div class="card-grid">{rel}</div>', cls="band-deep", label="rel-h") if rel else ""}
 {cta_band(L, meta["cta_h2"], meta["cta_text"], meta.get("cta_href"), meta.get("cta_label")) if meta.get("cta_h2") else cta_band(L, L.HOME["cta_h2"], L.HOME["cta_text"])}'''
     ld = [breadcrumb_ld(crumbs)]
     if ld_type:
@@ -1499,6 +1500,16 @@ def pages_extra_langs():
         html_lang, locale, home_lbl, quote_lbl = EXTRA_LANGS[code]
         Lx = types.SimpleNamespace(**vars(EN))
         Lx.LANG, Lx.HTML_LANG = code, html_lang
+        T = CHROME[code]
+        Lx.UI = {**EN.UI, **T["UI"]}
+        Lx.HOME = {**EN.HOME, **T["HOME"]}
+        Lx.PATHS = {**EN.PATHS, **T["PATHS"]}
+        Lx.HUNTS = []
+        for h in EN.HUNTS:  # copies: EN's hunt dicts stay untouched
+            name, card, best, dur, alt, region = T["HUNTS"][h["slug"]]
+            Lx.HUNTS.append({**h, "name": name, "card": card, "best": best, "duration": dur, "alt_text": alt, "region": region,
+                             "path_slug": T["HUNT_PATHS"].get(h["slug"], f"/hunts/{h['slug']}/")})
+        Lx.BY = {h["slug"]: h for h in Lx.HUNTS}
         en = meta.get("en")
         base = by_path[en][2] if en in by_path and by_path[en][2] else ({"en": en} if en else {})
         alts = {**base, **extra.get(en, {}), code: path}
@@ -1506,8 +1517,6 @@ def pages_extra_langs():
         fp = os.path.join(OUT, path.strip("/"), "index.html")
         h = open(fp).read()
         h = h.replace('content="en_GB"', f'content="{locale}"').replace('"inLanguage": "en-GB"', f'"inLanguage": "{html_lang}"')
-        h = h.replace('>Get a quote</a>', f'>{quote_lbl}</a>', 1)
-        h = h.replace('hreflang="es" lang="es"><span aria-hidden="true">ES</span><span class="hvs-sr">Español</span>', 'hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="hvs-sr">English</span>', 1)
         open(fp, "w").write(h)
     # add the new languages to the English page and its Spanish twin
     for en, add in extra.items():
