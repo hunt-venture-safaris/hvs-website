@@ -1391,6 +1391,8 @@ def write_meta():
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "\n".join(urls) + "\n</urlset>\n")
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
+    # Yandex Webmaster ownership verification
+    open(os.path.join(OUT, "yandex_ac0b305b7b774546.html"), "w").write('<html>\n    <head>\n        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">\n    </head>\n    <body>Verification: ac0b305b7b774546</body>\n</html>\n')
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /thank-you/\nDisallow: /es/gracias/\nDisallow: /go/\n\nSitemap: {SITE}/sitemap.xml\n")
     write_whatsapp_hop()
 
