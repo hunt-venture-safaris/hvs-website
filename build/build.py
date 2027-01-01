@@ -1480,6 +1480,55 @@ def version_assets():
             open(f, "w", encoding="utf-8").write(n)
 
 
+
+EXTRA_LANGS = {"ru": ("ru-RU", "ru_RU", "Главная", "Узнать цену"), "tr": ("tr-TR", "tr_TR", "Ana sayfa", "Fiyat alın")}
+
+
+def pages_extra_langs():
+    """Russian and Turkish landing pages (/ru/, /tr/) on the English layout, tied to their English twins by hreflang."""
+    by_path = {p[0]: p for p in PAGES}
+    items, extra = [], {}
+    for code in EXTRA_LANGS:
+        for f in sorted(glob.glob(os.path.join(ROOT, "content", code, "*.md"))):
+            meta, body = parse_front(open(f).read())
+            path = f"/{code}/{meta['slug']}/"
+            items.append((code, meta, body, path))
+            if meta.get("en"):
+                extra.setdefault(meta["en"], {})[code] = path
+    for code, meta, body, path in items:
+        html_lang, locale, home_lbl, quote_lbl = EXTRA_LANGS[code]
+        Lx = types.SimpleNamespace(**vars(EN))
+        Lx.LANG, Lx.HTML_LANG = code, html_lang
+        en = meta.get("en")
+        base = by_path[en][2] if en in by_path and by_path[en][2] else ({"en": en} if en else {})
+        alts = {**base, **extra.get(en, {}), code: path}
+        rich_page(path, meta, body, [(home_lbl, "/"), (meta["h1"], None)], ld_type="Article", L=Lx, alternates=alts)
+        fp = os.path.join(OUT, path.strip("/"), "index.html")
+        h = open(fp).read()
+        h = h.replace('content="en_GB"', f'content="{locale}"').replace('"inLanguage": "en-GB"', f'"inLanguage": "{html_lang}"')
+        h = h.replace('>Get a quote</a>', f'>{quote_lbl}</a>', 1)
+        h = h.replace('hreflang="es" lang="es"><span aria-hidden="true">ES</span><span class="hvs-sr">Español</span>', 'hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="hvs-sr">English</span>', 1)
+        open(fp, "w").write(h)
+    # add the new languages to the English page and its Spanish twin
+    for en, add in extra.items():
+        if en not in by_path:
+            continue
+        shared = by_path[en][2]
+        targets = [en] + ([shared["es"]] if shared.get("es") else [])
+        had = bool(shared)
+        tags = "".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}{pth}">' for c, pth in add.items())
+        if not had:
+            tags = f'<link rel="alternate" hreflang="en" href="{SITE}{en}">' + tags + f'<link rel="alternate" hreflang="x-default" href="{SITE}{en}">'
+        shared.update({"en": en, **add})
+        for t in targets:
+            tfp = os.path.join(OUT, t.strip("/"), "index.html")
+            if os.path.exists(tfp):
+                th = open(tfp).read()
+                open(tfp, "w").write(th.replace('<meta property="og:type"', tags + '\n<meta property="og:type"', 1))
+            for pg in PAGES:
+                if pg[0] == t and pg[2] is not shared:
+                    pg[2].update(add)
+
 def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -1495,6 +1544,7 @@ def main():
     pages_en_only()
     pages_content_es()
     g = pages_guides()
+    pages_extra_langs()
     page_404()
     write_meta()
     version_assets()
