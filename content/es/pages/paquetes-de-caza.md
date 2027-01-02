@@ -61,7 +61,7 @@ Díganos qué especies y qué meses le interesan y le enviaremos un itinerario y
 
 1. **Elija su paquete** y el mes que prefiera.
 2. **Pida presupuesto.** Para el markhor, pujamos por el permiso en la subasta de otoño en su nombre.
-3. **Confirme con un depósito del 50 %**; el resto se paga 20 días antes de la cacería.
+3. **Confirme con un depósito del 70 %**; el resto se paga 30 días antes de la cacería.
 4. **Nosotros lo preparamos todo**: permisos, documentos del rifle, carta para el visado y viaje.
 
 Consulte nuestras [condiciones de reserva](/es/planificar-caceria/#terms) y cómo [comprobar nuestra licencia](/es/licencias/).

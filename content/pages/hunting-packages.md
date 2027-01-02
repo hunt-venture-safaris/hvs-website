@@ -68,7 +68,7 @@ Tell us which species and months you have in mind, and we send a combined itiner
 
 1. **Choose your package** and preferred month.
 2. **Get a quote.** For markhor, we bid for the permit at the autumn auction on your behalf.
-3. **Confirm with a 50% deposit**; the balance is due 20 days before the hunt.
+3. **Confirm with a 70% deposit**; the balance is due 30 days before the hunt.
 4. **We prepare everything**: permits, firearm papers, visa letter and travel.
 
 Read our full [booking terms](/plan-your-hunt/#terms) and how to [check our licence](/credentials/).

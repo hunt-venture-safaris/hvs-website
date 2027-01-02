@@ -20,7 +20,7 @@ COMPANY = {
     "region": "Gilgit-Baltistan",
     "postcode": "15100",
     "reply": "We usually reply within 10–15 minutes.",
-    "deposit": "A 50% deposit confirms your hunt; the balance is due 20 days before the hunt starts.",
+    "deposit": "A 70% deposit, paid within 15 days of booking, confirms your hunt; the balance is due 30 days before the hunt starts.",
     "season": "2027–28",
     "social": ["https://www.instagram.com/hvs.pak/"],
     "youtube": "https://www.youtube.com/@HuntVentureSafaris",

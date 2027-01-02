@@ -21,7 +21,7 @@ In Pakistan, trophy permits for markhor, ibex and blue sheep are sold by the pro
 4. **Is the permit exportable?** Only an exportable permit lets you take the trophy home. Non-exportable permits are cheaper because the trophy stays in Pakistan.
 5. **Who is my professional hunter?** Ask for the name of the person who will guide you, how long they have hunted in that area and how many hunts they have led.
 6. **What exactly is included?** Permit, licence fee, domestic flights or road transport, hotels and camps, meals, guides and staff, firearm documents and trophy preparation should be spelled out. Ask what is not included, such as trophy shipping.
-7. **What are the payment and cancellation terms?** Get them in writing. Ours: a 50% deposit confirms the hunt, the balance is due 20 days before the hunt, and the deposit is non-refundable.
+7. **What are the payment and cancellation terms?** Get them in writing. Ours: a 70% deposit confirms the hunt, the balance is due 30 days before the hunt, and the deposit is non-refundable.
 8. **How will my trophy get home?** Ask who handles the CITES and export paperwork, and what your own country needs for import. See [trophy export](/hunting-in-pakistan/trophy-export/).
 9. **Can I speak to past clients?** A good outfitter will put you in touch with hunters who took the same species with them, and show photos of their trophies by area. See [our hunting areas](/hunting-areas/).
 10. **Are you a member of hunting and tourism associations?** Membership is not a licence, but it shows the outfitter is known in the industry. We are members of Safari Club International (SCI), the Pakistan Association of Tour Operators (PATO) and the Gilgit-Baltistan Association of Tour Operators (GBATO).

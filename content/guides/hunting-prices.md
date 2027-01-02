@@ -80,7 +80,7 @@ Around 80% of the permit fee goes to the local community of the valley where the
 
 1. **Choose your hunt and dates** on our [planning page](/plan-your-hunt/).
 2. **We confirm availability and your rate.** For markhor, after the permit auction.
-3. **A 50% deposit** secures your hunt and permit; the balance is due 20 days before the hunt starts. Full [booking terms](/plan-your-hunt/#terms).
+3. **A 70% deposit** secures your hunt and permit; the balance is due 30 days before the hunt starts. Full [booking terms](/plan-your-hunt/#terms).
 
 ## Frequently asked questions
 
@@ -118,7 +118,7 @@ Very few markhor permits are issued each year, and they are sold at a government
 
 ### How do I pay?
 
-A 50% deposit confirms the hunt and secures the permit. The balance is due 20 days before the hunt starts.
+A 70% deposit, paid within 15 days of booking, confirms the hunt and secures the permit. The balance is due 30 days before the hunt starts.
 
 ## Ask for a quote
 

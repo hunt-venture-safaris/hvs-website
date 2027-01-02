@@ -124,7 +124,7 @@ El markhor está en el Apéndice I de CITES, por lo que la exportación necesita
 1. **Elija su markhor** y el mes que prefiera, a ser posible antes de la subasta de otoño.
 2. **Pida presupuesto** y compruebe [nuestra licencia](/es/licencias/).
 3. **Pujamos** en la subasta por la reserva adecuada.
-4. **Confirme con un depósito del 50 %** una vez asegurado el permiso; el resto se paga 20 días antes de la cacería.
+4. **Confirme con un depósito del 70 %** una vez asegurado el permiso; el resto se paga 30 días antes de la cacería.
 5. **Prepare:** datos del arma, permiso de importación CITES, visado, seguro y vuelos.
 
 Si el gobierno no emite el permiso o cancela la cacería, su pago pasa a la temporada siguiente. Las condiciones completas están en nuestra [página de planificación](/es/planificar-caceria/#terms).

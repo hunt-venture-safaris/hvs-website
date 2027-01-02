@@ -36,7 +36,7 @@ Cada permiso de trofeo que usamos lo compramos nosotros en la subasta o asignaci
 
 ## Nuestras condiciones de reserva
 
-Un depósito del 50 % confirma su cacería; el resto se paga 20 días antes de empezar. Si el gobierno no emite el permiso o cancela la cacería, su pago pasa a la temporada siguiente. Las condiciones completas están en nuestra [página de planificación](/es/planificar-caceria/#terms).
+Un depósito del 70 %, abonado en los 15 días siguientes a la reserva, confirma su cacería; el resto se paga 30 días antes de empezar. Si el gobierno no emite el permiso o cancela la cacería, su pago pasa a la temporada siguiente. Las condiciones completas están en nuestra [página de planificación](/es/planificar-caceria/#terms).
 
 ## Lo que dicen nuestros cazadores
 

@@ -35,7 +35,7 @@ Every trophy permit we use is bought by us at the official government auction or
 
 ## Our booking terms
 
-A 50% deposit confirms your hunt; the balance is due 20 days before it starts. If the government does not issue the permit or cancels the hunt, your payment moves to the next season. The full terms are on our [planning page](/plan-your-hunt/#terms).
+A 70% deposit, paid within 15 days of booking, confirms your hunt; the balance is due 30 days before it starts. If the government does not issue the permit or cancels the hunt, your payment moves to the next season. The full terms are on our [planning page](/plan-your-hunt/#terms).
 
 ## What our hunters say
 

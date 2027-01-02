@@ -123,7 +123,7 @@ The markhor is listed on CITES Appendix I, so export needs CITES paperwork from 
 1. **Choose your markhor** and preferred month, ideally before the autumn auction.
 2. **Ask for a quote** and check [our licence](/credentials/).
 3. **We bid** at the auction for the right conservancy.
-4. **Confirm with a 50% deposit** once the permit is secured; the balance is due 20 days before the hunt.
+4. **Confirm with a 70% deposit** once the permit is secured; the balance is due 30 days before the hunt.
 5. **Prepare:** firearm details, CITES import permit, visa, insurance and flights.
 
 If the government does not issue the permit or cancels the hunt, your payment moves to the next season. Full terms are on our [planning page](/plan-your-hunt/#terms).

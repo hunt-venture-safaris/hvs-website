@@ -1213,7 +1213,7 @@ Markhor is the hunt agents ask about most, and it works differently from the oth
 1. **Each autumn the government sells the permits.** Gilgit-Baltistan auctions its few Astore markhor permits in Gilgit, usually in September or October; Chitral and Balochistan sell theirs by auction or tender. Each permit is for a named area and season.
 2. **Tell us before the auction.** Send us your client's species, preferred area and budget before the auction, so we can bid for the right area.
 3. **We bid and confirm.** Once we win the permit, we send one all-inclusive rate for the hunt.
-4. **A 50% deposit confirms the hunt.**
+4. **A 70% deposit confirms the hunt.**
 
 Recent permit prices: Astore markhor US$294,000 to US$356,000 in 2026–27; full history in [markhor hunting price](/hunting-in-pakistan/markhor-hunting-price/) and this season's results in the [2026–27 hunt reports](/news/hunting-season-2026-27-hunt-reports/).
 
@@ -1221,7 +1221,7 @@ Recent permit prices: Astore markhor US$294,000 to US$356,000 in 2026–27; full
 
 1. **You send the enquiry:** client name, hunt, dates and number of hunters and companions.
 2. **We confirm availability and the rate,** and send the hunt sheet for your client.
-3. **Deposit:** a 50% deposit confirms the hunt; the balance is due 20 days before the hunt starts.
+3. **Deposit:** a 70% deposit, paid within 15 days of booking, confirms the hunt; the balance is due 30 days before the hunt starts.
 4. **Paperwork:** we prepare the visa support letter and the firearm import and export documents. Your client sends us passport and rifle details.
 5. **The hunt:** we meet the client at Islamabad (or Karachi for Dureji) and look after them until they leave Pakistan.
 6. **After the hunt:** we skin, salt and pack the trophy and complete the trophy permit formalities. Export shipping and customs are arranged separately.

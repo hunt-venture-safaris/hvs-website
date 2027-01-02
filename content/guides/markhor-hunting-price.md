@@ -66,7 +66,7 @@ On top of the permit, a markhor hunt with us includes the provincial licence fee
 
 ## Why prices are "on request"
 
-Because the permit price is only known after each season's auction. We tell you the likely range in advance, bid for the conservancy you want, and send one all-inclusive rate once the permit is secured. A 50% deposit confirms the hunt.
+Because the permit price is only known after each season's auction. We tell you the likely range in advance, bid for the conservancy you want, and send one all-inclusive rate once the permit is secured. A 70% deposit confirms the hunt.
 
 ## Frequently asked questions
 

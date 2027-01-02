@@ -96,4 +96,4 @@ Evet. Fiyatlarımız bir hayvanın trofe iznini ve eyalet av lisansını kapsar.
 
 ### Nasıl rezervasyon yapılır?
 
-Türü ve tarihleri bize yazın; müsaitliği ve fiyatı teyit edelim. Avınız ve izniniz %50 kaporayla kesinleşir, kalan tutar av başlamadan 20 gün önce ödenir. Ödeme ABD doları ile banka havalesiyle yapılır. Ayrıntılar [iletişim ve rezervasyon](/tr/iletisim/) sayfasında.
+Türü ve tarihleri bize yazın; müsaitliği ve fiyatı teyit edelim. Avınız ve izniniz %70 kaporayla kesinleşir, kalan tutar av başlamadan 30 gün önce ödenir. Ödeme ABD doları ile banka havalesiyle yapılır. Ayrıntılar [iletişim ve rezervasyon](/tr/iletisim/) sayfasında.
