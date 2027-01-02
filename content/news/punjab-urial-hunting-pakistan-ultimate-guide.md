@@ -1,14 +1,16 @@
 ---
 slug: punjab-urial-hunting-pakistan-ultimate-guide
-title: "Punjab Urial Hunting in Pakistan: The Ultimate Guide (Salt Range) | HVS"
+title: "Punjab Urial Hunting in Pakistan: Salt Range, Price & Guide (2027–28) | HVS"
 description: "Everything about Punjab urial hunting in Pakistan: the Salt Range, Kala Bagh and Jhelum, 16 permits a year, permit prices, season December to March, and how to book."
-h1: "Punjab urial hunting in Pakistan: the ultimate guide"
+h1: "Punjab urial hunting in Pakistan: the ultimate guide (2027–28)"
 lede: "The Punjab urial is one of the rarest wild sheep in the world, found only in the Salt Range and nearby hills of northern Punjab. Here is how a legal Punjab urial hunt works, from permits to the stalk."
 date: 2026-12-17
 pin: "4"
 image: urial-outcrop
 image_alt: A Punjab urial on a rocky outcrop in the Salt Range
 related_hunts: punjab-urial, blanford-urial-sindh-ibex, himalayan-ibex
+type: guide
+updated: 2027-01-02
 ---
 > **In short:** Punjab urial are hunted legally in the Salt Range of Punjab with one of about 16 permits issued each year and auctioned by the Punjab Wildlife Department. For 2024–25 each permit cost US$20,500 plus a US$500 fee. The season runs roughly from mid-December to March, and the hunt lasts up to five days, a short drive from Islamabad. Our price is on request.
 
@@ -103,5 +105,9 @@ Roughly mid-December to the end of March. December and January are the best mont
 ### Can Pakistanis hunt Punjab urial?
 
 Trophy permits for Punjab urial are mainly offered to foreign hunters through the government auction. Ask us about the current season's rules.
+
+### What are the payment terms?
+
+A 70% deposit, paid within 15 days of booking, confirms your hunt; the balance is due 30 days before the hunt starts. Payment is by bank transfer in US dollars. See our [booking terms](/plan-your-hunt/#terms).
 
 Ready to book? See our [Punjab urial hunt](/hunts/punjab-urial/), download the free [Pakistan Hunt Planning Guide](/pakistan-hunt-planning-guide/), or [send us an enquiry](/plan-your-hunt/).

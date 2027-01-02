@@ -49,6 +49,10 @@ Sources for permit numbers and prices: [Dawn, August 2026](https://www.dawn.com/
 
 Details and full costs: [Astore markhor hunting cost](/hunting-in-pakistan/astore-markhor-hunting-cost/) and [Himalayan ibex hunting cost](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is an ibex a markhor?

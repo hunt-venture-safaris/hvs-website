@@ -37,6 +37,8 @@ Mid November to mid February is the best period for markhor. See [hunting season
 - **Hunting:** on foot on steep ground, glassing first and then a careful climb for the stalk.
 - **Permit:** one exportable Astore markhor permit from the Gilgit-Baltistan auction. See [Astore markhor hunting cost](/hunting-in-pakistan/astore-markhor-hunting-cost/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is Haramosh close to Gilgit?

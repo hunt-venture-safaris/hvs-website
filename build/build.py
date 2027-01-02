@@ -193,6 +193,9 @@ def page_hunt(L, h):
         if g:
             lbl = "Read the full guide:" if L.LANG == "en" else "Lea la guía completa:"
             story += f'<p class="guide-callout"><strong>{lbl}</strong> <a href="{L.PATHS["guides"]}{g[0]}/">{E(g[1])}</a></p>'
+            g2 = HUNT_GUIDES.get("blanford-urial") if (L.LANG == "en" and h["slug"] == "blanford-urial-sindh-ibex") else None
+            if g2:
+                story += f'<p class="guide-callout"><strong>{lbl}</strong> <a href="{L.PATHS["guides"]}{g2[0]}/">{E(g2[1])}</a></p>'
         secs.append(section(f'<div class="narrow prose story">{story}</div>', cls="band-tight", label=None))
     AREA_LINKS = {"astore-markhor": [("bunji-shaitan-nala", "Bunji and Shaitan Nala"), ("skb-skardu", "SKB, Skardu"), ("haramosh", "Haramosh Valley"), ("sai-damote", "Sai Damote, Gilgit")],
                   "himalayan-ibex": [("karambar", "Karambar"), ("khyber-upper-hunza", "Khyber, Upper Hunza"), ("ghulkin", "Ghulkin, Upper Hunza"), ("kvo-khunjerab", "KVO conservancy, Khunjerab"), ("misgar", "Misgar, Upper Hunza"), ("hushey", "Hushey Valley, Baltistan"), ("bar-valley", "Bar Valley, Nagar")],
@@ -871,6 +874,8 @@ def rich_page(path, meta, body, crumbs, ld_type="Article", byline=None, extra_ht
                 art["image"] = SITE + f"/assets/img/{img}-960.jpg" if os.path.exists(os.path.join(ROOT, "assets", "img", f"{img}-960.jpg")) else SITE + "/assets/img/about-hero-960.jpg"
         if meta.get("date"):
             art["datePublished"] = art["dateModified"] = meta["date"]
+            if meta.get("updated"):
+                art["dateModified"] = meta["updated"]
         ld.append(art)
     ld += _faq_ld(body) + (extra_ld or [])
     og = f"/assets/img/{img}-960.jpg" if img and os.path.exists(os.path.join(ROOT, "assets", "img", f"{img}-960.jpg")) else None
@@ -991,8 +996,12 @@ def pages_content():
     ncrumb = ("Blog", "/news/")
     for meta, body in news:
         d = datetime.date.fromisoformat(meta["date"]).strftime("%-d %B %Y")
-        rich_page(f"/news/{meta['slug']}/", meta, body, [home, ncrumb, (meta["h1"], None)], ld_type="NewsArticle", eyebrow="Blog",
-                  byline=f'By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, Hunt Venture Safaris · Published {d}')
+        upd = (" · Updated " + datetime.date.fromisoformat(meta["updated"]).strftime("%-d %B %Y")) if meta.get("updated") else ""
+        guide = meta.get("type") == "guide"
+        cred = "professional hunter since 1996, Hunt Venture Safaris" if guide else "Hunt Venture Safaris"
+        rich_page(f"/news/{meta['slug']}/", meta, body, [home, ncrumb, (meta["h1"], None)], ld_type="Article" if guide else "NewsArticle",
+                  eyebrow="Species guide" if guide else "Blog",
+                  byline=f'By <a href="/about/#naeem-ud-din">Naeem Ud Din</a>, {cred} · Published {d}{upd}')
     items = "".join(
         f'<li><a class="guide-link" href="/news/{m["slug"]}/"><span><b>{E(m["h1"])}</b><br><small>{datetime.date.fromisoformat(m["date"]).strftime("%-d %B %Y")} · {E(m.get("description", ""))}</small></span>{icon("arrow")}</a></li>'
         for m, _ in news)
@@ -1125,12 +1134,13 @@ HUNT_GUIDES_ES = {
 
 
 HUNT_GUIDES = {
-    "astore-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
-    "kashmir-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
-    "sulaiman-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Licensed markhor hunting in Pakistan: the ultimate guide"),
+    "astore-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Markhor hunting in Pakistan: the ultimate guide"),
+    "kashmir-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Markhor hunting in Pakistan: the ultimate guide"),
+    "sulaiman-markhor": ("licensed-markhor-hunting-pakistan-ultimate-guide", "Markhor hunting in Pakistan: the ultimate guide"),
     "himalayan-ibex": ("himalayan-ibex-hunting-pakistan-ultimate-guide", "Himalayan ibex hunting in Pakistan: the ultimate guide"),
     "blue-sheep": ("blue-sheep-hunting-pakistan-ultimate-guide", "Blue sheep hunting in Pakistan: the ultimate guide"),
-    "blanford-urial-sindh-ibex": ("sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide", "Sindh ibex and Blandford urial hunting in Pakistan: the ultimate guide"),
+    "blanford-urial-sindh-ibex": ("sindh-ibex-hunting-pakistan-ultimate-guide", "Sindh ibex hunting in Pakistan: the ultimate guide"),
+    "blanford-urial": ("blanford-urial-hunting-pakistan-ultimate-guide", "Blanford urial hunting in Pakistan: the ultimate guide"),
     "punjab-urial": ("punjab-urial-hunting-pakistan-ultimate-guide", "Punjab urial hunting in Pakistan: the ultimate guide"),
 }
 

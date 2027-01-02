@@ -37,6 +37,8 @@ The best time for markhor is **mid November to mid February**. Days are cold and
 - **Hunting:** on foot on steep rock. You should be able to climb for several hours a day; our guides set the pace.
 - **Permit:** one exportable Astore markhor permit from the Gilgit-Baltistan auction. See [Astore markhor hunting cost](/hunting-in-pakistan/astore-markhor-hunting-cost/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is SKB a good area for a big markhor?

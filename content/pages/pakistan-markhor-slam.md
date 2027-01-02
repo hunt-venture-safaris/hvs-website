@@ -43,6 +43,8 @@ For each markhor: the exportable trophy permit, provincial licence, professional
 
 The Markhor Slam is **quoted on request**, after the permit auctions for your season. Tell us your dates and we send the price for each markhor and for all three together.
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Can I hunt all three markhor in one season?

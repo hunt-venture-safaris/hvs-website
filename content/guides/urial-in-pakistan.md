@@ -17,7 +17,7 @@ related_hunts: punjab-urial, blanford-urial-sindh-ibex
 | **Blanford urial** | Dry hills of Sindh and Balochistan, including Dureji | 7 days for the urial alone (from US$49,000), or 9 days with a Sindh ibex (from US$61,000), December and January. [Blanford urial and Sindh ibex](/hunts/blanford-urial-sindh-ibex/) |
 | **Ladakh urial** (*O. v. vignei*) | Baltistan, Gilgit-Baltistan | Not offered by us |
 
-Urial taxonomy is debated, and the Blanford urial is sometimes grouped with the Afghan urial. We follow the names used by Pakistan's wildlife departments and the permit for your hunt; see our [Sindh ibex and Blanford urial guide](/news/sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide/).
+Urial taxonomy is debated, and the Blanford urial is sometimes grouped with the Afghan urial. We follow the names used by Pakistan's wildlife departments and the permit for your hunt; see our [Blanford urial hunting guide](/news/blanford-urial-hunting-pakistan-ultimate-guide/).
 
 ## What a urial looks like
 

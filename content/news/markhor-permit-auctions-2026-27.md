@@ -52,3 +52,5 @@ In both provinces around 80% of each permit fee goes to the community of the val
 - **Plan before the auction.** If you tell us before the autumn auction which markhor you want, we can bid for the right conservancy on your behalf.
 
 Interested in a markhor permit for 2027–28? [Join our markhor auction list](/hunting-in-pakistan/astore-markhor-hunting-cost/#signup-h) and we will email you the results and available permits, or [send us an enquiry](/plan-your-hunt/).
+
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).

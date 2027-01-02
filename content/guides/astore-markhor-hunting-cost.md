@@ -67,6 +67,8 @@ Not included: trophy export from Pakistan and shipment, personal insurance, resc
 
 Minor changes in permit fees are absorbed by Hunt Venture Safaris. A substantial rise between quote and auction is explained to you before anything is invoiced.
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### How much does an Astore markhor hunt cost in Pakistan?

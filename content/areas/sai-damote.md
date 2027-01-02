@@ -35,6 +35,8 @@ cta_label: "Get a markhor quote"
 - **Hunting:** on foot with community guides and a wildlife officer, glassing from the valley and climbing for the stalk.
 - **Price:** set by the auction. Recent Sai Damote permits sold for US$171,000 and US$294,000. See [markhor hunting price](/hunting-in-pakistan/markhor-hunting-price/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Are Sai Damote and Sai Juglote the same?

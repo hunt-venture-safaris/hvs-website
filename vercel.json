@@ -49,6 +49,11 @@
       "source": "/contact-us/",
       "destination": "/contact/",
       "permanent": true
+    },
+    {
+      "source": "/news/sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide/",
+      "destination": "/news/sindh-ibex-hunting-pakistan-ultimate-guide/",
+      "permanent": true
     }
   ],
   "rewrites": [

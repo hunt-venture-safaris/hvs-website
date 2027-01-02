@@ -24,6 +24,8 @@ We quote the full hunt once the season's permit is secured. Read more about the 
 
 The hunt starts and finishes in Islamabad. We fly you to Chitral, weather permitting, or drive you through the Lowari Tunnel in our own 4x4 transport, then on to the conservancy. A private helicopter from Islamabad to Chitral and back is available on request, charged separately, for when winter weather cancels the flight or your time is short.
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is there a helicopter from Islamabad to Chitral?

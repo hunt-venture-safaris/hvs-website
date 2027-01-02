@@ -55,6 +55,8 @@ The markhor remains Near Threatened. But the trend in Pakistan's community hunti
 
 Every markhor hunt we organise uses a government permit bought at the official auction, in a community-managed area, with local game watchers. Read more on our [conservation page](/conservation/) and how to check [our licence](/credentials/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is the markhor still endangered?

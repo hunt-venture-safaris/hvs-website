@@ -37,6 +37,8 @@ The Gilgit-Baltistan wildlife department lists the KVO area at about 650 square 
 - **Hunting:** on foot at high altitude in cold, dry country.
 - **Price:** from US$26,800 per hunter with the exportable permit included. See [Himalayan ibex hunt price](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### What does KVO stand for?

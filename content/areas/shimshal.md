@@ -39,6 +39,8 @@ The best months for blue sheep are **November, March and April**. See [hunting s
 - **Getting there:** Islamabad to Gilgit, up the Karakoram Highway to Gojal, then by road into Shimshal.
 - **Price:** from US$57,400 per hunter with the exportable permit included. See our [price list](/hunting-in-pakistan/hunting-prices/).
 
+For the trek, permits, prices and fitness, read our guide to [blue sheep hunting in Pakistan](/news/blue-sheep-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is the blue sheep hunt hard?

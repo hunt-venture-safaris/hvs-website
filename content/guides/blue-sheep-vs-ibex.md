@@ -38,6 +38,10 @@ The blue sheep hunt costs more because the permit is more expensive and much rar
 - **Collecting mountain sheep, or a rarer trophy:** the [blue sheep](/hunts/blue-sheep/) in [Shimshal](/hunting-areas/shimshal/).
 - **Both in one trip:** ibex and blue sheep are both in Upper Hunza, so they combine well. See the [Karakoram Slam](/astore-markhor-ibex-blue-sheep-combo/) and our [hunting packages](/hunting-packages/).
 
+For the trek, permits, prices and fitness, read our guide to [blue sheep hunting in Pakistan](/news/blue-sheep-hunting-pakistan-ultimate-guide/).
+
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is the blue sheep a sheep or a goat?

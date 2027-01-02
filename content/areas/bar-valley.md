@@ -39,6 +39,8 @@ In 1989 a community leader from Bar Valley proposed that foreign hunters pay a h
 - **Permit:** sold by the Gilgit-Baltistan wildlife department; 80% of the fee goes to the Bar community.
 - **Price:** from US$26,800 per hunter with the exportable permit included. See [Himalayan ibex hunt price](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Are there markhor in Bar Valley?

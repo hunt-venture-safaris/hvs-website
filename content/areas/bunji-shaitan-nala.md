@@ -41,6 +41,8 @@ The legal season in Gilgit-Baltistan runs from mid October to April. For markhor
 - **Hunting:** on foot, glassing from the valley and then climbing to get above the markhor. Shots are often long, across steep ground, so practise at 200 to 300 metres before you come.
 - **Permit:** one exportable Astore markhor permit, bought at the Gilgit-Baltistan government auction. 2026–27 permits sold for US$294,000 to US$356,000. See [Astore markhor hunting cost](/hunting-in-pakistan/astore-markhor-hunting-cost/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Can I choose to hunt in Bunji?

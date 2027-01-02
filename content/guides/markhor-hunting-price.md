@@ -68,6 +68,8 @@ On top of the permit, a markhor hunt with us includes the provincial licence fee
 
 Because the permit price is only known after each season's auction. We tell you the likely range in advance, bid for the conservancy you want, and send one all-inclusive rate once the permit is secured. A 70% deposit confirms the hunt.
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### How much does it cost to hunt a markhor in Pakistan?

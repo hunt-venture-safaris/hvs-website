@@ -38,6 +38,8 @@ The species is the [Himalayan ibex](/hunts/himalayan-ibex/). Ghulkin is known fo
 - **Hunting:** on foot, glassing from the valley, then climbing for the stalk.
 - **Price:** from US$26,800 per hunter with the exportable permit included. See [Himalayan ibex hunt price](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Can I hunt ibex in Ghulkin and blue sheep in Shimshal on one trip?

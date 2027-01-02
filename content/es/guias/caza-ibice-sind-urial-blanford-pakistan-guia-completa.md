@@ -1,6 +1,5 @@
 ---
 slug: caza-ibice-sind-urial-blanford-pakistan-guia-completa
-en: /news/sindh-ibex-blanford-urial-hunting-pakistan-ultimate-guide/
 title: "Caza del íbice de Sind y el urial de Blandford en Pakistán: la guía completa | HVS"
 description: "Todo sobre la caza del íbice de Sind y el urial de Blandford (Blanford) en Pakistán: Dureji y los montes Kirthar, permisos, temporada, la cacería combinada de 9 días desde 61.000 USD y reserva."
 h1: "Caza del íbice de Sind y el urial de Blandford en Pakistán: la guía completa"

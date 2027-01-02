@@ -52,6 +52,8 @@ We also run [tours and treks](/tours-and-expeditions/) for travellers who want t
 
 Pakistan allows a small number of old male markhor, ibex, blue sheep and urial to be hunted each season, in community-controlled areas, with a government permit for each animal. Around 80% of each permit fee goes to the local community, which in return employs game watchers and stops poaching. See [is hunting legal in Pakistan?](/hunting-in-pakistan/is-hunting-legal-in-pakistan/) and our [conservation page](/conservation/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### What is the national animal of Pakistan?

@@ -47,6 +47,8 @@ See all permit prices in [markhor hunting price in Pakistan](/hunting-in-pakista
 
 Each Astore markhor permit is sold at the Gilgit-Baltistan auction in autumn for a named area. Before the auction we look at the department's survey counts and what each community has seen, and we bid for the area with the best mature males that season. Tell us early if you have a preferred area.
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Where can you hunt Astore markhor in Pakistan?

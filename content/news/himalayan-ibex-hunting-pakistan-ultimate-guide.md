@@ -1,14 +1,16 @@
 ---
 slug: himalayan-ibex-hunting-pakistan-ultimate-guide
-title: "Himalayan Ibex Hunting in Pakistan: The Ultimate Guide (2027–28) | HVS"
+title: "Himalayan Ibex Hunting in Pakistan: Price, Areas & Guide (2027–28) | HVS"
 description: "Everything about Himalayan ibex hunting in Pakistan: where to hunt in Hunza, permits and 2026–27 auction prices, best season, trophy size, cost from US$26,800, CITES and booking."
-h1: "Himalayan ibex hunting in Pakistan: the ultimate guide"
+h1: "Himalayan ibex hunting in Pakistan: the ultimate guide (2027–28)"
 lede: "The Himalayan ibex is the most popular mountain hunt in Pakistan, and the best value. This guide covers where to hunt, permits and prices, the best season, what to expect on the mountain and how to book."
 date: 2026-12-17
 pin: "4"
 image: ibex-rifle
 image_alt: A hunter and our guide with a Himalayan ibex in Hunza, Gilgit-Baltistan
 related_hunts: himalayan-ibex, blue-sheep, astore-markhor
+type: guide
+updated: 2027-01-02
 ---
 > **In short:** Himalayan ibex are hunted legally in the community-controlled hunting areas of Gilgit-Baltistan with a government trophy permit. Around 100 permits are auctioned each autumn; prime-area permits sold for US$11,500–13,200 for 2026–27. Our 10-day hunt in Upper Hunza costs from **US$26,800**, permit included. The best time is mid-November to mid-February.
 
@@ -152,5 +154,9 @@ Yes, with an exportable government trophy permit through a licensed Pakistani ou
 ### What is the success rate for ibex in Pakistan?
 
 Ibex are plentiful in the community hunting areas and most hunters see many males each day. Weather and fitness matter most; our [booking terms](/plan-your-hunt/#terms) explain your options if bad weather stops you.
+
+### What are the payment terms?
+
+A 70% deposit, paid within 15 days of booking, confirms your hunt; the balance is due 30 days before the hunt starts. Payment is by bank transfer in US dollars. See our [booking terms](/plan-your-hunt/#terms).
 
 Ready to book? See our [Himalayan ibex hunt](/hunts/himalayan-ibex/), download the free [Pakistan Hunt Planning Guide](/pakistan-hunt-planning-guide/), or [send us an enquiry](/plan-your-hunt/).

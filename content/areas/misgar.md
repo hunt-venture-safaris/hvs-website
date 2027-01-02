@@ -39,6 +39,8 @@ Misgar lies north of Sost, off the Karakoram Highway, in the far north of Gojal,
 - **Permit:** each Misgar permit is sold by the Gilgit-Baltistan wildlife department, and 80% of the fee goes to the Misgar community.
 - **Price:** from US$26,800 per hunter with the exportable permit included. See [Himalayan ibex hunt price](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### How big are Misgar ibex?

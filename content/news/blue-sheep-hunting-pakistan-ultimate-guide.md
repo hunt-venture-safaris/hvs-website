@@ -1,14 +1,16 @@
 ---
 slug: blue-sheep-hunting-pakistan-ultimate-guide
-title: "Blue Sheep Hunting in Pakistan: The Ultimate Guide to Shimshal | HVS"
+title: "Blue Sheep Hunting in Pakistan: Shimshal, Price & Guide (2027–28) | HVS"
 description: "Everything about blue sheep (bharal) hunting in Pakistan: the Shimshal Valley, permits and 2026–27 auction prices, best season, the trek, fitness, cost from US$57,400 and booking."
-h1: "Blue sheep hunting in Pakistan: the ultimate guide"
+h1: "Blue sheep hunting in Pakistan: the ultimate guide (2027–28)"
 lede: "Blue sheep hunting in Pakistan means a true expedition: a two-day trek into the Shimshal Valley near the Chinese border and a high camp at up to 4,500 m. Here is everything you need to know before you go."
 date: 2026-12-17
 pin: "4"
 image: bluesheep-team
 image_alt: The hunting team and Shimshal guides with a blue sheep ram, Hunza
 related_hunts: blue-sheep, himalayan-ibex, astore-markhor
+type: guide
+updated: 2027-01-02
 ---
 > **In short:** Blue sheep (bharal) are hunted legally in the Shimshal Valley of Hunza, Gilgit-Baltistan, with one of only 14 permits auctioned each year. 2026–27 permits had a base price of US$25,000. Our 15-day expedition costs from **US$57,400**, permit included. The best months are November, March and April.
 
@@ -126,5 +128,9 @@ November, March and April, when the weather is more settled than in mid-winter a
 ### Is the blue sheep the same as the bharal?
 
 Yes. Blue sheep and bharal are two names for the same animal, *Pseudois nayaur*.
+
+### What are the payment terms?
+
+A 70% deposit, paid within 15 days of booking, confirms your hunt; the balance is due 30 days before the hunt starts. Payment is by bank transfer in US dollars. See our [booking terms](/plan-your-hunt/#terms).
 
 Ready to book? See our [blue sheep hunt](/hunts/blue-sheep/), download the free [Pakistan Hunt Planning Guide](/pakistan-hunt-planning-guide/), or [send us an enquiry](/plan-your-hunt/).

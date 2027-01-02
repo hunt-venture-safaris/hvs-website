@@ -97,6 +97,8 @@ Area sizes and species are as listed by the Gilgit-Baltistan Forest, Wildlife & 
 
 We hunt ibex in [Karambar](/hunting-areas/karambar/), [Khyber](/hunting-areas/khyber-upper-hunza/), [Ghulkin](/hunting-areas/ghulkin/) and the [KVO conservancy](/hunting-areas/kvo-khunjerab/), and we reserve permits in other areas on request. See the [Himalayan ibex hunt](/hunts/himalayan-ibex/) and [ibex hunt price](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Where can you hunt Himalayan ibex in Pakistan?

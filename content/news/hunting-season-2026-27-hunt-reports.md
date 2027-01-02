@@ -58,6 +58,8 @@ We hunt ibex in [Karambar](/hunting-areas/karambar/), [Khyber](/hunting-areas/kh
 - **Permits are expensive and few.** Gilgit-Baltistan has only three or four Astore markhor permits a year. If you want a markhor in 2027–28, decide early so your outfitter can bid at the autumn auction.
 - **December is prime time.** Most of this season's hunts happened in late November and December, when snow brings the old males lower.
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### How many markhor can be hunted in Pakistan each season?

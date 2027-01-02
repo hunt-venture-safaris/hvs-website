@@ -1,14 +1,16 @@
 ---
 slug: licensed-markhor-hunting-pakistan-ultimate-guide
-title: "Licensed Markhor Hunting in Pakistan: The Ultimate Guide (2027–28) | HVS"
-description: "Everything about licensed markhor hunting in Pakistan: Astore, Kashmir and Sulaiman markhor, where they are hunted, permit auctions and prices, seasons, CITES export and how to book."
-h1: "Licensed markhor hunting in Pakistan: the ultimate guide"
+title: "Markhor Hunting in Pakistan: Price, Permits & Guide (2027–28) | HVS"
+description: "Markhor hunting in Pakistan, fully explained: Astore, Kashmir and Sulaiman markhor, where they are hunted, permit auctions and prices, seasons, CITES export and how to book."
+h1: "Markhor hunting in Pakistan: the ultimate guide (2027–28)"
 lede: "Pakistan is the only country where you can hunt all three markhor. This guide covers every step of a licensed markhor hunt: which markhor, where, when, what it costs, the permits and paperwork, and how to book."
 date: 2026-12-17
 pin: "5"
 image: markhor-heritage
 image_alt: A Kashmir markhor hunt in Chitral, Pakistan
 related_hunts: astore-markhor, kashmir-markhor, sulaiman-markhor
+type: guide
+updated: 2027-01-02
 ---
 > **In short:** Markhor hunting in Pakistan is legal only with a government trophy permit, sold at an official auction each autumn and used through a licensed outfitter. You can hunt three types: **Astore markhor** in Gilgit-Baltistan, **Kashmir markhor** in Chitral, and **Sulaiman markhor** in Balochistan. 2026–27 permits sold for US$260,000 to US$356,000. The season runs through winter, best from December to February.
 
@@ -153,5 +155,9 @@ About 20 days for Astore markhor, 12 days for Kashmir markhor and 10 days for Su
 ### Is markhor hunting good for conservation?
 
 In Pakistan's community hunting areas, yes. Permit fees pay local game watchers, and markhor numbers have grown since the programmes began. Read [how trophy hunting saved the markhor](/news/how-trophy-hunting-saved-the-markhor/).
+
+### What are the payment terms?
+
+A 70% deposit, paid within 15 days of booking, confirms your hunt; the balance is due 30 days before the hunt starts. Payment is by bank transfer in US dollars. See our [booking terms](/plan-your-hunt/#terms).
 
 Ready to plan? Download the free [Pakistan Hunt Planning Guide](/pakistan-hunt-planning-guide/), [join our markhor auction list](/hunting-in-pakistan/astore-markhor-hunting-cost/#signup-h), or [send us an enquiry](/plan-your-hunt/).

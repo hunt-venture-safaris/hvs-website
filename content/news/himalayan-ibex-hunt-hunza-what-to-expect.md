@@ -44,6 +44,8 @@ You fly back to Islamabad and depart, usually with a spare day built in for weat
 
 Be ready for two to five hours a day on steep ground at altitude, in cold dry air. You do not need climbing skills. Training with hill walks and a light pack for two to three months beforehand makes a real difference. See our [kit list](/news/what-to-pack-mountain-hunt-pakistan/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### How long is a Himalayan ibex hunt in Pakistan?

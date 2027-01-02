@@ -39,6 +39,8 @@ The species is the [Himalayan ibex](/hunts/himalayan-ibex/). Gojal has one of th
 - **Hunting:** on foot from the valley, glassing and then climbing for the stalk.
 - **Price:** from US$26,800 per hunter with the exportable permit included. See [Himalayan ibex hunt price](/hunting-in-pakistan/himalayan-ibex-hunting-cost/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is Upper Hunza cold in winter?

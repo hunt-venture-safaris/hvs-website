@@ -42,6 +42,8 @@ All our Gilgit-Baltistan hunts start and finish in Islamabad. You fly Islamabad 
 
 Hunting is on foot at 2,500 to 4,700 metres, on steep scree and rock. Winter brings snow and cold that push the animals lower and make them easier to find. You do not need to be a climber, but you should be able to walk uphill for several hours a day. Our guides set the pace and plan each stalk around you.
 
+Read our full species guides: [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/), [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/) and [blue sheep hunting in Pakistan](/news/blue-sheep-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Is hunting legal in Gilgit-Baltistan?

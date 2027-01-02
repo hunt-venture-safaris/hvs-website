@@ -69,6 +69,8 @@ Check any outfitter's licence before you pay a deposit. Ours is on the [credenti
 
 The Gilgit-Baltistan trophy season for 2026–27 runs from 15 October to 10 April ([ProPakistani](https://propakistani.pk/2026/08/27/gb-announces-trophy-hunting-permit-rates/)). We recommend mid November to mid February, when snow pushes the ibex lower and the males are in their winter coats. See [hunting seasons](/hunting-in-pakistan/hunting-seasons/).
 
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### How much does an ibex hunt cost in Pakistan?

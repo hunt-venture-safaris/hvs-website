@@ -46,6 +46,8 @@ Exportable trophy permits for all three species, provincial licence, professiona
 
 The Karakoram Slam is **quoted on request**, after the Astore markhor permit auction for your season. Blue sheep alone starts from US$57,400 and Himalayan ibex from US$26,800; see our [hunting packages](/hunting-packages/).
 
+For the trek, permits, prices and fitness, read our guide to [blue sheep hunting in Pakistan](/news/blue-sheep-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Can I do it without the markhor?

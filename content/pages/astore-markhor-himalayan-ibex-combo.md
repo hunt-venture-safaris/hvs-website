@@ -45,6 +45,10 @@ Exportable trophy permits for both species, provincial licence, professional hun
 
 The Big 2 North is **quoted on request**, after the Astore markhor permit auction for your season. The Himalayan ibex alone starts from US$26,800; see our [hunting packages](/hunting-packages/).
 
+For everything else about the hunt (the three markhor, permits, seasons, costs and export), read our guide to [markhor hunting in Pakistan](/news/licensed-markhor-hunting-pakistan-ultimate-guide/).
+
+For permits, prices, seasons and how the hunt runs, read our guide to [Himalayan ibex hunting in Pakistan](/news/himalayan-ibex-hunting-pakistan-ultimate-guide/).
+
 ## Frequently asked questions
 
 ### Can I add blue sheep?
